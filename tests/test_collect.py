@@ -37,6 +37,27 @@ class Feeds(unittest.TestCase):
         got = c.parse_feed(ATOM, {"name": "S", "topic": "ai"})
         self.assertEqual((got[0]["url"], got[0]["summary"]), ("https://e.com/z", "Hello there"))
 
+    def test_videos(self):
+        from unittest import mock
+        x = f"""<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/">
+        <entry><yt:videoId>abcdefghijk</yt:videoId><title>Light a scene #shorts</title><link rel="alternate" href="https://www.youtube.com/shorts/abcdefghijk"/>
+        <author><name>Studio</name></author><published>{c.NOW.isoformat()}</published><media:group><media:description>How to. https://x.com</media:description></media:group></entry></feed>"""
+        ch = {"name": "Studio", "topic": "film", "id": "UC" + "a" * 22}
+        with mock.patch.object(c, "get", side_effect=lambda u: x):
+            got = c.videos(ch)
+            self.assertEqual((len(got), got[0]["video"], got[0]["short"], got[0]["title"]), (1, "abcdefghijk", True, "Light a scene"))
+            with self.assertRaises(ValueError):
+                c.videos({**ch, "name": "Someone else"})
+
+    def test_summary_checks(self):
+        import summarise as s
+        src = "Acme released a tool in 2026 that trains models 3 times faster on ordinary laptops for students and hobbyists."
+        ok = '{"what": "A new tool that speeds up training on normal laptops.", "why": "It helps students."}'
+        self.assertEqual(s.check(ok, src)["what"], "A new tool that speeds up training on normal laptops.")
+        self.assertIsNone(s.check('{"what": "A tool that is 90 times faster than before.", "why": ""}', src))
+        self.assertIsNone(s.check('{"what": "' + src + '", "why": ""}', src))
+        self.assertIsNone(s.check("not json", src))
+
     def test_shorten(self):
         self.assertLessEqual(len(c.shorten("word " * 200)), 301)
         self.assertEqual(c.shorten("A fact. The post A fact appeared first on Site."), "A fact.")

@@ -18,6 +18,27 @@
     {"name": "Google DeepMind", "topic": "ai", "url": "https://deepmind.google/blog/rss.xml"},
     {"name": "Simon Willison", "topic": "ai", "url": "https://simonwillison.net/atom/entries/"},
     {"name": "ComfyUI Blog", "topic": "film", "url": "https://blog.comfy.org/feed"},
-    {"name": "No Film School", "topic": "film", "url": "https://nofilmschool.com/feeds/feed.rss", "require": "\\bhow\\b|\\bwhy\\b|guide|tips|glossary|technique|cinematograph|lighting|storyboard|editing|\\bAI\\b|generative", "block": "movie quotes|box office|kit\\b|\\bRM \\d|on sale"}
+    {"name": "No Film School", "topic": "film", "url": "https://nofilmschool.com/feeds/feed.rss", "require": "\\bhow\\b|\\bwhy\\b|guide|tips|glossary|technique|cinematograph|lighting|storyboard|editing|\\bAI\\b|generative", "block": "movie quotes|box office|kit\\b|\\bRM \\d|on sale"},
+    {"name": "UploadVR", "topic": "xr", "url": "https://www.uploadvr.com/rss/", "require": "webxr|\\bsdk\\b|openxr|horizon os|android xr|passthrough|hand tracking|for developers|developer tool|quest (3|update|v\\d)"},
+    {"name": "Road to VR", "topic": "xr", "url": "https://www.roadtovr.com/feed/", "require": "webxr|\\bsdk\\b|openxr|horizon os|android xr|passthrough|hand tracking|developer|quest (3|update|v\\d)"},
+    {"name": "three.js releases", "topic": "xr", "url": "https://github.com/mrdoob/three.js/releases.atom", "max_age_days": 120},
+    {"name": "Babylon.js releases", "topic": "xr", "url": "https://github.com/BabylonJS/Babylon.js/releases.atom", "max_age_days": 30},
+    {"name": "Unity Blog", "topic": "unity", "url": "https://unity.com/blog/rss", "max_age_days": 60, "block": "monetiz|offerwall|levelplay|user acquisition|earnings"},
+    {"name": "Blender", "topic": "blender", "url": "https://www.blender.org/category/news/feed/", "max_age_days": 120},
+    {"name": "Blender Developers", "topic": "blender", "url": "https://code.blender.org/feed/", "max_age_days": 120},
+    {"name": "BlenderNation", "topic": "blender", "url": "https://www.blendernation.com/feed/"}
+  ],
+  "channels": [
+    {"name": "ComfyUI", "topic": "film", "id": "UCsOXR1n2MR15vuK2htE5EkQ"},
+    {"name": "StudioBinder", "topic": "film", "id": "UCUFoQUaVRt3MVFxqwPUMLCQ"},
+    {"name": "Valem", "topic": "xr", "id": "UCPJlesN59MzHPPCp0Lg8sLw"},
+    {"name": "Dilmer", "topic": "xr", "id": "UCHM37DnT_QGJT5Zyl4EmqcA"},
+    {"name": "Unity", "topic": "unity", "id": "UCG08EqOAXJk_YXPDsAvReSg"},
+    {"name": "Code Monkey", "topic": "unity", "id": "UCFK6NCbuCIVzA6Yj1G_ZqCg"},
+    {"name": "Blender Guru", "topic": "blender", "id": "UCOKHwx1VCdgnxwbjyb9Iu1g"},
+    {"name": "Blender", "topic": "blender", "id": "UCSMOQeBJ2RAnuFungnQOxLg"},
+    {"name": "MacMost", "topic": "mini", "id": "UC5ZoLwtjX_7Zs8LoqpiLztQ"},
+    {"name": "Two Minute Papers", "topic": "ai", "id": "UCbfYPyITQ-7l4upoX8nvctg"},
+    {"name": "Fireship", "topic": "dev", "id": "UCsBjURrPoezykLs9EqgamOA"}
   ]
 }

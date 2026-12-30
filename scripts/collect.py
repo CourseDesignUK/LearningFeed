@@ -10,11 +10,15 @@ from html.parser import HTMLParser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "site/data/feed.json"
+TEXTS = ROOT / "work/texts.json"  # article text for summarise.py; never published
 CFG = json.loads((ROOT / "scripts/sources.json").read_text())
 NOW = dt.datetime.now(dt.timezone.utc)
 BLOCK = re.compile(CFG["block_title"], re.I)
 REPO_BLOCK = re.compile(r"crack|cheat|aimbot|keygen|free[- ]?download|airdrop|casino|nsfw|activator|sniper|uncensored|sponsored|spicy|undress|(face|character)[- ]?swap", re.I)
 MEDIA = "{http://search.yahoo.com/mrss/}"
+YT = "{http://www.youtube.com/xml/schemas/2015}"
+ATOM = "{http://www.w3.org/2005/Atom}"
+DONE = set()  # posts that already have a plain-English summary
 
 
 def get(url, accept="*/*", limit=6_000_000):
@@ -130,7 +134,8 @@ def parse_feed(raw, src):
         if src.get("block") and re.search(src["block"], title, re.I):
             continue
         topic = "mini" if re.search(r"mac mini", title, re.I) else src["topic"]
-        items.append(item(topic, src["name"], title, shorten(text), url, date, web_url(image or img, url)))
+        full = max(text, parse_html(f.get("encoded") or f.get("content") or "")[0], key=len)
+        items.append(item(topic, src["name"], title, shorten(text), url, date, web_url(image or img, url), _text=full[:3000]))
         if len(items) >= CFG["per_source"]:
             break
     return items
@@ -138,10 +143,10 @@ def parse_feed(raw, src):
 
 def enrich(it):
     """Fill a missing picture or summary from the article's own preview tags."""
-    if it["image"] and len(it["summary"]) > 60:
+    if it["image"] and len(it["summary"]) > 60 and (len(it.get("_text", "")) > 500 or it["id"] in DONE):
         return
     try:
-        page = get(it["url"], "text/html", 400_000).decode("utf-8", "replace")
+        page = get(it["url"], "text/html", 700_000).decode("utf-8", "replace")
     except Exception:
         return
     meta = {}
@@ -153,6 +158,10 @@ def enrich(it):
     it["image"] = it["image"] or web_url(meta.get("og:image"), it["url"])
     if len(it["summary"]) <= 60:
         it["summary"] = shorten(meta.get("og:description") or meta.get("description") or it["summary"])
+    paras = [parse_html(p)[0] for p in re.findall(r"<p\b[^>]*>(.*?)</p>", page, re.I | re.S)]
+    body = " ".join(p for p in paras if len(p) > 60)[:3000]
+    if len(body) > len(it.get("_text", "")):
+        it["_text"] = body
 
 
 def rss(src):
@@ -179,12 +188,50 @@ def readme_intro(full_name):
     return ""
 
 
-def github_trends(topic="github", searches=((7, 12, ""), (30, 12, ""))):
+def videos(ch):
+    """Newest videos from one YouTube channel, through its free feed."""
+    cid, found = ch["id"], {}
+    # UUSH is the channel's Shorts-only playlist. Channels without Shorts return an error, which is fine.
+    for query, short in (("playlist_id=UUSH" + cid[2:], True), ("channel_id=" + cid, False)):
+        try:
+            root = ET.fromstring(get("https://www.youtube.com/feeds/videos.xml?" + query))
+        except Exception:
+            if short:
+                continue
+            if found:
+                break
+            raise
+        n = 0
+        for e in root.iter(ATOM + "entry"):
+            author = e.findtext(f"{ATOM}author/{ATOM}name") or ""
+            if ch["name"].lower() not in author.lower():
+                raise ValueError(f"channel is called {author!r}, expected {ch['name']!r}")
+            vid, title = e.findtext(YT + "videoId") or "", (e.findtext(ATOM + "title") or "").strip()
+            date, link = when(e.findtext(ATOM + "published")), e.find(ATOM + "link")
+            if not re.fullmatch(r"[\w-]{11}", vid) or vid in found or not (date and title):
+                continue
+            if (NOW - date).days > 150 or BLOCK.search(title) or re.search(r"#ad\b|livestream|live stream", title, re.I):
+                continue
+            if ch.get("require") and not re.search(ch["require"], title, re.I):
+                continue
+            is_short = short or "/shorts/" in (link.get("href", "") if link is not None else "")
+            about = re.split(r"https?://|\n\s*\n", e.findtext(f".//{MEDIA}description") or "")[0]
+            title = re.sub(r"\s*#\w+", "", title).strip() or title
+            found[vid] = item(ch["topic"], ch["name"], title, shorten(re.sub(r"\s+", " ", about).strip(), 200),
+                              f"https://www.youtube.com/watch?v={vid}", date, f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
+                              video=vid, short=is_short)
+            n += 1
+            if n == (3 if short else 4):
+                break
+    return list(found.values())
+
+
+def github_trends(topic="github", searches=((7, 12, "", 50), (30, 12, "", 50))):
     """GitHub has no trending API, so: the most-starred repositories created in the last few weeks."""
     found = {}
-    for days, n, extra in searches:
+    for days, n, extra, stars in searches:
         since = (NOW - dt.timedelta(days=days)).date()
-        q = urllib.parse.urlencode({"q": f"created:>{since} stars:>50 {extra}".strip(), "sort": "stars", "order": "desc", "per_page": 40})
+        q = urllib.parse.urlencode({"q": f"created:>{since} stars:>{stars} {extra}".strip(), "sort": "stars", "order": "desc", "per_page": 40})
         got = 0
         for r in json.loads(get("https://api.github.com/search/repositories?" + q))["items"]:
             d = r.get("description") or ""
@@ -200,7 +247,7 @@ def github_trends(topic="github", searches=((7, 12, ""), (30, 12, ""))):
         d, intro = shorten(r["description"].strip(), 170), readme_intro(r["full_name"])
         out.append(item(topic, "GitHub", r["name"], d, r["html_url"], when(r["created_at"]),
                         owner=r["owner"]["login"], stars=r["stargazers_count"], language=r["language"],
-                        detail=intro if intro[:40].lower() != d[:40].lower() else ""))
+                        detail=intro if intro[:40].lower() != d[:40].lower() else "", _text=(r["description"] + " " + intro)[:3000]))
     return out
 
 
@@ -212,26 +259,36 @@ def papers():
         if q.get("id") and d:
             out.append((q.get("upvotes", 0), item("ai", "Hugging Face Papers", re.sub(r"\s+", " ", p.get("title") or q["title"]),
                        shorten(re.sub(r"\s+", " ", q.get("ai_summary") or q.get("summary", ""))),
-                       "https://huggingface.co/papers/" + urllib.parse.quote(q["id"]), d, web_url(p.get("thumbnail")))))
+                       "https://huggingface.co/papers/" + urllib.parse.quote(q["id"]), d, web_url(p.get("thumbnail")), _text=re.sub(r"\s+", " ", q.get("summary", ""))[:3000])))
     return [i for _, i in sorted(out, key=lambda x: -x[0])[:8]]
 
 
-def devto():
+def devto(topic="dev", tag="tutorial", days=14, likes=25, n=10):
     out = []
-    for a in json.loads(get("https://dev.to/api/articles?tag=tutorial&top=14&per_page=30")):
-        if BLOCK.search(a["title"]) or a.get("language", "en") != "en" or a.get("positive_reactions_count", 0) < 25:
+    for a in json.loads(get(f"https://dev.to/api/articles?tag={tag}&top={days}&per_page=30")):
+        if BLOCK.search(a["title"]) or a.get("language", "en") != "en" or a.get("positive_reactions_count", 0) < likes:
             continue
-        out.append(item("dev", "DEV Community", a["title"], shorten(a.get("description", "")), a["url"],
+        out.append(item(topic, "DEV Community", a["title"], shorten(a.get("description", "")), a["url"],
                         when(a["published_at"]), web_url(a.get("cover_image") or a.get("social_image"))))
-    return out[:10]
+    for it in out[:n]:
+        enrich(it)
+    return out[:n]
 
 
 def main():
     old = json.loads(OUT.read_text()) if OUT.exists() else {"items": []}
-    film = lambda: github_trends("film", ((75, 6, "topic:comfyui"), (75, 6, "topic:ai-video")))
-    jobs = [("GitHub", "github", github_trends), ("GitHub AI film", "film", film), ("Hugging Face Papers", "ai", papers), ("DEV Community", "dev", devto)]
+    DONE.update(i["id"] for i in old["items"] if i.get("plain"))
+    trend = lambda topic, *s: lambda: github_trends(topic, s)
+    jobs = [("GitHub", "github", github_trends),
+            ("GitHub: film", "film", trend("film", (75, 6, "topic:comfyui", 50), (75, 6, "topic:ai-video", 50))),
+            ("GitHub: xr", "xr", trend("xr", (200, 8, "topic:webxr", 20), (200, 4, "topic:meta-quest", 20))),
+            ("GitHub: unity", "unity", trend("unity", (120, 6, "topic:unity3d", 30), (90, 6, "topic:unity", 50))),
+            ("GitHub: blender", "blender", trend("blender", (90, 10, "topic:blender", 50))),
+            ("DEV: xr", "xr", lambda: devto("xr", "threejs", 60, 5, 6)), ("DEV: unity", "unity", lambda: devto("unity", "unity3d", 90, 3, 6)),
+            ("Hugging Face Papers", "ai", papers), ("DEV Community", "dev", devto)]
     jobs += [(s["name"], s["topic"], lambda s=s: rss(s)) for s in CFG["feeds"]]
-    items, status = {}, []
+    jobs += [(c["name"], c["topic"], lambda c=c: videos(c)) for c in CFG["channels"]]
+    items, status, groups = {}, [], []
     with cf.ThreadPoolExecutor(8) as ex:
         for (name, topic, _), fut in zip(jobs, [ex.submit(j[2]) for j in jobs]):
             err = None
@@ -242,8 +299,15 @@ def main():
             for i in got:
                 items.setdefault(i["id"], i)
             status.append({"name": name, "topic": topic, "count": len(got), "ok": err is None})
+            groups.append(name.split(":")[0].replace("DEV", "DEV Community") if ":" in name else name)
             print(f"{'ok  ' if err is None else 'FAIL'} {name:28} {len(got):3} {err or ''}")
-    failed = {"GitHub" if s["name"].startswith("GitHub AI") else s["name"] for s in status if not s["ok"]}
+    failed = {g for g, s in zip(groups, status) if not s["ok"]}
+    merged = {}  # one line per source on the page, however many searches it took
+    for g, s in zip(groups, status):
+        m = merged.setdefault(g, {**s, "name": g, "count": 0})
+        m["count"] += s["count"]
+        m["ok"] = m["ok"] and s["ok"]
+    plain = {i["id"]: i["plain"] for i in old["items"] if i.get("plain")}
     for i in old["items"]:
         if BLOCK.search(i["title"]) or any(s["name"] == i["source"] and s.get("block") and re.search(s["block"], i["title"], re.I) for s in CFG["feeds"]):
             continue  # filters may have been tightened since it was collected
@@ -252,8 +316,17 @@ def main():
             items.setdefault(i["id"], i)
     if not items:
         sys.exit("Nothing collected; leaving the existing feed alone.")
-    ordered = sorted(items.values(), key=lambda i: i["date"], reverse=True)[:240]
-    OUT.write_text(json.dumps({"updated": NOW.isoformat(timespec="seconds"), "sources": status, "items": ordered}, ensure_ascii=False, indent=1))
+    ordered = sorted(items.values(), key=lambda i: i["date"], reverse=True)[:500]
+    texts = {}
+    for i in ordered:
+        text = i.pop("_text", "")
+        if i["id"] in plain:
+            i["plain"] = plain[i["id"]]
+        elif text and not i.get("video"):
+            texts[i["id"]] = text
+    TEXTS.parent.mkdir(exist_ok=True)
+    TEXTS.write_text(json.dumps(texts, ensure_ascii=False))
+    OUT.write_text(json.dumps({"updated": NOW.isoformat(timespec="seconds"), "sources": list(merged.values()), "items": ordered}, ensure_ascii=False, indent=1))
     print(len(ordered), "posts written")
 
 

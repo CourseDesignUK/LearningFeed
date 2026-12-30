@@ -5,49 +5,80 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 concurrency:
   group: feed
   cancel-in-progress: false
 jobs:
-  update:
+  # Reads outside sites and runs the model, so it gets no permission to change anything.
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    env:
+      MODEL: Qwen3-4B-Q4_K_M.gguf
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
       - name: Test
         run: python3 -m unittest discover tests
       - name: Collect posts
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/collect.py
+      - name: Keep the model between runs
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/model
+            ~/.cache/pip
+          key: summary-qwen3-4b-llama-0.3.38-py312
+      - name: Write plain-English summaries
+        continue-on-error: true   # posts still go out if this fails
+        run: |
+          pip install -q llama-cpp-python==0.3.38
+          mkdir -p ~/model
+          [ -s ~/model/$MODEL ] || { curl -fsSL --retry 3 -o ~/model/part "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/$MODEL" && mv ~/model/part ~/model/$MODEL; }
+          python3 scripts/summarise.py ~/model/$MODEL ${{ github.event_name == 'push' && 420 || 1500 }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: feed
+          path: site/data/feed.json
+          retention-days: 3
+  publish:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: feed
+          path: site/data
       - name: Save the new posts
         run: |
+          python3 -m json.tool site/data/feed.json >/dev/null
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data/feed.json
           git diff --cached --quiet || git commit -m "Update posts"
           git pull --rebase && git push
-      - name: Check that Pages is switched on
-        id: pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1; then
-            echo "on=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "::warning::GitHub Pages is off. Go to Settings, Pages, set Source to GitHub Actions, then run this again."
-          fi
-      - if: steps.pages.outputs.on == 'true'
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - if: steps.pages.outputs.on == 'true'
-        id: deploy
+      - id: deploy
         uses: actions/deploy-pages@v4
