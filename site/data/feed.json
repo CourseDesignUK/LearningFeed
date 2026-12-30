@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:22:53+00:00",
+ "updated": "2026-12-30T10:24:43+00:00",
  "sources": [
   {
    "name": "GitHub",
@@ -22,7 +22,7 @@
   {
    "name": "DEV Community",
    "topic": "dev",
-   "count": 10,
+   "count": 8,
    "ok": true
   },
   {
@@ -94,8 +94,8 @@
   {
    "name": "Google DeepMind",
    "topic": "ai",
-   "count": 0,
-   "ok": false
+   "count": 12,
+   "ok": true
   },
   {
    "name": "Simon Willison",
@@ -220,6 +220,16 @@
    "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
    "date": "2026-12-29T04:30:25+00:00",
    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif"
+  },
+  {
+   "id": "098198d513f9",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+   "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+   "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+   "date": "2026-12-29T02:07:31+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
   },
   {
    "id": "0176784babdb",
@@ -361,7 +371,7 @@
    "date": "2026-12-28T08:05:24+00:00",
    "image": null,
    "owner": "NarYuki",
-   "stars": 2114,
+   "stars": 2116,
    "language": "Kotlin",
    "detail": "Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro."
   },
@@ -375,7 +385,7 @@
    "date": "2026-12-28T04:20:34+00:00",
    "image": null,
    "owner": "zhinea",
-   "stars": 2985,
+   "stars": 2987,
    "language": "C",
    "detail": "Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app."
   },
@@ -480,6 +490,16 @@
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?w=1600"
   },
   {
+   "id": "7ae5d5093d75",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "summary": "",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "date": "2026-12-27T14:50:31+00:00",
+   "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
+  },
+  {
    "id": "9031be69d1e4",
    "topic": "dev",
    "source": "DEV Community",
@@ -488,6 +508,16 @@
    "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
    "date": "2026-12-27T14:09:43+00:00",
    "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46bj3ijtm9bsy1cnoq8g.png"
+  },
+  {
+   "id": "3e19da2714e8",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+   "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
+   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+   "date": "2026-12-27T12:20:18+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7fbe2tco6i8lr8xrusl.jpg"
   },
   {
    "id": "5fc3314bf439",
@@ -669,7 +699,7 @@
    "date": "2026-12-24T22:29:12+00:00",
    "image": null,
    "owner": "fursonek",
-   "stars": 12634,
+   "stars": 12636,
    "language": "Rust",
    "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account."
   },
@@ -940,6 +970,26 @@
    "image": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"
   },
   {
+   "id": "f3e7113f70ed",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "date": "2026-12-22T14:02:46+00:00",
+   "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
+  },
+  {
+   "id": "007f7a8ffccc",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "c-bytes - Fail Fast On Allocation Failure",
+   "summary": "In C, we use malloc() function from stdlib.h header file, for heap memory allocation.    #include...",
+   "url": "https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n",
+   "date": "2026-12-22T12:10:35+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fww1s0e8vcopib3gexbbf.png"
+  },
+  {
    "id": "c0efd3bb69fc",
    "topic": "ai",
    "source": "OpenAI",
@@ -1040,6 +1090,26 @@
    "image": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   },
   {
+   "id": "57cd19cd87c2",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "How to Run a Postgres Job Queue Alongside an Axum API",
+   "summary": "When an Axum handler needs to save a transcript and schedule indexing, insert the transcript and its...",
+   "url": "https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf",
+   "date": "2026-12-21T16:44:05+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F60fa2w533q1t9ojutp55.png"
+  },
+  {
+   "id": "9eb0aa78e026",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "How to Add a Background Worker to an Existing Go net/http API",
+   "summary": "Keep your Go router and move the PNG rendering into a second process. The HTTP handler validates the...",
+   "url": "https://dev.to/encore/how-to-add-a-background-worker-to-an-existing-go-nethttp-api-1b9b",
+   "date": "2026-12-21T16:41:52+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Farvstnb8ziqq6ffmvecq.png"
+  },
+  {
    "id": "078fe5887a55",
    "topic": "dev",
    "source": "Stack Overflow Blog",
@@ -1130,6 +1200,16 @@
    "image": "https://osxdaily.com/2026/12/20/disbar-hides-the-system-app-protection-live-activity-menu-bar-icon-in-macos/"
   },
   {
+   "id": "6b36a6a3ca4d",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+   "summary": "Every developer has a graveyard.  Not a real one—a folder on your hard drive called projects or dev....",
+   "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+   "date": "2026-12-20T07:36:25+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fidboghy21j6pj4bhczyg.png"
+  },
+  {
    "id": "bacca22c92da",
    "topic": "mac",
    "source": "9to5Mac",
@@ -1138,6 +1218,16 @@
    "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
    "date": "2026-12-19T17:55:45+00:00",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600"
+  },
+  {
+   "id": "b9026e923197",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+   "summary": "Hello 👋!   So there I was, staring at Python 3.15's brand new native frozendict, feeling that...",
+   "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+   "date": "2026-12-19T15:34:55+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqps9702zkqw95qwouy6p.jpeg"
   },
   {
    "id": "d608a5b0482f",
@@ -1292,6 +1382,16 @@
    "detail": "A video-generation acceleration framework: 265× faster DiT inference, and SparkStreamer for streaming audio-visual generation"
   },
   {
+   "id": "8fd32d2c47db",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+   "summary": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
+   "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+   "date": "2026-12-17T04:37:23+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimv25dv14uqc413lmtrd.png"
+  },
+  {
    "id": "2521eacaea28",
    "topic": "ai",
    "source": "Hugging Face",
@@ -1322,6 +1422,16 @@
    "image": "https://substack-post-media.s3.amazonaws.com/public/images/bb72a9f0-e04d-4ba9-a003-8deda9fb8e7c_1330x570.png"
   },
   {
+   "id": "1b0d3f6ab7d7",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "date": "2026-12-16T20:03:38+00:00",
+   "image": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
    "id": "f3c823453d69",
    "topic": "dev",
    "source": "GitHub Blog",
@@ -1330,6 +1440,16 @@
    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
    "date": "2026-12-16T17:31:44+00:00",
    "image": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+  },
+  {
+   "id": "486cd75f8f63",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "date": "2026-12-16T16:00:35+00:00",
+   "image": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
   },
   {
    "id": "19e31c1d63ba",
@@ -1362,6 +1482,16 @@
    "image": "https://huggingface.co/blog/tokenizers-v1-release"
   },
   {
+   "id": "c89a305ded37",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "date": "2026-12-15T18:01:30+00:00",
+   "image": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+  },
+  {
    "id": "58587c71e361",
    "topic": "dev",
    "source": "Apple Developer",
@@ -1370,6 +1500,16 @@
    "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
    "date": "2026-12-15T18:00:13+00:00",
    "image": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4"
+  },
+  {
+   "id": "c082269cff0e",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "date": "2026-12-15T17:53:30+00:00",
+   "image": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
   },
   {
    "id": "a03c2ecac302",
@@ -1426,6 +1566,16 @@
    "image": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
   },
   {
+   "id": "ff2380d1c077",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "date": "2026-12-15T09:55:26+00:00",
+   "image": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+  },
+  {
    "id": "b372b02a685c",
    "topic": "film",
    "source": "ComfyUI Blog",
@@ -1469,7 +1619,7 @@
    "date": "2026-12-14T22:23:08+00:00",
    "image": null,
    "owner": "saadkamal",
-   "stars": 9833,
+   "stars": 9834,
    "language": "JavaScript",
    "detail": "Opensky keeps itself up to date. Once a day, it gets new versions from GitHub in the background, about 190 MB each and about 320 MB on a Mac, and installs them when you quit. If you’d rather not wait, press Restart when the bar says an update is ready. It never restarts by itself."
   },
@@ -1513,7 +1663,7 @@
    "date": "2026-12-14T16:35:31+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 2906,
+   "stars": 2907,
    "language": "TypeScript",
    "detail": "🎬 Open-Source Alternative to Higgsfield & LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits & $100K Dramas"
   },
@@ -1551,9 +1701,19 @@
    "date": "2026-12-12T01:26:58+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 25548,
+   "stars": 25557,
    "language": "C",
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
+  },
+  {
+   "id": "34019ad79910",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Easing power grid congestion",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "date": "2026-12-11T14:59:34+00:00",
+   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
   },
   {
    "id": "682e7faecb2c",
@@ -1578,6 +1738,26 @@
    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
    "date": "2026-12-10T22:01:44+00:00",
    "image": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+  },
+  {
+   "id": "1bfd07aab824",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "date": "2026-12-10T17:06:40+00:00",
+   "image": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+  },
+  {
+   "id": "59e896b56ef6",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "date": "2026-12-10T13:59:25+00:00",
+   "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
   },
   {
    "id": "d85eb631e8d0",
@@ -1628,6 +1808,26 @@
    "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7B544D74-64D5-4486-9ED6-5FA68B45CB7F/1024.png"
   },
   {
+   "id": "d0e0c3863b68",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Introducing Gemini Helium",
+   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "date": "2026-12-08T14:20:38+00:00",
+   "image": "https://deepmind.google/blog/introducing-gemini-helium/"
+  },
+  {
+   "id": "00e8920eed20",
+   "topic": "ai",
+   "source": "Google DeepMind",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "date": "2026-12-08T14:20:38+00:00",
+   "image": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
    "id": "a8957376c9b4",
    "topic": "github",
    "source": "GitHub",
@@ -1665,7 +1865,7 @@
    "date": "2026-12-02T11:33:28+00:00",
    "image": null,
    "owner": "LewisOrton",
-   "stars": 20273,
+   "stars": 20275,
    "language": "C",
    "detail": "Measured on Apple M3 Pro (macOS 27.2, swift test -c release, commit 55cca6c) on a high-entropy modern desktop workload (1440p120 HEVC, 4K60 HEVC, and impaired 1440p60), driving both Google libwebrtc and TailRTC into the same black-box libwebrtc receiver through a seeded UDP network-impairment proxy…"
   },
@@ -1693,7 +1893,7 @@
    "date": "2026-11-22T14:42:46+00:00",
    "image": null,
    "owner": "JaySpiffy",
-   "stars": 608,
+   "stars": 609,
    "language": "Python",
    "detail": "We started with “a moon fox with a tail of blue fire.” Follow Moonfire from the first image to the courtyard, then see how the dragon, lightning and boulder came together. Select a cover to download the MP4."
   },
@@ -1707,7 +1907,7 @@
    "date": "2026-11-19T07:20:33+00:00",
    "image": null,
    "owner": "PopostAI",
-   "stars": 13467,
+   "stars": 13468,
    "language": "TypeScript",
    "detail": "The world’s first project that remakes both videos and image posts, built to recreate viral social content."
   },
@@ -1777,7 +1977,7 @@
    "date": "2026-10-18T18:08:48+00:00",
    "image": null,
    "owner": "shinyobjectz",
-   "stars": 8586,
+   "stars": 8588,
    "language": "TypeScript",
    "detail": "The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code."
   }
