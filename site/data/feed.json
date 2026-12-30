@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:19:10+00:00",
+ "updated": "2026-12-30T11:28:57+00:00",
  "sources": [
   {
    "name": "GitHub",
@@ -401,7 +401,7 @@
    "date": "2026-12-29T09:47:29+00:00",
    "image": null,
    "owner": "andrew-babo",
-   "stars": 2125,
+   "stars": 2126,
    "language": "TypeScript",
    "detail": "GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.",
    "plain": {
@@ -703,7 +703,7 @@
    "date": "2026-12-28T08:05:24+00:00",
    "image": null,
    "owner": "NarYuki",
-   "stars": 2180,
+   "stars": 2192,
    "language": "Kotlin",
    "detail": "Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.",
    "plain": {
@@ -735,7 +735,7 @@
    "date": "2026-12-28T04:20:34+00:00",
    "image": null,
    "owner": "zhinea",
-   "stars": 3049,
+   "stars": 3067,
    "language": "C",
    "detail": "Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.",
    "plain": {
@@ -1065,7 +1065,7 @@
    "date": "2026-12-26T01:02:34+00:00",
    "image": null,
    "owner": "everettjf",
-   "stars": 2859,
+   "stars": 2867,
    "language": "C++",
    "detail": "PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine.",
    "plain": {
@@ -1095,7 +1095,7 @@
    "date": "2026-12-25T22:36:33+00:00",
    "image": null,
    "owner": "context-dot-dev",
-   "stars": 5198,
+   "stars": 5201,
    "language": "JavaScript",
    "detail": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood. No Chromium inside.",
    "plain": {
@@ -1113,7 +1113,7 @@
    "date": "2026-12-25T22:13:37+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 7278,
+   "stars": 7286,
    "language": "C",
    "detail": "Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase.",
    "plain": {
@@ -1145,7 +1145,7 @@
    "date": "2026-12-25T16:00:50+00:00",
    "image": null,
    "owner": "rysana-os",
-   "stars": 2102,
+   "stars": 2103,
    "language": "C++",
    "detail": "This release has binaries for x86-64 (2013+) Linux and, experimental, arm64 Linux, macOS on Apple silicon and x86-64 Windows. On other machines, build from source."
   },
@@ -1251,7 +1251,7 @@
    "date": "2026-12-25T02:53:11+00:00",
    "image": null,
    "owner": "brocketdesign",
-   "stars": 1705,
+   "stars": 1706,
    "language": "Swift",
    "detail": "Your mouse pointer, replaced by a little cat that runs after your mouse. Or a fox. Or a bunny."
   },
@@ -1265,7 +1265,7 @@
    "date": "2026-12-24T22:29:12+00:00",
    "image": null,
    "owner": "fursonek",
-   "stars": 12695,
+   "stars": 12702,
    "language": "Rust",
    "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.",
    "plain": {
@@ -1653,7 +1653,7 @@
    "date": "2026-12-22T23:38:30+00:00",
    "image": null,
    "owner": "mustafateam7542",
-   "stars": 535,
+   "stars": 537,
    "language": "Rust",
    "detail": "Outlines Dottxt, structured output, regex constraints, JSON schema, Windows 10/11",
    "plain": {
@@ -2235,7 +2235,11 @@
    "summary": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and connectors. more…",
    "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
    "date": "2026-12-19T17:55:45+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600",
+   "plain": {
+    "what": "Perplexity for Mac now lets users import settings from Codex and Claude Code.",
+    "why": "It helps users transfer their existing AI app configurations to Perplexity."
+   }
   },
   {
    "id": "b9026e923197",
@@ -2245,7 +2249,11 @@
    "summary": "Hello 👋!   So there I was, staring at Python 3.15's brand new native frozendict, feeling that...",
    "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
    "date": "2026-12-19T15:34:55+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqps9702zkqw95qwouy6p.jpeg"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqps9702zkqw95qwouy6p.jpeg",
+   "plain": {
+    "what": "A new immutable hashmap called frozndict 2.2.0 that outperforms Python's native frozendict in speed",
+    "why": "It helps developers improve performance when using immutable dictionaries as cache keys or in sets"
+   }
   },
   {
    "id": "d608a5b0482f",
@@ -2257,9 +2265,13 @@
    "date": "2026-12-19T13:24:49+00:00",
    "image": null,
    "owner": "the-shop",
-   "stars": 26225,
+   "stars": 26226,
    "language": null,
-   "detail": "MITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, research, prose, benchmarks, datasets, and weights — and reserves every right, including all text-and-data-mining rights (EU 2019/790 Art."
+   "detail": "MITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, research, prose, benchmarks, datasets, and weights — and reserves every right, including all text-and-data-mining rights (EU 2019/790 Art.",
+   "plain": {
+    "what": "This is a license allowing MIT-style use of AI research materials, excluding certain restricted groups.",
+    "why": "It lets researchers share and use AI data and models without restrictions for most groups."
+   }
   },
   {
    "id": "7f53ae864251",
@@ -2269,7 +2281,11 @@
    "summary": "Run up to 25 jobs at the same time, depending on your plan limits",
    "url": "https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud",
    "date": "2026-12-18T22:38:48+00:00",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/3c068b4a-efc2-4a65-b37a-e20c08bd54d7_1280x720.png"
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/3c068b4a-efc2-4a65-b37a-e20c08bd54d7_1280x720.png",
+   "plain": {
+    "what": "Comfy Cloud now runs multiple jobs at once",
+    "why": "Users can process tasks faster by running them in parallel"
+   }
   },
   {
    "id": "bab685d903ae",
@@ -2479,7 +2495,7 @@
    "date": "2026-12-17T08:51:46+00:00",
    "image": null,
    "owner": "jonathanmuller",
-   "stars": 12393,
+   "stars": 12394,
    "language": "C",
    "detail": "Any ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board; its extra parts only helped debugging."
   },
@@ -2665,7 +2681,7 @@
    "date": "2026-12-16T06:51:36+00:00",
    "image": null,
    "owner": "voyager-so",
-   "stars": 952,
+   "stars": 953,
    "language": "C++",
    "detail": "Cloth, soft bodies, hair, particles, destruction and rigid bodies. Keep your Blender setup and press bake, or write the scene in Python."
   },
@@ -2729,7 +2745,7 @@
    "date": "2026-12-15T16:09:30+00:00",
    "image": null,
    "owner": "azakhary",
-   "stars": 8954,
+   "stars": 8958,
    "language": "JavaScript",
    "detail": "If it helps you, you can buy me a coffee to help cover server and token costs. It would mean a lot to me!"
   },
@@ -2829,7 +2845,7 @@
    "date": "2026-12-15T00:03:35+00:00",
    "image": null,
    "owner": "walidboulanouar",
-   "stars": 47375,
+   "stars": 47379,
    "language": "Python",
    "detail": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine."
   },
@@ -2873,7 +2889,7 @@
    "date": "2026-12-14T22:23:08+00:00",
    "image": null,
    "owner": "saadkamal",
-   "stars": 9845,
+   "stars": 9846,
    "language": "JavaScript",
    "detail": "Opensky keeps itself up to date. Once a day, it gets new versions from GitHub in the background, about 190 MB each and about 320 MB on a Mac, and installs them when you quit. If you’d rather not wait, press Restart when the bar says an update is ready. It never restarts by itself."
   },
@@ -2977,7 +2993,7 @@
    "date": "2026-12-12T01:26:58+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 25795,
+   "stars": 25838,
    "language": "C",
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
   },
@@ -3011,7 +3027,7 @@
    "date": "2026-12-11T04:21:45+00:00",
    "image": null,
    "owner": "ACE-Music",
-   "stars": 8380,
+   "stars": 8382,
    "language": "JavaScript",
    "detail": "The desktop app supports audio models for songs, speech and sound effects in one workspace."
   },
@@ -3091,7 +3107,7 @@
    "date": "2026-12-09T12:52:57+00:00",
    "image": null,
    "owner": "tiann",
-   "stars": 23754,
+   "stars": 23756,
    "language": "C++",
    "detail": ""
   },
@@ -3155,7 +3171,7 @@
    "date": "2026-12-06T05:12:35+00:00",
    "image": null,
    "owner": "HKUDS",
-   "stars": 10055,
+   "stars": 10056,
    "language": "JavaScript",
    "detail": "Algorithms → Big-O Warehouse Choose sorting methods and experience best-case, worst-case, and n log n complexity through real comparisons."
   },
@@ -3197,7 +3213,7 @@
    "date": "2026-12-02T18:09:07+00:00",
    "image": null,
    "owner": "wrong-nebula",
-   "stars": 42215,
+   "stars": 42218,
    "language": "Rust",
    "detail": "In tests of an earlier version with 12 AI models, Sculta scripts passed 95.5% of tasks within three tries, against 79.1% for Blender's Python API, and took 3.5× fewer tokens to write. See all benchmarks."
   },
@@ -3211,7 +3227,7 @@
    "date": "2026-12-02T11:33:28+00:00",
    "image": null,
    "owner": "LewisOrton",
-   "stars": 20294,
+   "stars": 20301,
    "language": "C",
    "detail": "Measured on Apple M3 Pro (macOS 27.2, swift test -c release, commit 55cca6c) on a high-entropy modern desktop workload (1440p120 HEVC, 4K60 HEVC, and impaired 1440p60), driving both Google libwebrtc and TailRTC into the same black-box libwebrtc receiver through a seeded UDP network-impairment proxy…"
   },
@@ -3259,7 +3275,7 @@
    "date": "2026-11-25T10:35:45+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 8131,
+   "stars": 8132,
    "language": "TypeScript",
    "detail": "OpenGame is the first open-source Super Game Agent — turning DeepSeek (DSH), Claude Code, Codex, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio."
   },
@@ -3325,7 +3341,7 @@
    "date": "2026-11-19T07:20:33+00:00",
    "image": null,
    "owner": "PopostAI",
-   "stars": 13490,
+   "stars": 13493,
    "language": "TypeScript",
    "detail": "The world’s first project that remakes both videos and image posts, built to recreate viral social content."
   },
@@ -3453,7 +3469,7 @@
    "date": "2026-11-03T08:23:03+00:00",
    "image": null,
    "owner": "Sandflow-ai",
-   "stars": 3213,
+   "stars": 3214,
    "language": "HTML",
    "detail": "sand3d is a Python library for writing 3D objects as short programs: profiles, solids, edits, frames, joints and assemblies, and the forms of nature (grass, moss, trees, water, rock), over Blender's bpy."
   },
@@ -3549,7 +3565,7 @@
    "date": "2026-10-27T12:24:37+00:00",
    "image": null,
    "owner": "anhao",
-   "stars": 13237,
+   "stars": 13243,
    "language": "TypeScript",
    "detail": ""
   },
@@ -3669,7 +3685,7 @@
    "date": "2026-10-18T18:08:48+00:00",
    "image": null,
    "owner": "shinyobjectz",
-   "stars": 8614,
+   "stars": 8618,
    "language": "TypeScript",
    "detail": "The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code."
   },
@@ -3709,7 +3725,7 @@
    "date": "2026-10-14T19:08:14+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 8430,
+   "stars": 8431,
    "language": "Python",
    "detail": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3."
   },
