@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:47:40+00:00",
+ "updated": "2026-12-30T10:59:38+00:00",
  "sources": [
   {
    "name": "GitHub",
@@ -140,12 +140,6 @@
    "ok": true
   },
   {
-   "name": "Blender",
-   "topic": "blender",
-   "count": 7,
-   "ok": false
-  },
-  {
    "name": "Blender Developers",
    "topic": "blender",
    "count": 9,
@@ -195,6 +189,12 @@
   },
   {
    "name": "Blender Guru",
+   "topic": "blender",
+   "count": 7,
+   "ok": true
+  },
+  {
+   "name": "Blender",
    "topic": "blender",
    "count": 7,
    "ok": true
@@ -508,20 +508,6 @@
    }
   },
   {
-   "id": "4959001a79a5",
-   "topic": "ai",
-   "source": "Hugging Face Papers",
-   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-   "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter…",
-   "url": "https://huggingface.co/papers/2612.47147",
-   "date": "2026-12-28T19:00:00+00:00",
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47147.png",
-   "plain": {
-    "what": "A new method using large language models to generate videos by directly writing and executing code to create realistic video frames.",
-    "why": "Helps create physically consistent videos without complex 3D simulations or external tools."
-   }
-  },
-  {
    "id": "26fc2914e417",
    "topic": "ai",
    "source": "Hugging Face Papers",
@@ -533,6 +519,20 @@
    "plain": {
     "what": "HyperCLOVA X OMNI is a multimodal model that acts as an agent for real-world services.",
     "why": "It helps improve reliability and affordability of service agents for businesses."
+   }
+  },
+  {
+   "id": "4959001a79a5",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter…",
+   "url": "https://huggingface.co/papers/2612.47147",
+   "date": "2026-12-28T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47147.png",
+   "plain": {
+    "what": "A new method using large language models to generate videos by directly writing and executing code to create realistic video frames.",
+    "why": "Helps create physically consistent videos without complex 3D simulations or external tools."
    }
   },
   {
@@ -717,7 +717,7 @@
    "date": "2026-12-28T08:05:24+00:00",
    "image": null,
    "owner": "NarYuki",
-   "stars": 2142,
+   "stars": 2150,
    "language": "Kotlin",
    "detail": "Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.",
    "plain": {
@@ -749,7 +749,7 @@
    "date": "2026-12-28T04:20:34+00:00",
    "image": null,
    "owner": "zhinea",
-   "stars": 3015,
+   "stars": 3028,
    "language": "C",
    "detail": "Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.",
    "plain": {
@@ -779,7 +779,11 @@
    "summary": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work.",
    "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
    "date": "2026-12-27T22:31:57+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&strip=all&w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&strip=all&w=1600",
+   "plain": {
+    "what": "The user explains customizing a new Mac by changing screenshot shortcuts and Hot Corners for better workflow.",
+    "why": "It helps users personalize their Mac for efficiency and accessibility."
+   }
   },
   {
    "id": "b8db6d47e4c3",
@@ -859,7 +863,11 @@
    "owner": "ampstaffbarrow83",
    "stars": 85,
    "language": "Rust",
-   "detail": ""
+   "detail": "",
+   "plain": {
+    "what": "Panda3D is a free 3D game and simulation tool that lets developers create games and visual effects using Python and C++.",
+    "why": "Developers use it to make 3D games and simulations with built-in features like physics and sound."
+   }
   },
   {
    "id": "01ff08a06d46",
@@ -869,7 +877,11 @@
    "summary": "Brian Kouhi shares a free step-by-step guide to rigging a cartoony character in Blender, with downloadable assets for following along. Source",
    "url": "https://www.blendernation.com/2026/12/27/how-to-rig-a-bandit-in-blender-step-by-step/",
    "date": "2026-12-27T16:00:00+00:00",
-   "image": "https://www.blendernation.com/2026/12/27/how-to-rig-a-bandit-in-blender-step-by-step/"
+   "image": "https://www.blendernation.com/2026/12/27/how-to-rig-a-bandit-in-blender-step-by-step/",
+   "plain": {
+    "what": "A tutorial on rigging a cartoon character in Blender",
+    "why": "People learn to create animated characters using Blender's tools"
+   }
   },
   {
    "id": "7ae5d5093d75",
@@ -879,7 +891,11 @@
    "summary": "",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "date": "2026-12-27T14:50:31+00:00",
-   "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
+   "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+   "plain": {
+    "what": "This is a policy to prevent AI models like Gemini from being used to break existing encryption methods.",
+    "why": "It helps protect internet security by ensuring AI isn't used to weaken widely used cryptographic schemes."
+   }
   },
   {
    "id": "8b084e5c122f",
@@ -901,7 +917,11 @@
    "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
    "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
    "date": "2026-12-27T12:20:18+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7fbe2tco6i8lr8xrusl.jpg"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7fbe2tco6i8lr8xrusl.jpg",
+   "plain": {
+    "what": "A person created a tutorial on ESP32 development, focusing on hardware and FreeRTOS, and wrote each chapter to ensure clarity and continuity.",
+    "why": "It helps learners understand ESP32 programming by providing structured, step-by-step explanations without skipping key concepts."
+   }
   },
   {
    "id": "fdd706c673a3",
@@ -911,7 +931,11 @@
    "summary": "Orthographic Plotter is Mark Kingsnorth's new Blender add-on for matching an orthographic camera to isometric, dimetric or trimetric drawings. Source",
    "url": "https://www.blendernation.com/2026/12/27/orthographic-plotter-match-blender-cameras-to-isometric-and-technical-drawings/",
    "date": "2026-12-27T10:00:00+00:00",
-   "image": "https://www.blendernation.com/2026/12/27/orthographic-plotter-match-blender-cameras-to-isometric-and-technical-drawings/"
+   "image": "https://www.blendernation.com/2026/12/27/orthographic-plotter-match-blender-cameras-to-isometric-and-technical-drawings/",
+   "plain": {
+    "what": "A tool to align Blender cameras with isometric or technical drawings by adjusting guides.",
+    "why": ""
+   }
   },
   {
    "id": "1b0e0264f11b",
@@ -921,7 +945,11 @@
    "summary": "It has been the year that many developers have switched from writing code themselves to prompting AI to do that for them. This brings major changes in the economics of software development and more.",
    "url": "https://eclecticlight.co/2026/12/27/last-year-on-my-mac-the-endangered-craft-of-coding/",
    "date": "2026-12-27T08:00:00+00:00",
-   "image": "https://2.gravatar.com/avatar/87cc8acbb0b96b7d3b699e69cb1b0ce2bfa22c19f3737ddc73a81783fc2af50c?s=96&d=identicon&r=G"
+   "image": "https://2.gravatar.com/avatar/87cc8acbb0b96b7d3b699e69cb1b0ce2bfa22c19f3737ddc73a81783fc2af50c?s=96&d=identicon&r=G",
+   "plain": {
+    "what": "This is a personal reflection on how AI is changing macOS development, and why the author still resists using it despite its prevalence.",
+    "why": "The author discusses the financial and creative challenges of adopting AI in software development for macOS."
+   }
   },
   {
    "id": "1b258e5cecf5",
@@ -931,7 +959,11 @@
    "summary": "FDMfier is a free, open-source Blender add-on that recreates the look of FDM 3D prints with actual geometry. Source",
    "url": "https://www.blendernation.com/2026/12/27/fdmfier-make-your-blender-models-look-3d-printed/",
    "date": "2026-12-27T08:00:00+00:00",
-   "image": "https://www.blendernation.com/2026/12/27/fdmfier-make-your-blender-models-look-3d-printed/"
+   "image": "https://www.blendernation.com/2026/12/27/fdmfier-make-your-blender-models-look-3d-printed/",
+   "plain": {
+    "what": "This tool helps make Blender models look like 3D printed objects by adding layers and details.",
+    "why": "It helps designers create realistic 3D prints in their projects."
+   }
   },
   {
    "id": "c50bcc75fb50",
@@ -981,7 +1013,11 @@
    "summary": "A procedural Blender reconstruction of the Great Library of Alexandria comes with a Cycles flythrough, an interactive browser walkthrough and a detailed technical breakdown. Source",
    "url": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/",
    "date": "2026-12-26T16:00:00+00:00",
-   "image": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/"
+   "image": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/",
+   "plain": {
+    "what": "A detailed 3D model of the Library of Alexandria with a high-quality animation and interactive features.",
+    "why": "It helps visualize historical sites and showcases Blender's capabilities for complex 3D projects."
+   }
   },
   {
    "id": "ea306255ce7c",
@@ -991,7 +1027,11 @@
    "summary": "This fall, Apple released its first ever touchscreen MacBook Pro. The touchscreen itself received rather lukewarm reception, with some arguing that Apple didn’t do much to prove the value of a touch display on a laptop.",
    "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
    "date": "2026-12-26T15:50:20+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-touch-hand.jpg?quality=82&strip=all&w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-touch-hand.jpg?quality=82&strip=all&w=1600",
+   "plain": {
+    "what": "Apple introduced a touchscreen MacBook Pro, adding touch functionality to its laptop line.",
+    "why": "It may lead to all future Macs with screens becoming touch-friendly."
+   }
   },
   {
    "id": "9469e3ed33b9",
@@ -1013,7 +1053,11 @@
    "summary": "Not ready to plonk down your first $100 on Quest games? Thankfully there’s an impressive number of free games, experiences, apps, and social VR platforms to keep you playing before you’re paying. Looking to make your Quest 3S gaming experience even better?",
    "url": "https://roadtovr.com/games-quest-2-download-first/",
    "date": "2026-12-26T09:30:00+00:00",
-   "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-2.jpg?resize=1920%2C1080&quality=89&ssl=1"
+   "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-2.jpg?resize=1920%2C1080&quality=89&ssl=1",
+   "plain": {
+    "what": "This is a list of free VR games and apps for Quest 3S users.",
+    "why": "It helps users explore VR before buying a headset."
+   }
   },
   {
    "id": "4a56cc8d7bcd",
@@ -1023,7 +1067,11 @@
    "summary": "Sneaking suspicion there’s a Quest 3 or Quest 3S in your near, possibly Holiday-flavored future? Whether you’re into active games, puzzles, or just want to slice or shoot the ever-living crap out of something, we’re here to help you settle into your new headset with a few games that should keep you…",
    "url": "https://roadtovr.com/top-oculus-quest-games-100/",
    "date": "2026-12-26T09:20:00+00:00",
-   "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-3.jpg?resize=1920%2C1080&quality=89&ssl=1"
+   "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-3.jpg?resize=1920%2C1080&quality=89&ssl=1",
+   "plain": {
+    "what": "This is a list of VR games for Meta Quest headsets, focusing on different genres like shooters, puzzles, and fitness.",
+    "why": "It helps users choose games that fit their interests and budget, starting around $100."
+   }
   },
   {
    "id": "8671902e032a",
@@ -1059,9 +1107,13 @@
    "date": "2026-12-26T01:02:34+00:00",
    "image": null,
    "owner": "everettjf",
-   "stars": 2842,
+   "stars": 2848,
    "language": "C++",
-   "detail": "PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine."
+   "detail": "PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine.",
+   "plain": {
+    "what": "PocketNT runs Windows apps on Android without a VM, using ARM64 directly.",
+    "why": "It allows users to run Windows programs on Android phones without needing a virtual machine."
+   }
   },
   {
    "id": "e67046794a4d",
@@ -1085,9 +1137,13 @@
    "date": "2026-12-25T22:36:33+00:00",
    "image": null,
    "owner": "context-dot-dev",
-   "stars": 5191,
+   "stars": 5193,
    "language": "JavaScript",
-   "detail": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood. No Chromium inside."
+   "detail": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood. No Chromium inside.",
+   "plain": {
+    "what": "A browser tool written in Blood that handles web tasks like scraping and automation.",
+    "why": "It helps automate web tasks using a single file browser without Chromium."
+   }
   },
   {
    "id": "1e9160635e05",
@@ -1099,9 +1155,13 @@
    "date": "2026-12-25T22:13:37+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 7256,
+   "stars": 7264,
    "language": "C",
-   "detail": "Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase."
+   "detail": "Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase.",
+   "plain": {
+    "what": "A tool that creates films using code instead of multiple apps.",
+    "why": "It combines film-making steps into one code-based system."
+   }
   },
   {
    "id": "85700841efe1",
@@ -1111,7 +1171,11 @@
    "summary": "It has been said that A Christmas Carol is the most frequently adapted piece of literature ever. By some estimates, there have been more than 270 versions of Charles Dickens's story. So how do you approach a story that has been told so many times before?",
    "url": "https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale",
    "date": "2026-12-25T19:00:04+00:00",
-   "image": "https://nofilmschool.com/media-library/ebenezer.jpg?id=69010211&width=980"
+   "image": "https://nofilmschool.com/media-library/ebenezer.jpg?id=69010211&width=980",
+   "plain": {
+    "what": "A new film adaptation of 'A Christmas Carol' focusing on fresh storytelling while respecting the original story's legacy.",
+    "why": "It helps audiences familiar with the tale by offering a new perspective and emotional depth."
+   }
   },
   {
    "id": "439431158980",
@@ -1123,7 +1187,7 @@
    "date": "2026-12-25T16:00:50+00:00",
    "image": null,
    "owner": "rysana-os",
-   "stars": 2100,
+   "stars": 2101,
    "language": "C++",
    "detail": "This release has binaries for x86-64 (2013+) Linux and, experimental, arm64 Linux, macOS on Apple silicon and x86-64 Windows. On other machines, build from source."
   },
@@ -1147,7 +1211,11 @@
    "summary": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
    "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
    "date": "2026-12-25T15:00:00+00:00",
-   "image": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"
+   "image": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+   "plain": {
+    "what": "AI is becoming a second brain by taking over tasks that require judgment, leading to loss of human decision-making skills.",
+    "why": "These tools help with memory and productivity but risk making users rely on AI for important decisions."
+   }
   },
   {
    "id": "f23420df9a77",
@@ -1169,7 +1237,11 @@
    "summary": "Lonely House XR is a free, fan-made WebXR re-creation of the McCallister family home from Home Alone, complete with multiplayer and mini-games.",
    "url": "https://www.uploadvr.com/experience-the-home-alone-house-in-vr-for-free-this-christmas/",
    "date": "2026-12-25T09:51:36+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Screenshot-2026-12-23-110457.png"
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Screenshot-2026-12-23-110457.png",
+   "plain": {
+    "what": "A VR experience recreating the home from the movie Home Alone.",
+    "why": "It allows users to explore the house interactively in VR, with mini-games and a scavenger hunt."
+   }
   },
   {
    "id": "ee684948a10d",
@@ -1179,7 +1251,11 @@
    "summary": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
    "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
    "date": "2026-12-25T05:40:00+00:00",
-   "image": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/"
+   "image": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+   "plain": {
+    "what": "This is a podcast discussing how OneTrust uses AI to manage technology risk in real time.",
+    "why": "It explains how AI helps companies handle risks as systems run, not just in documents."
+   }
   },
   {
    "id": "7981428528ab",
@@ -1189,7 +1265,11 @@
    "summary": "The holidays offer a time where you might offer some of your tech knowledge to friends, family, and loved ones, while you’re visiting with them.",
    "url": "https://osxdaily.com/2026/12/24/7-helpful-tech-tips-for-visiting-family-friends/",
    "date": "2026-12-25T05:15:59+00:00",
-   "image": "https://osxdaily.com/2026/12/24/7-helpful-tech-tips-for-visiting-family-friends/"
+   "image": "https://osxdaily.com/2026/12/24/7-helpful-tech-tips-for-visiting-family-friends/",
+   "plain": {
+    "what": "This is a guide on helping family and friends with Apple devices during holidays.",
+    "why": "It helps provide simple tech tips to improve their devices and ensure security."
+   }
   },
   {
    "id": "41e4fa3dc047",
@@ -1213,7 +1293,7 @@
    "date": "2026-12-25T02:53:11+00:00",
    "image": null,
    "owner": "brocketdesign",
-   "stars": 1704,
+   "stars": 1705,
    "language": "Swift",
    "detail": "Your mouse pointer, replaced by a little cat that runs after your mouse. Or a fox. Or a bunny."
   },
@@ -1227,9 +1307,13 @@
    "date": "2026-12-24T22:29:12+00:00",
    "image": null,
    "owner": "fursonek",
-   "stars": 12656,
+   "stars": 12675,
    "language": "Rust",
-   "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account."
+   "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.",
+   "plain": {
+    "what": "Smooth is a new interface for Windows 11 replacing the taskbar, Start menu, and window switching.",
+    "why": "It simplifies navigation by integrating with Windows' native compositor."
+   }
   },
   {
    "id": "26d21e2dda3b",
@@ -1263,7 +1347,11 @@
    "summary": "While not a tool for filmmakers and videographers like it is for photographers, Adobe’s Camera Raw is a go-to tool for hybrid shooters looking to import and enhance their raw images. It’s been around since Adobe’s earliest days, so it’s cool to see it getting a pretty significant boost.",
    "url": "https://nofilmschool.com/adobe-camera-raw-update-19-1",
    "date": "2026-12-24T19:00:04+00:00",
-   "image": "https://nofilmschool.com/media-library/collage-of-portrait-beach-and-landscape-photos-with-image-editing-controls-on-a-teal-background.webp?id=68975174&width=980"
+   "image": "https://nofilmschool.com/media-library/collage-of-portrait-beach-and-landscape-photos-with-image-editing-controls-on-a-teal-background.webp?id=68975174&width=980",
+   "plain": {
+    "what": "Adobe’s Camera Raw now has new features for editing film negatives and shaping light in photos.",
+    "why": "It helps photographers and hybrid shooters enhance and edit images more effectively."
+   }
   },
   {
    "id": "9c3042b2149e",
@@ -1273,7 +1361,11 @@
    "summary": "It's one of the best films of all time, and popular especially around this time of year. And if you ask anyone to tell you what it's about, they probably say something like, \"A man wishes he was never born, and his guardian angel shows how his life has impacted others.\" But in reality, that person…",
    "url": "https://nofilmschool.com/frank-capra-wonderful-life-structure",
    "date": "2026-12-24T17:35:23+00:00",
-   "image": "https://nofilmschool.com/media-library/black-and-white-scene-of-a-man-in-a-number-3-sweater-talking-with-a-woman-in-a-garden.jpg?id=68909172&width=980"
+   "image": "https://nofilmschool.com/media-library/black-and-white-scene-of-a-man-in-a-number-3-sweater-talking-with-a-woman-in-a-garden.jpg?id=68909172&width=980",
+   "plain": {
+    "what": "A film that starts in the middle of its story, showing George Bailey's life impacting others before revealing his wish to end it all.",
+    "why": "It changes how audiences experience the movie by delaying the main twist until the end."
+   }
   },
   {
    "id": "a6146d3fd5aa",
@@ -1295,7 +1387,11 @@
    "summary": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
    "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
    "date": "2026-12-24T16:20:18+00:00",
-   "image": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
+   "image": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+   "plain": {
+    "what": "This is about how companies are using AI agents in software work, but most still need human oversight.",
+    "why": "Developers prefer single-agent setups with human review for safety and accuracy."
+   }
   },
   {
    "id": "c30d7703e0ac",
@@ -1331,9 +1427,13 @@
    "date": "2026-12-24T12:09:19+00:00",
    "image": null,
    "owner": "yetone",
-   "stars": 8186,
+   "stars": 8189,
    "language": "Go",
-   "detail": "Alma is an AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone."
+   "detail": "Alma is an AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone.",
+   "plain": {
+    "what": "Alma is an AI tool that lets users interact with different AI agents through a chat interface on multiple devices.",
+    "why": "It helps users manage and access various AI models like Claude, Codex, and Pi across different platforms."
+   }
   },
   {
    "id": "94d63d27a243",
@@ -1347,7 +1447,11 @@
    "owner": "canaone-ca",
    "stars": 1955,
    "language": "JavaScript",
-   "detail": "Plan your first weeks in Canada with a checklist for your province, then explore housing, jobs and local services in English or Russian."
+   "detail": "Plan your first weeks in Canada with a checklist for your province, then explore housing, jobs and local services in English or Russian.",
+   "plain": {
+    "what": "This is a tool for planning life in Canada with guides in English and Russian.",
+    "why": "It helps newcomers prepare for their first weeks in Canada."
+   }
   },
   {
    "id": "4c45160fcf9d",
@@ -1361,7 +1465,11 @@
    "owner": "adaptyteam",
    "stars": 1272,
    "language": "Python",
-   "detail": "Judged on conversion, you would have dropped a price that may earn more. Judged on revenue alone, you would have shipped it too early."
+   "detail": "Judged on conversion, you would have dropped a price that may earn more. Judged on revenue alone, you would have shipped it too early.",
+   "plain": {
+    "what": "This is a tool that helps decide whether to launch, delay, or cancel a product based on sales and revenue.",
+    "why": "It helps businesses make decisions about when to release new features or products."
+   }
   },
   {
    "id": "a57f5df943d6",
@@ -1371,7 +1479,11 @@
    "summary": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
    "url": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
    "date": "2026-12-23T21:59:06+00:00",
-   "image": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/"
+   "image": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
+   "plain": {
+    "what": "This is a reflection on how release reliability has evolved in DevOps.",
+    "why": "It highlights the shift from measuring success by absence of incidents to ensuring quick recovery and observable failures."
+   }
   },
   {
    "id": "f24fc7a8fb88",
@@ -1381,7 +1493,11 @@
    "summary": "In this episode of the No Film School Podcast, host GG Hawkins chats with filmmaker, cinematographer, and YouTuber Kofi Yeboah, who explains how he went from shooting fitness videos to landing commercial and documentary work, and how publishing on YouTube helped him create opportunities beyond…",
    "url": "https://nofilmschool.com/kofi-yeboah-on-shooting-vertiscope-the-lumix-shx1-and-making-your-own-opportunities",
    "date": "2026-12-23T19:30:02+00:00",
-   "image": "https://nofilmschool.com/media-library/kofi-yeboah.jpg?id=68993022&width=980"
+   "image": "https://nofilmschool.com/media-library/kofi-yeboah.jpg?id=68993022&width=980",
+   "plain": {
+    "what": "A filmmaker shares how he transitioned from fitness videos to commercial work using a specific camera and techniques.",
+    "why": "It shows how YouTube and self-teaching can lead to new opportunities in filmmaking."
+   }
   },
   {
    "id": "666d253990ca",
@@ -1391,7 +1507,11 @@
    "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3. more…",
    "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
    "date": "2026-12-23T19:05:42+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Logi-MX-Keys.webp?w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Logi-MX-Keys.webp?w=1600",
+   "plain": {
+    "what": "macOS 27.3 introduces a new privacy warning for Logi Options+ app",
+    "why": "users may feel scared by a warning about data protection when using Logi Options+"
+   }
   },
   {
    "id": "10c6f8d507bf",
@@ -1401,7 +1521,11 @@
    "summary": "When a television series returns for its second season, the standard playbook is to pick up right where the cliffhanger left off, but not Dan Fogelman’s Paradise.",
    "url": "https://nofilmschool.com/jullia-grove-paradise-editor",
    "date": "2026-12-23T19:00:03+00:00",
-   "image": "https://nofilmschool.com/media-library/editor-julia-grove-ace.jpg?id=68986864&width=980"
+   "image": "https://nofilmschool.com/media-library/editor-julia-grove-ace.jpg?id=68986864&width=980",
+   "plain": {
+    "what": "Julia Grove edited a TV episode to make it tighter and more focused.",
+    "why": "It helped the show stay on track for its second season."
+   }
   },
   {
    "id": "a97b03235a8a",
@@ -1423,7 +1547,11 @@
    "summary": "Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to your apps and games.",
    "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
    "date": "2026-12-23T17:00:45+00:00",
-   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/651B2B1D-AA2B-4525-8545-80C08DC9EE60/1024.png"
+   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/651B2B1D-AA2B-4525-8545-80C08DC9EE60/1024.png",
+   "plain": {
+    "what": "This is about keeping up with laws on age requirements for apps and games.",
+    "why": "It helps people stay informed about changing rules for their apps and games."
+   }
   },
   {
    "id": "19aad4bd7cd5",
@@ -1433,7 +1561,11 @@
    "summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
    "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
    "date": "2026-12-23T16:59:22+00:00",
-   "image": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/"
+   "image": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+   "plain": {
+    "what": "This is about developers trusting AI tools less even though they use them more.",
+    "why": "It shows developers are cautious about AI's reliability and risks in real work."
+   }
   },
   {
    "id": "5b1e6f8a6060",
@@ -1491,7 +1623,11 @@
    "summary": "Remember the Chicago system font? If you’re a longtime Mac user you might recall the classic Chicago font, which graced Macs as the default Mac OS system font from System 1 all the to System 7.6 (then came Charcoal for MacOS 8, Lucida Grande for Mac OS X, Helvetica Neue for Yosemite, and now San…",
    "url": "https://osxdaily.com/2026/12/23/download-enjoy-the-chicago-pro-font-for-mac/",
    "date": "2026-12-23T09:44:28+00:00",
-   "image": "https://osxdaily.com/2026/12/23/download-enjoy-the-chicago-pro-font-for-mac/"
+   "image": "https://osxdaily.com/2026/12/23/download-enjoy-the-chicago-pro-font-for-mac/",
+   "plain": {
+    "what": "A new version of the Chicago font for Mac, available as both a retro pixelated bitmap and a modern smooth TrueType font.",
+    "why": "Users can install it to access classic and modern font options on their Mac."
+   }
   },
   {
    "id": "a370166cb7bb",
@@ -1513,7 +1649,11 @@
    "summary": "Snowy for Mac, the free app I wrote about last Christmas, now lets you fling snow around your desktop. more…",
    "url": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
    "date": "2026-12-23T03:34:27+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600",
+   "plain": {
+    "what": "A free Mac app that adds snow and Christmas lights to your desktop",
+    "why": "It helps users personalize their Mac with festive visuals and interactive elements"
+   }
   },
   {
    "id": "713a1223cd03",
@@ -1535,7 +1675,11 @@
    "summary": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.",
    "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
    "date": "2026-12-23T00:45:00+00:00",
-   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/A6833C31-7F50-4DDE-97DD-E929009CE625/1024.png"
+   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/A6833C31-7F50-4DDE-97DD-E929009CE625/1024.png",
+   "plain": {
+    "what": "A game with fast combat and a new western-themed area",
+    "why": "Players can now enjoy high-speed action and new story elements across multiple devices."
+   }
   },
   {
    "id": "47c8b3394061",
@@ -1567,7 +1711,7 @@
    "date": "2026-12-22T23:38:30+00:00",
    "image": null,
    "owner": "mustafateam7542",
-   "stars": 534,
+   "stars": 535,
    "language": "Rust",
    "detail": "Outlines Dottxt, structured output, regex constraints, JSON schema, Windows 10/11"
   },
@@ -2035,7 +2179,7 @@
    "date": "2026-12-19T13:24:49+00:00",
    "image": null,
    "owner": "the-shop",
-   "stars": 26218,
+   "stars": 26221,
    "language": null,
    "detail": "MITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, research, prose, benchmarks, datasets, and weights — and reserves every right, including all text-and-data-mining rights (EU 2019/790 Art."
   },
@@ -2493,7 +2637,7 @@
    "date": "2026-12-15T16:09:30+00:00",
    "image": null,
    "owner": "azakhary",
-   "stars": 8952,
+   "stars": 8953,
    "language": "JavaScript",
    "detail": "If it helps you, you can buy me a coffee to help cover server and token costs. It would mean a lot to me!"
   },
@@ -2593,7 +2737,7 @@
    "date": "2026-12-15T00:03:35+00:00",
    "image": null,
    "owner": "walidboulanouar",
-   "stars": 47359,
+   "stars": 47366,
    "language": "Python",
    "detail": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine."
   },
@@ -2637,7 +2781,7 @@
    "date": "2026-12-14T22:23:08+00:00",
    "image": null,
    "owner": "saadkamal",
-   "stars": 9838,
+   "stars": 9843,
    "language": "JavaScript",
    "detail": "Opensky keeps itself up to date. Once a day, it gets new versions from GitHub in the background, about 190 MB each and about 320 MB on a Mac, and installs them when you quit. If you’d rather not wait, press Restart when the bar says an update is ready. It never restarts by itself."
   },
@@ -2741,7 +2885,7 @@
    "date": "2026-12-12T01:26:58+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 25650,
+   "stars": 25700,
    "language": "C",
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
   },
@@ -2885,7 +3029,7 @@
    "date": "2026-12-09T12:52:57+00:00",
    "image": null,
    "owner": "tiann",
-   "stars": 23748,
+   "stars": 23751,
    "language": "C++",
    "detail": ""
   },
@@ -2979,7 +3123,7 @@
    "date": "2026-12-06T05:12:35+00:00",
    "image": null,
    "owner": "HKUDS",
-   "stars": 10053,
+   "stars": 10054,
    "language": "JavaScript",
    "detail": "Algorithms → Big-O Warehouse Choose sorting methods and experience best-case, worst-case, and n log n complexity through real comparisons."
   },
@@ -3021,7 +3165,7 @@
    "date": "2026-12-02T18:09:07+00:00",
    "image": null,
    "owner": "wrong-nebula",
-   "stars": 42201,
+   "stars": 42207,
    "language": "Rust",
    "detail": "In tests of an earlier version with 12 AI models, Sculta scripts passed 95.5% of tasks within three tries, against 79.1% for Blender's Python API, and took 3.5× fewer tokens to write. See all benchmarks."
   },
@@ -3035,7 +3179,7 @@
    "date": "2026-12-02T11:33:28+00:00",
    "image": null,
    "owner": "LewisOrton",
-   "stars": 20280,
+   "stars": 20287,
    "language": "C",
    "detail": "Measured on Apple M3 Pro (macOS 27.2, swift test -c release, commit 55cca6c) on a high-entropy modern desktop workload (1440p120 HEVC, 4K60 HEVC, and impaired 1440p60), driving both Google libwebrtc and TailRTC into the same black-box libwebrtc receiver through a seeded UDP network-impairment proxy…"
   },
@@ -3049,7 +3193,7 @@
    "date": "2026-12-02T08:36:55+00:00",
    "image": null,
    "owner": "mxhm11cr",
-   "stars": 8942,
+   "stars": 8943,
    "language": "C++",
    "detail": "WSM brings Mac applications directly to your Windows desktop. Inspired by the app-focused workflow of WSL, it handles macOS setup, startup and background services for you."
   },
@@ -3083,7 +3227,7 @@
    "date": "2026-11-25T10:35:45+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 8128,
+   "stars": 8130,
    "language": "TypeScript",
    "detail": "OpenGame is the first open-source Super Game Agent — turning DeepSeek (DSH), Claude Code, Codex, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio."
   },
@@ -3161,7 +3305,7 @@
    "date": "2026-11-19T07:20:33+00:00",
    "image": null,
    "owner": "PopostAI",
-   "stars": 13475,
+   "stars": 13481,
    "language": "TypeScript",
    "detail": "The world’s first project that remakes both videos and image posts, built to recreate viral social content."
   },
@@ -3265,7 +3409,7 @@
    "date": "2026-11-05T22:37:07+00:00",
    "image": null,
    "owner": "voyager-so",
-   "stars": 2915,
+   "stars": 2916,
    "language": "Rust",
    "detail": "Against each competitor’s fastest measured settings, vork exported fastest on 9 of 12 clips on NVIDIA L4 and 11 of 12 on Apple M4. 2D benchmark."
   },
@@ -3409,7 +3553,7 @@
    "date": "2026-10-27T12:24:37+00:00",
    "image": null,
    "owner": "anhao",
-   "stars": 13225,
+   "stars": 13229,
    "language": "TypeScript",
    "detail": ""
   },
@@ -3517,7 +3661,7 @@
    "date": "2026-10-18T18:08:48+00:00",
    "image": null,
    "owner": "shinyobjectz",
-   "stars": 8612,
+   "stars": 8613,
    "language": "TypeScript",
    "detail": "The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code."
   },
@@ -3557,7 +3701,7 @@
    "date": "2026-10-14T19:08:14+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 8424,
+   "stars": 8426,
    "language": "Python",
    "detail": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3."
   },
