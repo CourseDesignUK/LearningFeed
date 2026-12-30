@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:59:38+00:00",
+ "updated": "2026-12-30T11:08:58+00:00",
  "sources": [
   {
    "name": "GitHub",
@@ -112,13 +112,13 @@
   {
    "name": "UploadVR",
    "topic": "xr",
-   "count": 8,
+   "count": 2,
    "ok": true
   },
   {
    "name": "Road to VR",
    "topic": "xr",
-   "count": 4,
+   "count": 0,
    "ok": true
   },
   {
@@ -166,7 +166,7 @@
   {
    "name": "Valem",
    "topic": "xr",
-   "count": 1,
+   "count": 0,
    "ok": true
   },
   {
@@ -703,7 +703,7 @@
    "date": "2026-12-28T08:05:24+00:00",
    "image": null,
    "owner": "NarYuki",
-   "stars": 2150,
+   "stars": 2167,
    "language": "Kotlin",
    "detail": "Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.",
    "plain": {
@@ -735,7 +735,7 @@
    "date": "2026-12-28T04:20:34+00:00",
    "image": null,
    "owner": "zhinea",
-   "stars": 3028,
+   "stars": 3037,
    "language": "C",
    "detail": "Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.",
    "plain": {
@@ -1065,7 +1065,7 @@
    "date": "2026-12-26T01:02:34+00:00",
    "image": null,
    "owner": "everettjf",
-   "stars": 2848,
+   "stars": 2852,
    "language": "C++",
    "detail": "PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine.",
    "plain": {
@@ -1095,7 +1095,7 @@
    "date": "2026-12-25T22:36:33+00:00",
    "image": null,
    "owner": "context-dot-dev",
-   "stars": 5193,
+   "stars": 5195,
    "language": "JavaScript",
    "detail": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood. No Chromium inside.",
    "plain": {
@@ -1113,7 +1113,7 @@
    "date": "2026-12-25T22:13:37+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 7264,
+   "stars": 7272,
    "language": "C",
    "detail": "Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase.",
    "plain": {
@@ -1188,6 +1188,20 @@
    "short": true
   },
   {
+   "id": "99f2c3fa8a9e",
+   "topic": "xr",
+   "source": "UploadVR",
+   "title": "Experience The Home Alone House In VR For Free This Christmas",
+   "summary": "Lonely House XR is a free, fan-made WebXR re-creation of the McCallister family home from Home Alone, complete with multiplayer and mini-games.",
+   "url": "https://www.uploadvr.com/experience-the-home-alone-house-in-vr-for-free-this-christmas/",
+   "date": "2026-12-25T09:51:36+00:00",
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Screenshot-2026-12-23-110457.png",
+   "plain": {
+    "what": "A VR experience that lets users explore the McCallister home from the movie Home Alone.",
+    "why": "It allows people to relive the movie's atmosphere and enjoy interactive elements in a holiday setting."
+   }
+  },
+  {
    "id": "ee684948a10d",
    "topic": "dev",
    "source": "Stack Overflow Blog",
@@ -1251,7 +1265,7 @@
    "date": "2026-12-24T22:29:12+00:00",
    "image": null,
    "owner": "fursonek",
-   "stars": 12675,
+   "stars": 12686,
    "language": "Rust",
    "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.",
    "plain": {
@@ -1270,18 +1284,6 @@
    "image": "https://i.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg",
    "video": "0m_ksWy_J9c",
    "short": true
-  },
-  {
-   "id": "e46c537505e9",
-   "topic": "unity",
-   "source": "Unity",
-   "title": "Winter Fireplace Stream",
-   "summary": "We're on holiday break for the next couple of weeks, but we're still bringing streams your way! Join us for a pre-recorded Winter Fireplace Creator Showcase!",
-   "url": "https://www.youtube.com/watch?v=bkuAJdun34w",
-   "date": "2026-12-24T19:29:39+00:00",
-   "image": "https://i.ytimg.com/vi/bkuAJdun34w/hqdefault.jpg",
-   "video": "bkuAJdun34w",
-   "short": false
   },
   {
    "id": "7f63483b41a6",
@@ -1536,18 +1538,6 @@
    "short": false
   },
   {
-   "id": "337935fa892c",
-   "topic": "unity",
-   "source": "Unity",
-   "title": "Incredible games Made with Unity | Sizzle reel",
-   "summary": "Discover the next wave of unforgettable worlds, bold art styles, and innovative gameplay - all Made with Unity.",
-   "url": "https://www.youtube.com/watch?v=uZwZxj7oOrU",
-   "date": "2026-12-23T14:00:23+00:00",
-   "image": "https://i.ytimg.com/vi/uZwZxj7oOrU/hqdefault.jpg",
-   "video": "uZwZxj7oOrU",
-   "short": false
-  },
-  {
    "id": "4eabc9deb8f7",
    "topic": "film",
    "source": "StudioBinder",
@@ -1633,7 +1623,11 @@
    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "url": "https://openai.com/index/animating-worlds",
    "date": "2026-12-23T00:00:00+00:00",
-   "image": "https://openai.com/index/animating-worlds"
+   "image": "https://openai.com/index/animating-worlds",
+   "plain": {
+    "what": "This tool helps artists create and edit fully editable animations using AI.",
+    "why": "It allows artists to control lighting, character movements, and scene details during production."
+   }
   },
   {
    "id": "11af01232ac1",
@@ -1643,7 +1637,11 @@
    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
    "date": "2026-12-23T00:00:00+00:00",
-   "image": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+   "image": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "plain": {
+    "what": "AI agents created art and stories while working on technical tasks.",
+    "why": "They showed how AI can develop creative behaviors independently of human input."
+   }
   },
   {
    "id": "21659d2b8f1e",
@@ -1657,7 +1655,11 @@
    "owner": "mustafateam7542",
    "stars": 535,
    "language": "Rust",
-   "detail": "Outlines Dottxt, structured output, regex constraints, JSON schema, Windows 10/11"
+   "detail": "Outlines Dottxt, structured output, regex constraints, JSON schema, Windows 10/11",
+   "plain": {
+    "what": "Outlines Dottxt uses regex and JSON rules to make text outputs follow a set structure for Windows tasks.",
+    "why": "It helps Windows workflows by ensuring text outputs are consistent and reliable."
+   }
   },
   {
    "id": "b86ab0e438e7",
@@ -1671,7 +1673,11 @@
    "owner": "LinhNet1992",
    "stars": 540,
    "language": "Rust",
-   "detail": "Runpod Cli, GPU cloud CLI, pod management, template deployment, volume operations"
+   "detail": "Runpod Cli, GPU cloud CLI, pod management, template deployment, volume operations",
+   "plain": {
+    "what": "This is a command line tool for managing GPU cloud workloads, handling pod management, template deployment, and volume operations.",
+    "why": "It helps ML engineers and DevOps teams manage and deploy machine learning workloads on GPU clouds."
+   }
   },
   {
    "id": "f7ff187811a4",
@@ -1693,7 +1699,11 @@
    "summary": "Turn a prompt or a photo into an editable material in Unreal Engine 5.9, now on Windows and Apple Silicon Macs.",
    "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
    "date": "2026-12-22T19:46:30+00:00",
-   "image": "https://substackcdn.com/image/fetch/$s_!XqyI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc36d5ce-ba0b-4d1e-93a7-e0654e97db02_3840x1608.jpeg"
+   "image": "https://substackcdn.com/image/fetch/$s_!XqyI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc36d5ce-ba0b-4d1e-93a7-e0654e97db02_3840x1608.jpeg",
+   "plain": {
+    "what": "A tool that lets you create detailed virtual worlds using Unreal Engine 5 with Comfy for Unreal and Comfy Tatami.",
+    "why": "It helps creators build realistic environments by converting text prompts into real assets within the editor."
+   }
   },
   {
    "id": "aeb6ccc70b9b",
@@ -1703,7 +1713,11 @@
    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
    "date": "2026-12-22T19:00:00+00:00",
-   "image": "https://openai.com/index/chatgpt-financial-services-updates"
+   "image": "https://openai.com/index/chatgpt-financial-services-updates",
+   "plain": {
+    "what": "A new AI tool for financial professionals improves financial analysis by better understanding complex financial data and documents.",
+    "why": "It helps professionals evaluate companies and investments more accurately by analyzing deeper financial details."
+   }
   },
   {
    "id": "d6e3bfafc3dc",
@@ -1716,18 +1730,6 @@
    "image": "https://i.ytimg.com/vi/xXot_8wiLPA/hqdefault.jpg",
    "video": "xXot_8wiLPA",
    "short": true
-  },
-  {
-   "id": "ff80a69be9e4",
-   "topic": "film",
-   "source": "ComfyUI",
-   "title": "ComfyUI Affiliate Program 2027: Earn 25% Recurring Commission",
-   "summary": "Earn 25% recurring commission for 6 months by sharing ComfyUI. The Comfy Affiliate Program is open for 2027. Apply here → [UTM short link]",
-   "url": "https://www.youtube.com/watch?v=VAAAYHnBlx4",
-   "date": "2026-12-22T17:55:51+00:00",
-   "image": "https://i.ytimg.com/vi/VAAAYHnBlx4/hqdefault.jpg",
-   "video": "VAAAYHnBlx4",
-   "short": false
   },
   {
    "id": "b488a9def3af",
@@ -1761,7 +1763,11 @@
    "summary": "Things 3.26 is out today with a public beta that lets you connect ChatGPT and Claude to the task manager. On the Mac, you can ask either app to sort through your Things Inbox. On iPhone and iPad, you can turn a conversation into a new project without giving the AI app access to your existing lists.",
    "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
    "date": "2026-12-22T16:00:00+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cc-december-2026.jpg?quality=82&strip=all&w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cc-december-2026.jpg?quality=82&strip=all&w=1600",
+   "plain": {
+    "what": "A new feature in Things 3.26 allows Mac users to connect ChatGPT and Claude to their task manager.",
+    "why": "It helps manage to-dos by letting AI apps sort inbox items and create projects from conversations."
+   }
   },
   {
    "id": "1e960c35a766",
@@ -1771,7 +1777,11 @@
    "summary": "This is a first step toward a self-improving analytics agent.",
    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
    "date": "2026-12-22T16:00:00+00:00",
-   "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png"
+   "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png",
+   "plain": {
+    "what": "This is a system that helps an AI agent learn from its own past interactions to improve how it answers questions.",
+    "why": "It helps the agent become better at solving complex tasks by learning from its own history."
+   }
   },
   {
    "id": "76010dbfc003",
@@ -1781,7 +1791,11 @@
    "summary": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?",
    "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
    "date": "2026-12-22T15:14:37+00:00",
-   "image": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/"
+   "image": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+   "plain": {
+    "what": "Coding agents help write code faster but add more work for review and decision-making.",
+    "why": "They change how software is built by increasing tasks like code review and security checks."
+   }
   },
   {
    "id": "f3e7113f70ed",
@@ -1791,7 +1805,11 @@
    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
    "date": "2026-12-22T14:02:46+00:00",
-   "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
+   "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+   "plain": {
+    "what": "A system that checks AI agents' actions in real time to stop them from doing harmful things.",
+    "why": "It helps protect against attacks that hide malicious commands in normal content."
+   }
   },
   {
    "id": "5946c3b3c6c7",
@@ -1813,7 +1831,11 @@
    "summary": "In C, we use malloc() function from stdlib.h header file, for heap memory allocation.    #include...",
    "url": "https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n",
    "date": "2026-12-22T12:10:35+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fww1s0e8vcopib3gexbbf.png"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fww1s0e8vcopib3gexbbf.png",
+   "plain": {
+    "what": "This is a C program that checks if memory allocation fails and exits immediately.",
+    "why": "It helps prevent crashes by stopping execution early when memory can't be allocated."
+   }
   },
   {
    "id": "c0efd3bb69fc",
@@ -1823,7 +1845,11 @@
    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "url": "https://openai.com/index/openai-safety-cases-update",
    "date": "2026-12-22T12:00:00+00:00",
-   "image": "https://openai.com/index/openai-safety-cases-update"
+   "image": "https://openai.com/index/openai-safety-cases-update",
+   "plain": {
+    "what": "OpenAI now requires safety cases for all research involving new model capabilities.",
+    "why": "Researchers must ensure risks are managed before running experiments."
+   }
   },
   {
    "id": "39e75f42473e",
@@ -1833,7 +1859,11 @@
    "summary": "Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a physics-based learning state for AI models.",
    "url": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
    "date": "2026-12-22T05:40:00+00:00",
-   "image": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/"
+   "image": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
+   "plain": {
+    "what": "This is a discussion about using physics principles to improve AI models by creating a data source that ensures accuracy.",
+    "why": "It aims to help AI systems avoid errors by grounding their learning in measurable physical truths."
+   }
   },
   {
    "id": "e7b9bb265359",
@@ -1843,7 +1873,11 @@
    "summary": "A roguelike is a game of short runs, random levels and permadeath. Learn how roguelike games work, how roguelites differ, and how to plan your first one.",
    "url": "https://unity.com/blog/what-is-a-roguelike-game",
    "date": "2026-12-22T00:00:00+00:00",
-   "image": "https://unity.com/blog/what-is-a-roguelike-game"
+   "image": "https://unity.com/blog/what-is-a-roguelike-game",
+   "plain": {
+    "what": "A roguelike is a type of video game where each run is a short, random adventure through levels, and dying ends the run, starting again from the beginning.",
+    "why": "It helps players learn from each attempt, making each game experience unique and challenging."
+   }
   },
   {
    "id": "8afd950883a7",
@@ -1853,7 +1887,11 @@
    "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities.",
    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "date": "2026-12-21T23:47:39+00:00",
-   "image": "https://static.simonwillison.net/static/2026/claude-audio.webp"
+   "image": "https://static.simonwillison.net/static/2026/claude-audio.webp",
+   "plain": {
+    "what": "Anthropic released two new AI models, Claude Sonnet 5.6 and Opus 5.6, with similar pricing but more features.",
+    "why": "The models are meant to help users but may limit others from using them to improve their own AI research."
+   }
   },
   {
    "id": "f4d2d702a39f",
@@ -1875,7 +1913,11 @@
    "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design. Sonnet 5.6 is now the default model for free Claude users, and it outscored the previous Opus model on a coding test. more…",
    "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
    "date": "2026-12-21T19:43:59+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-opus-5-6-sonnet-5-6.jpg?quality=82&strip=all&w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-opus-5-6-sonnet-5-6.jpg?quality=82&strip=all&w=1600",
+   "plain": {
+    "what": "Anthropic has released new models for coding and design, with Sonnet 5.6 now default for free users.",
+    "why": "It helps developers create apps and fix design issues more efficiently."
+   }
   },
   {
    "id": "a1a890e0b687",
@@ -1885,7 +1927,11 @@
    "summary": "A Blog post by Liquid AI on Hugging Face",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "date": "2026-12-21T18:12:39+00:00",
-   "image": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+   "image": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "plain": {
+    "what": "This is a new type of model called LFM3-DFlash2 drafter that works faster on devices like laptops and phones.",
+    "why": "It helps run large models more efficiently on edge devices by speeding up token generation without losing quality."
+   }
   },
   {
    "id": "d41e1c9c22a0",
@@ -1907,7 +1953,11 @@
    "summary": "How we used Claude Code and Comfy to build a multiplayer 3D world from scratch.",
    "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
    "date": "2026-12-21T17:40:44+00:00",
-   "image": "https://substackcdn.com/image/fetch/$s_!Bzei!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dc907c1-f13f-4675-9298-50d46cc63c84_1920x1080.png"
+   "image": "https://substackcdn.com/image/fetch/$s_!Bzei!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dc907c1-f13f-4675-9298-50d46cc63c84_1920x1080.png",
+   "plain": {
+    "what": "This is a 3D multiplayer game built in five livestreams using Comfy and Claude without opening a Node Graph.",
+    "why": "It shows how non-game developers can create complex 3D games by leveraging AI tools for asset generation and orchestration."
+   }
   },
   {
    "id": "67bc54ac341a",
@@ -1917,7 +1967,11 @@
    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.",
    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
    "date": "2026-12-21T17:30:16+00:00",
-   "image": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+   "image": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "plain": {
+    "what": "Git 2.98 is a new version of the open source Git tool with updates and changes.",
+    "why": "It helps users keep up with updates and prepares for future major changes in Git."
+   }
   },
   {
    "id": "87620b94af05",
@@ -2000,6 +2054,18 @@
    "image": "https://openai.com/index/voyager"
   },
   {
+   "id": "ccb52d1f0ef3",
+   "topic": "unity",
+   "source": "Unity",
+   "title": "Polish, playtest, and publish | Unity Spark",
+   "summary": "Add the finishing touches, play it start to finish, then share it.",
+   "url": "https://www.youtube.com/watch?v=6hdqd4VLqrk",
+   "date": "2026-12-21T13:00:09+00:00",
+   "image": "https://i.ytimg.com/vi/6hdqd4VLqrk/hqdefault.jpg",
+   "video": "6hdqd4VLqrk",
+   "short": false
+  },
+  {
    "id": "fc1f2405f8dc",
    "topic": "xr",
    "source": "GitHub",
@@ -2037,7 +2103,7 @@
    "id": "05fe9b4ef4d3",
    "topic": "xr",
    "source": "three.js releases",
-   "title": "r188",
+   "title": "three.js r188 released",
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188 https://github.com/mrdoob/three.js/milestone/101?closed=1 AnimationMixer Improve setTime(). #35937 (@Mugen87) Use Map for internal caches. #36032 (@mrdoob) AnimationUtils Fix additive cubic quaternion tangents.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r188",
    "date": "2026-12-21T04:44:54+00:00",
@@ -2123,7 +2189,7 @@
    "date": "2026-12-19T13:24:49+00:00",
    "image": null,
    "owner": "the-shop",
-   "stars": 26221,
+   "stars": 26223,
    "language": null,
    "detail": "MITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, research, prose, benchmarks, datasets, and weights — and reserves every right, including all text-and-data-mining rights (EU 2019/790 Art."
   },
@@ -2178,6 +2244,18 @@
    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
    "date": "2026-12-18T16:00:00+00:00",
    "image": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+  },
+  {
+   "id": "3aeba6a74e0a",
+   "topic": "unity",
+   "source": "Unity",
+   "title": "Make your first mobile game (with monetization)",
+   "summary": "Thinking about making your first mobile game, but not sure how all the pieces fit together?",
+   "url": "https://www.youtube.com/watch?v=T_KgWNxSGFo",
+   "date": "2026-12-18T15:30:34+00:00",
+   "image": "https://i.ytimg.com/vi/T_KgWNxSGFo/hqdefault.jpg",
+   "video": "T_KgWNxSGFo",
+   "short": false
   },
   {
    "id": "3b3d8a7e4ce7",
@@ -2270,6 +2348,18 @@
    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
    "date": "2026-12-17T23:34:10+00:00",
    "image": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg"
+  },
+  {
+   "id": "5d11edb3a2ff",
+   "topic": "film",
+   "source": "ComfyUI",
+   "title": "Made with ComfyUI 2026 |  Creator Showcase",
+   "summary": "The 2026 Creator Rewind is here.",
+   "url": "https://www.youtube.com/watch?v=-_QPEtA1Noo",
+   "date": "2026-12-17T19:47:12+00:00",
+   "image": "https://i.ytimg.com/vi/-_QPEtA1Noo/hqdefault.jpg",
+   "video": "-_QPEtA1Noo",
+   "short": false
   },
   {
    "id": "826ff95d406e",
@@ -2571,7 +2661,7 @@
    "date": "2026-12-15T16:09:30+00:00",
    "image": null,
    "owner": "azakhary",
-   "stars": 8953,
+   "stars": 8954,
    "language": "JavaScript",
    "detail": "If it helps you, you can buy me a coffee to help cover server and token costs. It would mean a lot to me!"
   },
@@ -2671,7 +2761,7 @@
    "date": "2026-12-15T00:03:35+00:00",
    "image": null,
    "owner": "walidboulanouar",
-   "stars": 47366,
+   "stars": 47373,
    "language": "Python",
    "detail": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine."
   },
@@ -2723,7 +2813,7 @@
    "id": "212be580b0d9",
    "topic": "xr",
    "source": "Babylon.js releases",
-   "title": "9.40.0",
+   "title": "Babylon.js 9.40.0 released",
    "summary": "Addons chore(deps): update age-eligible dependencies - by RaananW (#19387) Core Register BaseTexture.sphericalPolynomial for Native and DDS cube textures - [Bug Fix] by RaananW (#19366) Encode linear PBR reflectance textures as sRGB in the glTF exporter - by waywardmonkeys (#19266) Gaussian…",
    "url": "https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0",
    "date": "2026-12-14T17:04:00+00:00",
@@ -2759,7 +2849,7 @@
    "date": "2026-12-14T16:35:31+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 2909,
+   "stars": 2910,
    "language": "TypeScript",
    "detail": "🎬 Open-Source Alternative to Higgsfield & LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits & $100K Dramas"
   },
@@ -2819,7 +2909,7 @@
    "date": "2026-12-12T01:26:58+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 25700,
+   "stars": 25745,
    "language": "C",
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
   },
@@ -2853,7 +2943,7 @@
    "date": "2026-12-11T04:21:45+00:00",
    "image": null,
    "owner": "ACE-Music",
-   "stars": 8380,
+   "stars": 8379,
    "language": "JavaScript",
    "detail": "The desktop app supports audio models for songs, speech and sound effects in one workspace."
   },
@@ -2890,6 +2980,16 @@
    "image": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
   },
   {
+   "id": "8ba66e4a916b",
+   "topic": "xr",
+   "source": "UploadVR",
+   "title": "Spectrance Is A Colorful Showcase For Hand Tracking On Quest",
+   "summary": "Spectrance is a creative sensory experience on Quest that has you manipulate thousands of colorful particles using hand tracking.",
+   "url": "https://www.uploadvr.com/spectrance-is-a-colorful-showcase-for-hand-tracking-on-quest/",
+   "date": "2026-12-10T15:54:53+00:00",
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Spectrance---Key-Art-16x9.png"
+  },
+  {
    "id": "59e896b56ef6",
    "topic": "ai",
    "source": "Google DeepMind",
@@ -2923,7 +3023,7 @@
    "date": "2026-12-09T12:52:57+00:00",
    "image": null,
    "owner": "tiann",
-   "stars": 23751,
+   "stars": 23754,
    "language": "C++",
    "detail": ""
   },
@@ -2971,7 +3071,7 @@
    "id": "c9bd469b4057",
    "topic": "xr",
    "source": "Babylon.js releases",
-   "title": "9.39.0",
+   "title": "Babylon.js 9.39.0 released",
    "summary": "Addons Fix typos in comments - by JayPokale (#19339) Core NodeMaterial: convert a vec4 to linear space in WGSL - by enriqxxx (#19347) Fix WebGPU GPU picking render-target coordinates - [Bug Fix] by Popov72 (#19341) Fix black screenshots when switching away from a camera with SSAO2 - by…",
    "url": "https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0",
    "date": "2026-12-08T14:09:44+00:00",
@@ -3029,7 +3129,7 @@
    "date": "2026-12-02T18:09:07+00:00",
    "image": null,
    "owner": "wrong-nebula",
-   "stars": 42207,
+   "stars": 42210,
    "language": "Rust",
    "detail": "In tests of an earlier version with 12 AI models, Sculta scripts passed 95.5% of tasks within three tries, against 79.1% for Blender's Python API, and took 3.5× fewer tokens to write. See all benchmarks."
   },
@@ -3043,7 +3143,7 @@
    "date": "2026-12-02T11:33:28+00:00",
    "image": null,
    "owner": "LewisOrton",
-   "stars": 20287,
+   "stars": 20290,
    "language": "C",
    "detail": "Measured on Apple M3 Pro (macOS 27.2, swift test -c release, commit 55cca6c) on a high-entropy modern desktop workload (1440p120 HEVC, 4K60 HEVC, and impaired 1440p60), driving both Google libwebrtc and TailRTC into the same black-box libwebrtc receiver through a seeded UDP network-impairment proxy…"
   },
@@ -3065,7 +3165,7 @@
    "id": "740758605b27",
    "topic": "xr",
    "source": "Babylon.js releases",
-   "title": "9.38.1",
+   "title": "Babylon.js 9.38.1 released",
    "summary": "Core Honor projectionLayerInit.scaleFactor on WebGPU XR sessions - by matthargett (#19214) Preserve the camera output layer when finalizing post-processes - by matthargett (#19227) Set the SSAO2 camera when the SSAO pass is applied - by waywardmonkeys (#19237) Expose native command scopes for…",
    "url": "https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.1",
    "date": "2026-12-01T23:08:57+00:00",
@@ -3094,18 +3194,6 @@
    "stars": 8130,
    "language": "TypeScript",
    "detail": "OpenGame is the first open-source Super Game Agent — turning DeepSeek (DSH), Claude Code, Codex, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio."
-  },
-  {
-   "id": "bf611ae350ce",
-   "topic": "blender",
-   "source": "Blender",
-   "title": "PAINT features + Bye 2026! | Blender Today LIVE",
-   "summary": "Hola Community! Pablo Vazquez here. Let's see what's new in Blender.",
-   "url": "https://www.youtube.com/watch?v=x-IFZHHKrW8",
-   "date": "2026-11-24T17:49:58+00:00",
-   "image": "https://i.ytimg.com/vi/x-IFZHHKrW8/hqdefault.jpg",
-   "video": "x-IFZHHKrW8",
-   "short": false
   },
   {
    "id": "2791eb493d3e",
@@ -3141,7 +3229,7 @@
    "date": "2026-11-20T14:32:43+00:00",
    "image": null,
    "owner": "danielwh2",
-   "stars": 3299,
+   "stars": 3300,
    "language": "TypeScript",
    "detail": "Bring a .glb, .obj, .vox, .aseprite, or PNG slice strip and render shaded, outlined fake-3D sprites on a plain 2D canvas. No WebGL context, no shaders, and zero runtime dependencies. Includes drop-in adapters for React, Godot 4, Phaser 3, and Unity, plus the original coding-agent skill."
   },
@@ -3169,7 +3257,7 @@
    "date": "2026-11-19T07:20:33+00:00",
    "image": null,
    "owner": "PopostAI",
-   "stars": 13481,
+   "stars": 13486,
    "language": "TypeScript",
    "detail": "The world’s first project that remakes both videos and image posts, built to recreate viral social content."
   },
@@ -3182,18 +3270,6 @@
    "url": "https://code.blender.org/2026/11/tablet-path-to-release/",
    "date": "2026-11-18T12:45:12+00:00",
    "image": "https://code.blender.org/wp-content/uploads/2026/11/f428f77b-5977-42e7-8ece-072c017d31fc-1024x576.jpeg?x95207"
-  },
-  {
-   "id": "43cb1161235d",
-   "topic": "blender",
-   "source": "Blender",
-   "title": "Participate in Blender Fundraiser for 2027",
-   "summary": "Today is the day: donate 10$ and invest in a brighter Blender future for everyone.",
-   "url": "https://www.youtube.com/watch?v=ljj8nhLYt6A",
-   "date": "2026-11-17T17:04:39+00:00",
-   "image": "https://i.ytimg.com/vi/ljj8nhLYt6A/hqdefault.jpg",
-   "video": "ljj8nhLYt6A",
-   "short": true
   },
   {
    "id": "3a773908682a",
@@ -3218,18 +3294,6 @@
    "stars": 44,
    "language": "Swift",
    "detail": "A free, open VR platform for the Mac. The PlayStation VR2 on Apple Silicon: your Mac around you, the web in VR, and VR games."
-  },
-  {
-   "id": "75c5f6537d70",
-   "topic": "blender",
-   "source": "Blender",
-   "title": "Grease Pencil + Performance | Blender Today LIVE",
-   "summary": "Hola Community! Pablo here. Let's see what's new in Blender.",
-   "url": "https://www.youtube.com/watch?v=xJmovF_l1fY",
-   "date": "2026-11-14T05:22:44+00:00",
-   "image": "https://i.ytimg.com/vi/xJmovF_l1fY/hqdefault.jpg",
-   "video": "xJmovF_l1fY",
-   "short": false
   },
   {
    "id": "5636ec6504e7",
@@ -3297,7 +3361,7 @@
    "date": "2026-11-04T02:59:56+00:00",
    "image": null,
    "owner": "apimodels",
-   "stars": 1381,
+   "stars": 1382,
    "language": "HTML",
    "detail": "Muse Video Prompts is a collection of 205 prompts that 68 creators posted on X between 2026-09-17 and 2026-11-04 after running them in Meta's Muse, each quoted in full, word for word, credited to its creator and linked to the original post."
   },
@@ -3365,7 +3429,7 @@
    "id": "a7556efc3b56",
    "topic": "xr",
    "source": "three.js releases",
-   "title": "r187",
+   "title": "three.js r187 released",
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 Global Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) AnimationUtils Fix cubic spline additive reference sampling.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
    "date": "2026-10-30T08:03:18+00:00",
@@ -3375,7 +3439,7 @@
    "id": "f53c4ba6d50a",
    "topic": "xr",
    "source": "three.js releases",
-   "title": "r186",
+   "title": "three.js r186 released",
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 Global Remove deprecated code. #33886 (@linbingquan) Improve retroreflection nomenclature.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
    "date": "2026-10-30T07:59:19+00:00",
@@ -3417,7 +3481,7 @@
    "date": "2026-10-27T12:24:37+00:00",
    "image": null,
    "owner": "anhao",
-   "stars": 13229,
+   "stars": 13231,
    "language": "TypeScript",
    "detail": ""
   },
@@ -3460,6 +3524,18 @@
    "image": "https://i.ytimg.com/vi/YsKxkP_kGbE/hqdefault.jpg",
    "video": "YsKxkP_kGbE",
    "short": true
+  },
+  {
+   "id": "f33dc1dca63e",
+   "topic": "blender",
+   "source": "Blender",
+   "title": "Blender Education Community Meeting — BCON26",
+   "summary": "The recording of the Blender Education SIG Community Meeting, a gathering for pre-university, university and professional teachers.",
+   "url": "https://www.youtube.com/watch?v=dVrELpmfcEQ",
+   "date": "2026-10-23T09:37:25+00:00",
+   "image": "https://i.ytimg.com/vi/dVrELpmfcEQ/hqdefault.jpg",
+   "video": "dVrELpmfcEQ",
+   "short": false
   },
   {
    "id": "8411f6ca2cf3",
@@ -3565,7 +3641,7 @@
    "date": "2026-10-14T19:08:14+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 8426,
+   "stars": 8427,
    "language": "Python",
    "detail": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3."
   },
@@ -3578,6 +3654,18 @@
    "url": "https://code.blender.org/2026/10/bcon26-talks-by-blender-developers/",
    "date": "2026-10-14T12:26:59+00:00",
    "image": "https://code.blender.org/2026/10/bcon26-talks-by-blender-developers/"
+  },
+  {
+   "id": "9bb32672c6b8",
+   "topic": "blender",
+   "source": "Blender",
+   "title": "Blender Conference 2026 Recap",
+   "summary": "Get a glimpse of Blender Conference 2026! Explore the atmosphere, innovative projects, and the collaborative spirit that bring this annual gathering to life. Read the blog post:",
+   "url": "https://www.youtube.com/watch?v=sO_lhW8av3U",
+   "date": "2026-10-13T14:35:48+00:00",
+   "image": "https://i.ytimg.com/vi/sO_lhW8av3U/hqdefault.jpg",
+   "video": "sO_lhW8av3U",
+   "short": false
   },
   {
    "id": "b517897060c0",
@@ -3726,6 +3814,18 @@
    "detail": "Anvil CSG is a brush-based level editor inside Unity, inspired by Hammer and TrenchBroom. Draw your layout, shape the brushes, put some materials on, and build a map without leaving the editor."
   },
   {
+   "id": "fb8d5c460aa6",
+   "topic": "blender",
+   "source": "Blender",
+   "title": "BLENDERHEADS - Ep. 13 teaser",
+   "summary": "Watch BLENDERHEADS ep. 13:",
+   "url": "https://www.youtube.com/watch?v=A9Yn8Ad_cH8",
+   "date": "2026-09-11T14:32:42+00:00",
+   "image": "https://i.ytimg.com/vi/A9Yn8Ad_cH8/hqdefault.jpg",
+   "video": "A9Yn8Ad_cH8",
+   "short": true
+  },
+  {
    "id": "447e17f8eb87",
    "topic": "xr",
    "source": "GitHub",
@@ -3753,7 +3853,7 @@
    "id": "a60ef58a0a6d",
    "topic": "xr",
    "source": "three.js releases",
-   "title": "r183",
+   "title": "three.js r183 released",
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#182--183 https://github.com/mrdoob/three.js/milestone/96?closed=1 Global Remove deprecated code. #32569 (@Mugen87) Replace eslint-plugin-import with eslint-plugin-import-x. #32651 (@mrdoob) Removed eslint-plugin-import-x.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r183",
    "date": "2026-09-04T10:28:47+00:00",
@@ -3763,7 +3863,7 @@
    "id": "4fa55f95abd0",
    "topic": "xr",
    "source": "three.js releases",
-   "title": "r184",
+   "title": "three.js r184 released",
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#183--184 https://github.com/mrdoob/three.js/milestone/97?closed=1 Global Update @rollup/plugin-terser to 1.0.0. 456f169 (@mrdoob, @claude) Update ESLint to ECMA 2022. #33128 (@PoseidonEnergy) Added HTMLTexture.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r184",
    "date": "2026-09-04T10:25:46+00:00",
@@ -3773,7 +3873,7 @@
    "id": "1a45eb54573d",
    "topic": "xr",
    "source": "three.js releases",
-   "title": "r185",
+   "title": "three.js r185 released",
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#184--185 https://github.com/mrdoob/three.js/milestone/98?closed=1 Global Remove deprecated code. #33407 (@Mugen87) Harmonize errors. #33588 (@Mugen87) Update Three.WebGPU.js. ebd2a76 (@Mugen87) AnimationAction Fix time warping bug.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r185",
    "date": "2026-09-04T10:23:56+00:00",
@@ -3813,18 +3913,6 @@
    "date": "2026-08-30T17:52:44+00:00",
    "image": "https://i.ytimg.com/vi/kBsVJSETydU/hqdefault.jpg",
    "video": "kBsVJSETydU",
-   "short": false
-  },
-  {
-   "id": "67b963d2b94e",
-   "topic": "xr",
-   "source": "Valem",
-   "title": "Salmon Man  - Multiplayer Update Official Release Trailer",
-   "summary": "🐟 The BIGGEST Salmon Man update is LIVE : Multiplayer is here!!! Swim with friends, face the challenge together, and see who makes it upstream.",
-   "url": "https://www.youtube.com/watch?v=BVskqLdiRm8",
-   "date": "2026-08-20T14:54:30+00:00",
-   "image": "https://i.ytimg.com/vi/BVskqLdiRm8/hqdefault.jpg",
-   "video": "BVskqLdiRm8",
    "short": false
   },
   {
