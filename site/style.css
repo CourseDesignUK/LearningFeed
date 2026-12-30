@@ -1,7 +1,7 @@
 @font-face{font-family:Schibsted;src:url(fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 900;font-display:swap}
 :root{--bar:calc(56px + env(safe-area-inset-top));font-family:Schibsted,system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
-html,body{height:100%;overflow:hidden;background:#17212b;-webkit-text-size-adjust:100%}
+html,body{height:100%;overflow:hidden;overscroll-behavior-x:none;background:#17212b;-webkit-text-size-adjust:100%}
 button,a{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
 button{border:0;background:none;cursor:pointer}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
@@ -26,7 +26,7 @@ nav button,#open-sources{flex:none;min-height:44px;padding:0 11px;font-weight:60
 nav button[aria-pressed=true]{opacity:1;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
 #open-sources{border-left:1px solid #46545f;border-radius:0;padding-right:4px}
 
-main{position:fixed;inset:var(--bar) 0 0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
+main{position:fixed;inset:var(--bar) 0 0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:none}
 main::-webkit-scrollbar{display:none}
 .boot{color:#eef3f6;padding:40vh 24px;text-align:center}
 .post{height:100%;scroll-snap-align:start;scroll-snap-stop:always;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;overflow:hidden}

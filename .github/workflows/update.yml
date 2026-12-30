@@ -44,7 +44,7 @@ jobs:
           pip install -q llama-cpp-python==0.3.38
           mkdir -p ~/model
           [ -s ~/model/$MODEL ] || { curl -fsSL --retry 3 -o ~/model/part "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/$MODEL" && mv ~/model/part ~/model/$MODEL; }
-          python3 scripts/summarise.py ~/model/$MODEL ${{ github.event_name == 'push' && 420 || 1500 }}
+          python3 scripts/summarise.py ~/model/$MODEL ${{ github.event_name == 'push' && 60 || 1500 }}
       - uses: actions/upload-artifact@v4
         with:
           name: feed

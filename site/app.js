@@ -191,6 +191,9 @@ function reflow() {
   for (const c of next) { feed.insertBefore(c, keep.includes(end) ? null : end); watcher.observe(c); }
 }
 
+const places = {}; // tab -> the post you were on, so changing tabs doesn't lose it
+const current = () => feed.children[Math.round(feed.scrollTop / (feed.clientHeight || 1))]?.dataset.id;
+
 function render() {
   const list = choose();
   watcher.disconnect();
@@ -200,12 +203,15 @@ function render() {
   else if (topic === "saved") cards.push(message("Nothing saved yet", "Choose Save on any post to keep it here on this device.", "See all posts", () => pick("all")));
   else cards.push(message("No posts here yet", "This topic's sources are switched off, or haven't been collected yet.", "Check sources", openSources));
   feed.replaceChildren(...cards);
-  feed.scrollTop = 0;
+  const back = cards.findIndex((c) => c.dataset.id && c.dataset.id === places[topic]);
+  feed.scrollTop = Math.max(0, back) * feed.clientHeight;
   feed.classList.add("smooth");
   cards.forEach((c) => watcher.observe(c));
 }
 
-function pick(t) {
+function pick(t, way = 0) {
+  if (t === topic) delete places[t]; // choosing the tab you're on goes back to its top
+  else places[topic] = current();
   topic = t;
   for (const b of $("#tabs").children) {
     const on = b.dataset.t === t;
@@ -213,6 +219,12 @@ function pick(t) {
     if (on) $("#tabs").scrollLeft = b.offsetLeft - $("#tabs").offsetLeft - 60;
   }
   render();
+  if (way && !matchMedia("(prefers-reduced-motion: reduce)").matches)
+    feed.animate([{ transform: `translateX(${way * 100}%)` }, { transform: "none" }], { duration: 220, easing: "ease-out" });
+}
+function turn(way) {
+  const all = Object.keys(TOPICS), next = all[all.indexOf(topic) + way];
+  if (next) pick(next, way);
 }
 function step(n) {
   const h = feed.clientHeight;
@@ -233,7 +245,7 @@ function openSources() {
 
 $("#forget").onclick = () => { votes = {}; write("votes", votes); toast("For you has been reset"); };
 $("#open-sources").onclick = openSources;
-$("#sources").addEventListener("close", render);
+$("#sources").addEventListener("close", () => { places[topic] = current(); render(); });
 for (const [t, name] of Object.entries(TOPICS)) {
   const b = el("button", { type: "button" }, name);
   b.dataset.t = t; b.onclick = () => pick(t); $("#tabs").append(b);
@@ -242,7 +254,31 @@ addEventListener("keydown", (e) => {
   if ($("#sources").open || e.metaKey || e.ctrlKey || e.altKey) return;
   const n = { ArrowDown: 1, j: 1, PageDown: 1, ArrowUp: -1, k: -1, PageUp: -1 }[e.key];
   if (n) { e.preventDefault(); step(n); }
+  if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); turn(e.key === "ArrowRight" ? 1 : -1); }
 });
+
+/* Swipe left or right to change tab. Swipes from the very edge are left for the browser's own back gesture. */
+let from = null;
+feed.addEventListener("touchstart", (e) => {
+  const t = e.touches[0];
+  from = e.touches.length === 1 && t.clientX > 24 && t.clientX < innerWidth - 24 ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
+}, { passive: true });
+feed.addEventListener("touchcancel", () => { from = null; });
+feed.addEventListener("touchend", (e) => {
+  if (!from) return;
+  const t = e.changedTouches[0], x = t.clientX - from.x, y = t.clientY - from.y, quick = Date.now() - from.at < 700;
+  from = null;
+  if (quick && Math.abs(x) > 55 && Math.abs(x) > Math.abs(y) * 1.8) turn(x < 0 ? 1 : -1);
+});
+/* The same with two fingers on a trackpad. One gesture sends many events, so wait for it to finish. */
+let pushed = 0, moved = false, rest;
+feed.addEventListener("wheel", (e) => {
+  if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+  e.preventDefault();
+  clearTimeout(rest); rest = setTimeout(() => { pushed = 0; moved = false; }, 160);
+  pushed += e.deltaX;
+  if (!moved && Math.abs(pushed) > 60) { moved = true; turn(pushed > 0 ? 1 : -1); }
+}, { passive: false });
 
 const load = (f) => fetch("data/" + f, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
 Promise.allSettled([load("feed.json"), load("tips.json")]).then(([f, t]) => {
