@@ -27,6 +27,12 @@ class Feeds(unittest.TestCase):
         self.assertEqual(got[0]["image"], "https://e.com/a.jpg")
         self.assertEqual((got[1]["topic"], got[1]["image"]), ("mini", "https://e.com/pic.png"))
 
+    def test_gzip(self):
+        import gzip, io
+        from unittest import mock
+        with mock.patch("urllib.request.urlopen", return_value=io.BytesIO(gzip.compress(b"<rss/>"))):
+            self.assertEqual(c.get("https://e.com"), b"<rss/>")
+
     def test_atom(self):
         got = c.parse_feed(ATOM, {"name": "S", "topic": "ai"})
         self.assertEqual((got[0]["url"], got[0]["summary"]), ("https://e.com/z", "Hello there"))

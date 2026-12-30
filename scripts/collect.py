@@ -3,7 +3,7 @@
 One broken source never breaks the feed: its earlier posts are kept and the
 problem is recorded in the "sources" list, which the site shows.
 """
-import concurrent.futures as cf, datetime as dt, email.utils, hashlib, html, json
+import concurrent.futures as cf, datetime as dt, email.utils, gzip, hashlib, html, json
 import os, pathlib, re, sys, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -23,7 +23,9 @@ def get(url, accept="*/*", limit=6_000_000):
     if token and urllib.parse.urlsplit(url).hostname == "api.github.com":
         headers["Authorization"] = "Bearer " + token
     with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=20) as r:
-        return r.read(limit)
+        body = r.read(limit)
+    # Some sites send gzip even when it wasn't asked for.
+    return gzip.decompress(body) if body[:2] == b"\x1f\x8b" else body
 
 
 def web_url(u, base=None):
@@ -121,7 +123,7 @@ def parse_feed(raw, src):
         if not (url and date and title):
             continue
         hay = title + " " + text[:400]
-        if (NOW - date).days > CFG["max_age_days"] or BLOCK.search(title):
+        if (NOW - date).days > src.get("max_age_days", CFG["max_age_days"]) or BLOCK.search(title):
             continue
         if src.get("require") and not re.search(src["require"], hay, re.I):
             continue
@@ -216,7 +218,7 @@ def papers():
 
 def devto():
     out = []
-    for a in json.loads(get("https://dev.to/api/articles?top=7&per_page=30")):
+    for a in json.loads(get("https://dev.to/api/articles?tag=tutorial&top=14&per_page=30")):
         if BLOCK.search(a["title"]) or a.get("language", "en") != "en" or a.get("positive_reactions_count", 0) < 25:
             continue
         out.append(item("dev", "DEV Community", a["title"], shorten(a.get("description", "")), a["url"],
@@ -243,6 +245,8 @@ def main():
             print(f"{'ok  ' if err is None else 'FAIL'} {name:28} {len(got):3} {err or ''}")
     failed = {"GitHub" if s["name"].startswith("GitHub AI") else s["name"] for s in status if not s["ok"]}
     for i in old["items"]:
+        if BLOCK.search(i["title"]) or any(s["name"] == i["source"] and s.get("block") and re.search(s["block"], i["title"], re.I) for s in CFG["feeds"]):
+            continue  # filters may have been tightened since it was collected
         # GitHub is a live ranking, so only keep old repositories if the search itself failed.
         if (i["source"] != "GitHub" or "GitHub" in failed) and (NOW - when(i["date"])).days <= CFG["keep_days"]:
             items.setdefault(i["id"], i)
