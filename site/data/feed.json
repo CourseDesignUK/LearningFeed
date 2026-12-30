@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:28:57+00:00",
+ "updated": "2026-12-30T19:45:44+00:00",
  "sources": [
   {
    "name": "GitHub",
@@ -28,7 +28,7 @@
   {
    "name": "MacRumors",
    "topic": "mac",
-   "count": 0,
+   "count": 1,
    "ok": true
   },
   {
@@ -52,7 +52,7 @@
   {
    "name": "Apple Developer",
    "topic": "dev",
-   "count": 7,
+   "count": 6,
    "ok": true
   },
   {
@@ -88,7 +88,7 @@
   {
    "name": "Google DeepMind",
    "topic": "ai",
-   "count": 12,
+   "count": 10,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "No Film School",
    "topic": "film",
-   "count": 11,
+   "count": 12,
    "ok": true
   },
   {
@@ -220,6 +220,176 @@
  ],
  "items": [
   {
+   "id": "53c9ba9b96a8",
+   "topic": "film",
+   "source": "ComfyUI",
+   "title": "ASUS ProArt RTX Spark × ComfyUl: From First Reference to Final Frame",
+   "summary": "ProArt is designed for creators. The new ProArt laptop with RTX Spark brings ComfyUl artists the memory for larger models and complex workflows, wherever they work.",
+   "url": "https://www.youtube.com/watch?v=PL3zDgzep0w",
+   "date": "2026-12-30T19:24:55+00:00",
+   "image": "https://i.ytimg.com/vi/PL3zDgzep0w/hqdefault.jpg",
+   "video": "PL3zDgzep0w",
+   "short": true
+  },
+  {
+   "id": "84d78e5a7554",
+   "topic": "film",
+   "source": "No Film School",
+   "title": "A Glossary of Terms For Directing Your Chase Scenes",
+   "summary": "I spent the last year working on a lot of commercials, and many of them have chase scenes. When I wasn't doing that, I wrote them into my screenplays. As it turns out, everyone loves a great chase.",
+   "url": "https://nofilmschool.com/directing-your-chase-scenes",
+   "date": "2026-12-30T18:00:04+00:00",
+   "image": "https://nofilmschool.com/media-library/terms-for-directing-your-chase-scenes.jpg?id=68964200&width=980",
+   "plain": {
+    "what": "This is a list of terms used in directing chase scenes for movies and TV shows.",
+    "why": "It helps directors communicate clearly with their crew to ensure safety and smooth filming."
+   }
+  },
+  {
+   "id": "ccee65ce3a66",
+   "topic": "blender",
+   "source": "Blender",
+   "title": "Blender Open Movies: The 20 Years Supercut",
+   "summary": "Watch two decades of open filmmaking unfold in the Blender Open Movies supercut. Thank you to the artists, developers, contributors, and millions of viewers who made it possible.",
+   "url": "https://www.youtube.com/watch?v=3trVIC9WjO8",
+   "date": "2026-12-30T16:15:01+00:00",
+   "image": "https://i.ytimg.com/vi/3trVIC9WjO8/hqdefault.jpg",
+   "video": "3trVIC9WjO8",
+   "short": false
+  },
+  {
+   "id": "787df73947ca",
+   "topic": "mac",
+   "source": "MacRumors",
+   "title": "Free App Turns Your MacBook Into an Accordion",
+   "summary": "A new Mac app called Lidcordion lets you play your MacBook like an accordion, with the lid doubling as the instrument's bellows. To play, you hold the MacBook sideways and press the keys with one hand while opening and closing the lid with the other. Pressing a key alone produces no sound.",
+   "url": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/",
+   "date": "2026-12-30T16:00:40+00:00",
+   "image": "https://images.macrumors.com/article-new/2026/12/lidcordion-macbook-pro-app.png",
+   "plain": {
+    "what": "A app turns a MacBook into an accordion by using its lid angle sensor.",
+    "why": "It lets users play music with their MacBook's lid as bellows."
+   }
+  },
+  {
+   "id": "67bd480ca192",
+   "topic": "mini",
+   "source": "MacMost",
+   "title": "How To Clean Up Your Photos Library",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=Wu3fNkpA02U",
+   "date": "2026-12-30T16:00:10+00:00",
+   "image": "https://i.ytimg.com/vi/Wu3fNkpA02U/hqdefault.jpg",
+   "video": "Wu3fNkpA02U",
+   "short": false
+  },
+  {
+   "id": "38fd1b18e825",
+   "topic": "dev",
+   "source": "GitHub Blog",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "date": "2026-12-30T16:00:00+00:00",
+   "image": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "plain": {
+    "what": "This is about how coding agents, automation, and Git work together in GitHub.",
+    "why": "It helps developers manage code changes and automate tasks in repositories."
+   }
+  },
+  {
+   "id": "effbfa687358",
+   "topic": "blender",
+   "source": "BlenderNation",
+   "title": "Reevee: A New Renderer Written in Rust and Metal",
+   "summary": "Strictly speaking, this is a non-Blender story, but I think you'll find this interesting! Chris Weiler built Reevee, a renderer written in Rust and Metal, because rendering his animated films about building houses took too long.",
+   "url": "https://www.blendernation.com/2026/12/30/reevee-a-new-renderer-written-in-rust-and-metal/",
+   "date": "2026-12-30T16:00:00+00:00",
+   "image": "https://www.blendernation.com/2026/12/30/reevee-a-new-renderer-written-in-rust-and-metal/",
+   "plain": {
+    "what": "Reevee is a new renderer written in Rust and Metal for creating animated films.",
+    "why": "It helps animators speed up rendering by using a specialized engine in Blender."
+   }
+  },
+  {
+   "id": "3bf64c825298",
+   "topic": "film",
+   "source": "No Film School",
+   "title": "Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option",
+   "summary": "As we wrap up our holiday travels, those of us who brought camera gear know firsthand how stressful traveling with cameras and gear can be. That is, stressful if you don’t have the right camera bags or travel cases to keep your gear safe and secure.",
+   "url": "https://nofilmschool.com/shape-dry-camera-bag",
+   "date": "2026-12-30T15:48:36+00:00",
+   "image": "https://nofilmschool.com/media-library/black-sharp-tool-bag-with-a-water-bottle-shown-resisting-heavy-rain-and-splashes.jpg?id=69049726&width=980",
+   "plain": {
+    "what": "This is a camera bag designed to keep equipment safe and dry during travel.",
+    "why": "It helps travelers protect their cameras and accessories from weather and damage."
+   }
+  },
+  {
+   "id": "049205a965d4",
+   "topic": "dev",
+   "source": "Stack Overflow Blog",
+   "title": "Building shared coding guidelines for AI (and people too)",
+   "summary": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.",
+   "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+   "date": "2026-12-30T15:00:00+00:00",
+   "image": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+   "plain": {
+    "what": "This is about creating clear rules for AI coding tools and people to follow when writing code.",
+    "why": "It helps ensure code is consistent and follows best practices across an organization."
+   }
+  },
+  {
+   "id": "be01bddf92df",
+   "topic": "unity",
+   "source": "Unity",
+   "title": "Bring 3D models into 2D games | Unity prop swap tutorial",
+   "summary": "Learn how to seamlessly integrate 3D models and materials into a 2D scene using Unity! Building upon the Bunny Blitz sample project, this tutorial walks through controlling draw order, setting up 2D…",
+   "url": "https://www.youtube.com/watch?v=HKGes8Js63A",
+   "date": "2026-12-30T14:00:15+00:00",
+   "image": "https://i.ytimg.com/vi/HKGes8Js63A/hqdefault.jpg",
+   "video": "HKGes8Js63A",
+   "short": false
+  },
+  {
+   "id": "449fc760e389",
+   "topic": "film",
+   "source": "StudioBinder",
+   "title": "Your call sheet status, one glance from the dashboard",
+   "summary": "Check who hasn't confirmed before call time, not after. Crew confirm the call sheet themselves, and your Dashboard shows the count for every upcoming shoot day.",
+   "url": "https://www.youtube.com/watch?v=EHrBL_a8-DY",
+   "date": "2026-12-30T13:03:06+00:00",
+   "image": "https://i.ytimg.com/vi/EHrBL_a8-DY/hqdefault.jpg",
+   "video": "EHrBL_a8-DY",
+   "short": true
+  },
+  {
+   "id": "8fbe42bc6869",
+   "topic": "unity",
+   "source": "Code Monkey",
+   "title": "Localize your game! Don't miss on 61% of Steams audience!",
+   "summary": "❤️ FREE Complete Courses",
+   "url": "https://www.youtube.com/watch?v=qQoH6qsl9Zc",
+   "date": "2026-12-30T13:00:12+00:00",
+   "image": "https://i.ytimg.com/vi/qQoH6qsl9Zc/hqdefault.jpg",
+   "video": "qQoH6qsl9Zc",
+   "short": true
+  },
+  {
+   "id": "2ae6a98d6794",
+   "topic": "blender",
+   "source": "BlenderNation",
+   "title": "New Blender Secrets course: 90s Gamepad Modeling",
+   "summary": "Blender Secrets’ new 90s Gamepad Modeling Course shows how to turn a 3D scan of a classic controller into an accurate model and product renders. The course is available now for $69 USD plus VAT. Source",
+   "url": "https://www.blendernation.com/2026/12/30/new-blender-secrets-course-90s-gamepad-modeling/",
+   "date": "2026-12-30T12:00:00+00:00",
+   "image": "https://www.blendernation.com/2026/12/30/new-blender-secrets-course-90s-gamepad-modeling/",
+   "plain": {
+    "what": "A course teaching how to model a 90s gamepad from a 3D scan and create renders.",
+    "why": "It helps users learn 3D modeling techniques for gamepad design and visualization."
+   }
+  },
+  {
    "id": "165a643fb7ec",
    "topic": "blender",
    "source": "BlenderNation",
@@ -245,6 +415,34 @@
    "plain": {
     "what": "A roundup of top Mac articles from 2026 focusing on hardware, storage, macOS updates, and recovery.",
     "why": "Helps users understand Mac maintenance, updates, and storage management."
+   }
+  },
+  {
+   "id": "20633774dd19",
+   "topic": "unity",
+   "source": "Unity Blog",
+   "title": "50 video game ideas to start from, by genre",
+   "summary": "Find 50 video game ideas sorted into 10 genres, each with thought starters to make it yours, and how to start building your favorite one in Unity Spark.",
+   "url": "https://unity.com/blog/50-video-game-ideas",
+   "date": "2026-12-30T00:00:00+00:00",
+   "image": "https://unity.com/blog/50-video-game-ideas",
+   "plain": {
+    "what": "This is a list of 50 video game ideas grouped by genre, helping beginners start with small, manageable concepts.",
+    "why": "It helps new game creators by providing structured ideas to build upon, making it easier to create their first game."
+   }
+  },
+  {
+   "id": "bba62d993c99",
+   "topic": "film",
+   "source": "No Film School",
+   "title": "Don’t Be Afraid of Beating Up Your Film Negative",
+   "summary": "I am an emotionally reactive person when it comes to making creative decisions in my cinematography. If I’m trying out new lenses, film stocks, or digital sensors, I struggle to create a connection when I’m in the clinical, chart-based setting of a rental house prep floor.",
+   "url": "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative",
+   "date": "2026-12-29T22:00:03+00:00",
+   "image": "https://nofilmschool.com/media-library/celluloid.jpg?id=34060041&width=980",
+   "plain": {
+    "what": "This is a technique where you adjust film development to change how light-sensitive the film appears.",
+    "why": "It helps filmmakers control image grain and contrast when testing film stocks in controlled conditions."
    }
   },
   {
@@ -401,7 +599,7 @@
    "date": "2026-12-29T09:47:29+00:00",
    "image": null,
    "owner": "andrew-babo",
-   "stars": 2126,
+   "stars": 2128,
    "language": "TypeScript",
    "detail": "GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.",
    "plain": {
@@ -533,6 +731,34 @@
    "plain": {
     "what": "A new method using large language models to generate videos by directly writing and executing code to create realistic video frames.",
     "why": "Helps create physically consistent videos without complex 3D simulations or external tools."
+   }
+  },
+  {
+   "id": "78ce597c98bb",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "summary": "LossSlice accelerates multi-turn agent fine-tuning and policy updates by updating only supervised positions in upper layers that access context through shared key-value states, while preserving gradients and enabling low-cost depth via repeated read-only layers.",
+   "url": "https://huggingface.co/papers/2612.46746",
+   "date": "2026-12-28T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46746.png",
+   "plain": {
+    "what": "A method to reduce training cost by keeping context access without updating all positions in Transformers.",
+    "why": "It helps speed up fine-tuning and policy updates by focusing on relevant parts of the model."
+   }
+  },
+  {
+   "id": "95ec6a4068ab",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "summary": "MemGist is a native memory architecture that combines hybrid latent and verbatim memory with autonomous management to improve long-term memory efficiency and recall in large language models.",
+   "url": "https://huggingface.co/papers/2612.45943",
+   "date": "2026-12-28T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45943.png",
+   "plain": {
+    "what": "MemGist is a memory system for large language models that helps them remember and use past information efficiently.",
+    "why": "It improves how LLMs handle long-term interactions by managing memory better and faster."
    }
   },
   {
@@ -703,7 +929,7 @@
    "date": "2026-12-28T08:05:24+00:00",
    "image": null,
    "owner": "NarYuki",
-   "stars": 2192,
+   "stars": 2605,
    "language": "Kotlin",
    "detail": "Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.",
    "plain": {
@@ -735,8 +961,8 @@
    "date": "2026-12-28T04:20:34+00:00",
    "image": null,
    "owner": "zhinea",
-   "stars": 3067,
-   "language": "C",
+   "stars": 3516,
+   "language": "Rust",
    "detail": "Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.",
    "plain": {
     "what": "A small Android emulator that runs apps directly in memory without needing a full phone system.",
@@ -786,20 +1012,6 @@
    }
   },
   {
-   "id": "cc6504d04dd5",
-   "topic": "ai",
-   "source": "Hugging Face Papers",
-   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-   "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
-   "url": "https://huggingface.co/papers/2612.45409",
-   "date": "2026-12-27T19:00:00+00:00",
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
-   "plain": {
-    "what": "YiMu is a system that creates real-time video of avatars based on audio and text commands.",
-    "why": "It helps users control digital avatars in videos using voice and text input."
-   }
-  },
-  {
    "id": "30971d49f5af",
    "topic": "ai",
    "source": "Hugging Face Papers",
@@ -811,6 +1023,20 @@
    "plain": {
     "what": "A method to reconstruct 3D hand movements from a single camera video using generated views.",
     "why": "Helps in understanding hand-object interactions in videos with limited views."
+   }
+  },
+  {
+   "id": "cc6504d04dd5",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
+   "url": "https://huggingface.co/papers/2612.45409",
+   "date": "2026-12-27T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
+   "plain": {
+    "what": "YiMu is a system that creates real-time video of avatars based on audio and text commands.",
+    "why": "It helps users control digital avatars in videos using voice and text input."
    }
   },
   {
@@ -847,7 +1073,7 @@
    "date": "2026-12-27T17:49:36+00:00",
    "image": null,
    "owner": "ampstaffbarrow83",
-   "stars": 85,
+   "stars": 86,
    "language": "Rust",
    "detail": "",
    "plain": {
@@ -952,20 +1178,6 @@
    }
   },
   {
-   "id": "c50bcc75fb50",
-   "topic": "ai",
-   "source": "Hugging Face Papers",
-   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-   "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets.",
-   "url": "https://huggingface.co/papers/2612.43788",
-   "date": "2026-12-26T19:00:00+00:00",
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43788.png",
-   "plain": {
-    "what": "A method to efficiently evaluate AI models by adapting how much testing they do based on their performance and noise levels.",
-    "why": "Helps AI systems improve faster by using less testing while still getting reliable results."
-   }
-  },
-  {
    "id": "37ed2f2bd6b6",
    "topic": "ai",
    "source": "Hugging Face Papers",
@@ -977,6 +1189,20 @@
    "plain": {
     "what": "A method to improve robot training by re-rendering videos with quality checks.",
     "why": "Helps robots learn actions in varied environments by ensuring video data is reliable."
+   }
+  },
+  {
+   "id": "c50bcc75fb50",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets.",
+   "url": "https://huggingface.co/papers/2612.43788",
+   "date": "2026-12-26T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43788.png",
+   "plain": {
+    "what": "A method to efficiently evaluate AI models by adapting how much testing they do based on their performance and noise levels.",
+    "why": "Helps AI systems improve faster by using less testing while still getting reliable results."
    }
   },
   {
@@ -1065,7 +1291,7 @@
    "date": "2026-12-26T01:02:34+00:00",
    "image": null,
    "owner": "everettjf",
-   "stars": 2867,
+   "stars": 3242,
    "language": "C++",
    "detail": "PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine.",
    "plain": {
@@ -1095,7 +1321,7 @@
    "date": "2026-12-25T22:36:33+00:00",
    "image": null,
    "owner": "context-dot-dev",
-   "stars": 5201,
+   "stars": 5437,
    "language": "JavaScript",
    "detail": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood. No Chromium inside.",
    "plain": {
@@ -1113,7 +1339,7 @@
    "date": "2026-12-25T22:13:37+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 7286,
+   "stars": 7574,
    "language": "C",
    "detail": "Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase.",
    "plain": {
@@ -1145,7 +1371,7 @@
    "date": "2026-12-25T16:00:50+00:00",
    "image": null,
    "owner": "rysana-os",
-   "stars": 2103,
+   "stars": 2132,
    "language": "C++",
    "detail": "This release has binaries for x86-64 (2013+) Linux and, experimental, arm64 Linux, macOS on Apple silicon and x86-64 Windows. On other machines, build from source."
   },
@@ -1251,7 +1477,7 @@
    "date": "2026-12-25T02:53:11+00:00",
    "image": null,
    "owner": "brocketdesign",
-   "stars": 1706,
+   "stars": 1733,
    "language": "Swift",
    "detail": "Your mouse pointer, replaced by a little cat that runs after your mouse. Or a fox. Or a bunny."
   },
@@ -1265,7 +1491,7 @@
    "date": "2026-12-24T22:29:12+00:00",
    "image": null,
    "owner": "fursonek",
-   "stars": 12702,
+   "stars": 13081,
    "language": "Rust",
    "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.",
    "plain": {
@@ -1352,6 +1578,24 @@
    "short": false
   },
   {
+   "id": "610d013faca3",
+   "topic": "github",
+   "source": "GitHub",
+   "title": "OpenFactory",
+   "summary": "The open standard for AI factories, running on the AI plans you already pay for.",
+   "url": "https://github.com/AgentlyLabs/OpenFactory",
+   "date": "2026-12-24T15:28:49+00:00",
+   "image": null,
+   "owner": "AgentlyLabs",
+   "stars": 1321,
+   "language": "JavaScript",
+   "detail": "Running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal. One AI builds, another reviews, and you make the decisions.",
+   "plain": {
+    "what": "This tool connects multiple AI models in one place to help with coding.",
+    "why": "It allows users to use different AI models together for coding tasks."
+   }
+  },
+  {
    "id": "ba3c60524513",
    "topic": "unity",
    "source": "Code Monkey",
@@ -1373,7 +1617,7 @@
    "date": "2026-12-24T12:09:19+00:00",
    "image": null,
    "owner": "yetone",
-   "stars": 8190,
+   "stars": 8260,
    "language": "Go",
    "detail": "Alma is an AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone.",
    "plain": {
@@ -1397,24 +1641,6 @@
    "plain": {
     "what": "This is a tool for planning life in Canada with guides in English and Russian.",
     "why": "It helps newcomers prepare for their first weeks in Canada."
-   }
-  },
-  {
-   "id": "4c45160fcf9d",
-   "topic": "github",
-   "source": "GitHub",
-   "title": "paywall-expert",
-   "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "url": "https://github.com/adaptyteam/paywall-expert",
-   "date": "2026-12-24T01:17:11+00:00",
-   "image": null,
-   "owner": "adaptyteam",
-   "stars": 1272,
-   "language": "Python",
-   "detail": "Judged on conversion, you would have dropped a price that may earn more. Judged on revenue alone, you would have shipped it too early.",
-   "plain": {
-    "what": "This is a tool that helps decide whether to launch, delay, or cancel a product based on sales and revenue.",
-    "why": "It helps businesses make decisions about when to release new features or products."
    }
   },
   {
@@ -1653,7 +1879,7 @@
    "date": "2026-12-22T23:38:30+00:00",
    "image": null,
    "owner": "mustafateam7542",
-   "stars": 537,
+   "stars": 570,
    "language": "Rust",
    "detail": "Outlines Dottxt, structured output, regex constraints, JSON schema, Windows 10/11",
    "plain": {
@@ -1671,7 +1897,7 @@
    "date": "2026-12-22T23:36:36+00:00",
    "image": null,
    "owner": "LinhNet1992",
-   "stars": 543,
+   "stars": 574,
    "language": "Rust",
    "detail": "Runpod Cli, GPU cloud CLI, pod management, template deployment, volume operations",
    "plain": {
@@ -1920,6 +2146,20 @@
    }
   },
   {
+   "id": "9dad24a0ed6f",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+   "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success.",
+   "url": "https://huggingface.co/papers/2612.37570",
+   "date": "2026-12-21T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37570.png",
+   "plain": {
+    "what": "A method to improve how rewards are assigned to actions in long-term reinforcement learning for large language models.",
+    "why": "It helps models perform better in tasks requiring long-term planning by focusing on key errors and corrections."
+   }
+  },
+  {
    "id": "a1a890e0b687",
    "topic": "ai",
    "source": "Hugging Face",
@@ -2109,7 +2349,7 @@
    "owner": "neokrasav4ik",
    "stars": 46,
    "language": "TypeScript",
-   "detail": "24 of them have their own settings built in. The other 76 are marked with \\: tab2vr works out by itself how to show and control these. They were played through their first minutes with controllers only, with an emulated headset. Their buttons are in Games that are not on the list.",
+   "detail": "24 of them have their own settings built in. The other 79 are marked with \\: tab2vr works out by itself how to show and control these. They were played through their first minutes with controllers only, with an emulated headset. Their buttons are in Games that are not on the list.",
    "plain": {
     "what": "A browser extension that adds VR to websites without it, allowing games to be played in VR.",
     "why": "It helps users play VR games on sites that don't support VR natively."
@@ -2265,7 +2505,7 @@
    "date": "2026-12-19T13:24:49+00:00",
    "image": null,
    "owner": "the-shop",
-   "stars": 26226,
+   "stars": 26303,
    "language": null,
    "detail": "MITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, research, prose, benchmarks, datasets, and weights — and reserves every right, including all text-and-data-mining rights (EU 2019/790 Art.",
    "plain": {
@@ -2295,7 +2535,11 @@
    "summary": "Explore what it takes to work effectively with agents.",
    "url": "https://developer.apple.com/news/?id=35iax50x",
    "date": "2026-12-18T20:00:07+00:00",
-   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
+   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png",
+   "plain": {
+    "what": "This is a series of videos explaining how to use agents in coding.",
+    "why": "It helps people learn to use agents for coding tasks."
+   }
   },
   {
    "id": "a4c8e3cfdfa7",
@@ -2305,7 +2549,11 @@
    "summary": "Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation. The makers of the popular Spotlight alternative have released a separate Mac app for longer tasks. Meanwhile, Raycast for iOS added Clipboard History in the latest update. more…",
    "url": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
    "date": "2026-12-18T19:24:24+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-agents.jpg?quality=82&strip=all&w=1200"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-agents.jpg?quality=82&strip=all&w=1200",
+   "plain": {
+    "what": "Raycast Agents is a free Mac app that lets you switch between Claude and ChatGPT without starting new conversations.",
+    "why": "It helps developers and teams work with AI tools more efficiently by letting them switch models quickly."
+   }
   },
   {
    "id": "e53d259b9224",
@@ -2327,7 +2575,11 @@
    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
    "date": "2026-12-18T16:00:00+00:00",
-   "image": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+   "image": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "plain": {
+    "what": "This is a way to add custom checks to find code issues using CodeQL.",
+    "why": "Developers can customize how CodeQL scans their projects for vulnerabilities."
+   }
   },
   {
    "id": "3aeba6a74e0a",
@@ -2349,7 +2601,11 @@
    "summary": "RapidWeaver Elements 4 is out this week with a clever use for AI. You can now ask Claude or Codex to add a feature to any of the Mac website builder’s built-in components. more…",
    "url": "https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes/",
    "date": "2026-12-18T14:10:41+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/elements.webp?w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/elements.webp?w=1600",
+   "plain": {
+    "what": "RapidWeaver Elements 4 lets you use AI to add effects to website components without coding.",
+    "why": "It helps users create dynamic website features quickly with built-in AI tools."
+   }
   },
   {
    "id": "d260eca4635c",
@@ -2359,7 +2615,11 @@
    "summary": "Need to install Linux on your Mac? Maybe it’s for work, a project, pleasure, or perhaps you just want to play around with a new Linux version, or explore an entirely new operating system in a safe and self-contained way?",
    "url": "https://osxdaily.com/2026/12/18/quickly-create-a-linux-vm-on-mac-with-virtualbuddy/",
    "date": "2026-12-18T11:44:02+00:00",
-   "image": "https://osxdaily.com/2026/12/18/quickly-create-a-linux-vm-on-mac-with-virtualbuddy/"
+   "image": "https://osxdaily.com/2026/12/18/quickly-create-a-linux-vm-on-mac-with-virtualbuddy/",
+   "plain": {
+    "what": "VirtualBuddy helps create Linux VMs on Mac for easy testing.",
+    "why": "It allows safe, isolated Linux environments without affecting the Mac."
+   }
   },
   {
    "id": "7937d54a3be5",
@@ -2369,7 +2629,11 @@
    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "date": "2026-12-18T11:30:00+00:00",
-   "image": "https://openai.com/index/human-oversight-of-ai-research"
+   "image": "https://openai.com/index/human-oversight-of-ai-research",
+   "plain": {
+    "what": "This is about how humans monitor AI systems in research.",
+    "why": "Researchers need to understand AI decisions to stay in control."
+   }
   },
   {
    "id": "d7e1ba763c15",
@@ -2379,7 +2643,11 @@
    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
    "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "date": "2026-12-18T08:00:00+00:00",
-   "image": "https://openai.com/index/how-we-built-intelligent-ui"
+   "image": "https://openai.com/index/how-we-built-intelligent-ui",
+   "plain": {
+    "what": "We built a system to let ChatGPT show more visual and interactive answers.",
+    "why": "It helps users better understand complex ideas through visual tools."
+   }
   },
   {
    "id": "3aeade938fba",
@@ -2389,7 +2657,11 @@
    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
    "date": "2026-12-18T08:00:00+00:00",
-   "image": "https://openai.com/index/introducing-gpt-live-1-2"
+   "image": "https://openai.com/index/introducing-gpt-live-1-2",
+   "plain": {
+    "what": "A new voice model that can listen, speak, and see simultaneously",
+    "why": "It helps users interact with ChatGPT using live video and screen sharing for real-time tasks."
+   }
   },
   {
    "id": "33fe4d9fd4d3",
@@ -2411,7 +2683,11 @@
    "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
    "date": "2026-12-18T00:00:00+00:00",
-   "image": "https://huggingface.co/blog/qwen4-harness-adapters"
+   "image": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "plain": {
+    "what": "This is a method to improve coding efficiency by training a single adapter for different reasoning levels in an AI agent.",
+    "why": "It helps reduce output tokens and tool calls per task, improving scores on coding benchmarks."
+   }
   },
   {
    "id": "0165caa7f298",
@@ -2421,7 +2697,11 @@
    "summary": "Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.",
    "url": "https://unity.com/blog/elm-park-labs-vr-training",
    "date": "2026-12-18T00:00:00+00:00",
-   "image": "https://unity.com/blog/elm-park-labs-vr-training"
+   "image": "https://unity.com/blog/elm-park-labs-vr-training",
+   "plain": {
+    "what": "Elm Park Labs used AI to help experts create VR training modules directly in Unity.",
+    "why": "AI tools let experts shape training without developers, speeding up development and reducing errors."
+   }
   },
   {
    "id": "60eecbf2d5b0",
@@ -2431,7 +2711,11 @@
    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
    "date": "2026-12-17T23:34:10+00:00",
-   "image": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg"
+   "image": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg",
+   "plain": {
+    "what": "GitHub Copilot Fusion selects models based on task and effort level, and offers new features like cloud sandboxes and code review tools.",
+    "why": "Developers can improve efficiency and code quality with advanced AI integration and automation."
+   }
   },
   {
    "id": "5d11edb3a2ff",
@@ -2453,7 +2737,11 @@
    "summary": "A Blog post by Ai2 on Hugging Face",
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "date": "2026-12-17T19:24:18+00:00",
-   "image": "https://huggingface.co/blog/allenai/molmo3-vllm"
+   "image": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "plain": {
+    "what": "This is a project to adapt Molmo 3 into vLLM, adding new features for 3D tasks.",
+    "why": "It helps improve how AI models handle visual and spatial tasks."
+   }
   },
   {
    "id": "f4110be563fa",
@@ -2463,7 +2751,11 @@
    "summary": "A Blog post by IBM Granite on Hugging Face",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "date": "2026-12-17T17:52:43+00:00",
-   "image": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+   "image": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "plain": {
+    "what": "Granite Switch 4.1.2 improves model decision-making by combining small Switch models with closed frontier models.",
+    "why": "It helps enterprise AI agents like AskIBM route tasks faster and more accurately."
+   }
   },
   {
    "id": "36b53481b677",
@@ -2473,7 +2765,11 @@
    "summary": "Adaptive Dark Mode is a great new feature that automatically changes a websites appearance into dark mode when the Mac is in Dark Mode as well. This is obviously useful for sites that do not have dark mode on their own, like this one, where we long ago embraced a retro-ish web 2.0 vibe. The ...",
    "url": "https://osxdaily.com/2026/12/17/how-to-use-adaptive-dark-mode-in-safari-for-mac/",
    "date": "2026-12-17T14:06:24+00:00",
-   "image": "https://osxdaily.com/2026/12/17/how-to-use-adaptive-dark-mode-in-safari-for-mac/"
+   "image": "https://osxdaily.com/2026/12/17/how-to-use-adaptive-dark-mode-in-safari-for-mac/",
+   "plain": {
+    "what": "Adaptive Dark Mode in Safari for Mac automatically changes website appearance to dark mode when the Mac is in dark mode.",
+    "why": "It helps users customize their browsing experience with a consistent dark theme across compatible sites."
+   }
   },
   {
    "id": "ec84c2bb1055",
@@ -2483,7 +2779,11 @@
    "summary": "Read about what Story Tools are, what workflows they offer and where this project is heading next.",
    "url": "https://code.blender.org/2026/12/story-tools/",
    "date": "2026-12-17T10:55:41+00:00",
-   "image": "https://code.blender.org/wp-content/uploads/2026/12/04_story_tools_alexandre-1024x543.jpg?x95207"
+   "image": "https://code.blender.org/wp-content/uploads/2026/12/04_story_tools_alexandre-1024x543.jpg?x95207",
+   "plain": {
+    "what": "Blender's Story Tools combine 2D and 3D features to create hybrid storyboards.",
+    "why": "Artists use them to efficiently plan animations by combining quick 2D character drawings with 3D environment setup."
+   }
   },
   {
    "id": "df185622f887",
@@ -2495,9 +2795,13 @@
    "date": "2026-12-17T08:51:46+00:00",
    "image": null,
    "owner": "jonathanmuller",
-   "stars": 12394,
+   "stars": 12429,
    "language": "C",
-   "detail": "Any ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board; its extra parts only helped debugging."
+   "detail": "Any ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board; its extra parts only helped debugging.",
+   "plain": {
+    "what": "This is a project turning an ESP32-S3 into a LTE phone using Wi-Fi and a SoftSIM.",
+    "why": "It allows the ESP32-S3 to connect to LTE networks without a modem or SIM card."
+   }
   },
   {
    "id": "6a499635330c",
@@ -2509,9 +2813,13 @@
    "date": "2026-12-17T04:48:23+00:00",
    "image": null,
    "owner": "AlibabaResearch",
-   "stars": 591,
+   "stars": 594,
    "language": "Python",
-   "detail": "A video-generation acceleration framework: 265× faster DiT inference, and SparkStreamer for streaming audio-visual generation"
+   "detail": "A video-generation acceleration framework: 265× faster DiT inference, and SparkStreamer for streaming audio-visual generation",
+   "plain": {
+    "what": "SparkDiffusion is a framework that speeds up video and audio generation using special techniques.",
+    "why": "It helps generate videos and audio faster for real-time use cases."
+   }
   },
   {
    "id": "8fd32d2c47db",
@@ -2521,7 +2829,11 @@
    "summary": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
    "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
    "date": "2026-12-17T04:37:23+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimv25dv14uqc413lmtrd.png"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimv25dv14uqc413lmtrd.png",
+   "plain": {
+    "what": "A tool that lets chatbots read and edit code files directly from a developer's project.",
+    "why": "It helps developers use free chatbots without API keys by integrating via clipboard for file access and edits."
+   }
   },
   {
    "id": "2521eacaea28",
@@ -2531,7 +2843,11 @@
    "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "date": "2026-12-17T00:00:00+00:00",
-   "image": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+   "image": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "plain": {
+    "what": "This is a directory of AI evaluation organizations, showing who can assess AI systems and their expertise.",
+    "why": "It helps track who evaluates AI models and supports broader public scrutiny."
+   }
   },
   {
    "id": "824bc9422260",
@@ -2541,7 +2857,11 @@
    "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "url": "https://huggingface.co/blog/smolswarm",
    "date": "2026-12-17T00:00:00+00:00",
-   "image": "https://huggingface.co/blog/smolswarm"
+   "image": "https://huggingface.co/blog/smolswarm",
+   "plain": {
+    "what": "This is a method to train AI agents to work together more efficiently by learning from their own past collaborations.",
+    "why": "It helps reduce token usage in multi-agent systems by improving collaboration without needing more agents or tokens."
+   }
   },
   {
    "id": "d04f1e35e5b8",
@@ -2551,7 +2871,11 @@
    "summary": "Too hard” and “too easy” aren’t fixes. Learn the specific levers behind difficulty and balancing, and how to describe what’s wrong in your own game today.",
    "url": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
    "date": "2026-12-17T00:00:00+00:00",
-   "image": "https://unity.com/blog/difficulty-and-balancing-in-video-games"
+   "image": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
+   "plain": {
+    "what": "This is about adjusting video game difficulty by fixing specific issues like enemy speed, visibility, and attack signals.",
+    "why": "Players often find games too hard due to unclear threats or poor pacing, which can be fixed by adjusting these elements."
+   }
   },
   {
    "id": "0b322c7f8482",
@@ -2561,7 +2885,11 @@
    "summary": "See how Unity Pipeline, works with the Unity CLI, the Unity Plugin, the Asset Library plugin and AI asset generators so agents like Claude Code and Codex can build your game.",
    "url": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work",
    "date": "2026-12-17T00:00:00+00:00",
-   "image": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work"
+   "image": "https://unity.com/blog/unity-pipeline-meet-you-where-you-work",
+   "plain": {
+    "what": "A tool that lets AI work on Unity games without opening the Editor.",
+    "why": "Developers can review AI changes in a browser without installing the Editor."
+   }
   },
   {
    "id": "5e91fa49f089",
@@ -2571,7 +2899,11 @@
    "summary": "Learn the basics of recognizable game character design: silhouette, shape, color, proportion, and movement, plus how to make a ready-made character your own.",
    "url": "https://unity.com/blog/design-recognizable-video-game-characters",
    "date": "2026-12-17T00:00:00+00:00",
-   "image": "https://unity.com/blog/design-recognizable-video-game-characters"
+   "image": "https://unity.com/blog/design-recognizable-video-game-characters",
+   "plain": {
+    "what": "This is a guide on creating a memorable video game character using key design principles.",
+    "why": "It helps designers focus on clear outlines and distinctive features for easy recognition."
+   }
   },
   {
    "id": "8d8b41273260",
@@ -2593,7 +2925,11 @@
    "summary": "With seamless tiling nodes, Comfy Tatami takes you from a text prompt to a tileable PBR material with open weights you can ship with.",
    "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
    "date": "2026-12-16T20:19:16+00:00",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/bb72a9f0-e04d-4ba9-a003-8deda9fb8e7c_1330x570.png"
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/bb72a9f0-e04d-4ba9-a003-8deda9fb8e7c_1330x570.png",
+   "plain": {
+    "what": "Comfy Tatami is a model that turns a texture image into PBR material maps.",
+    "why": "It helps artists create base materials for 3D worlds in ComfyUI."
+   }
   },
   {
    "id": "1b0d3f6ab7d7",
@@ -2603,7 +2939,11 @@
    "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "date": "2026-12-16T20:03:38+00:00",
-   "image": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+   "image": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "plain": {
+    "what": "New AI models for real-time audio and video conversations",
+    "why": "They allow natural, simultaneous talking, listening, and seeing in conversations"
+   }
   },
   {
    "id": "f3c823453d69",
@@ -2613,7 +2953,11 @@
    "summary": "This step-by-step guide will help you make and improve the skills you use every day.",
    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
    "date": "2026-12-16T17:31:44+00:00",
-   "image": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+   "image": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "plain": {
+    "what": "This is a way to test if GitHub Copilot works well for specific tasks by checking if it meets expected results.",
+    "why": "It helps users ensure their Copilot skills perform correctly across different scenarios."
+   }
   },
   {
    "id": "7bf38fd540cc",
@@ -2623,7 +2967,11 @@
    "summary": "First upload went live on December 4. Less than two weeks later (12 days total), instead of editing...",
    "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
    "date": "2026-12-16T16:24:34+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faplvf4g3i0zqmx1ocv3l.png"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faplvf4g3i0zqmx1ocv3l.png",
+   "plain": {
+    "what": "A creator built a custom tool to automate YouTube Shorts using JavaScript, Three.js, and Python for Formula 1 content.",
+    "why": "It helps creators produce high-quality, data-driven Shorts without relying on external software or cloud services."
+   }
   },
   {
    "id": "486cd75f8f63",
@@ -2633,7 +2981,11 @@
    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "date": "2026-12-16T16:00:35+00:00",
-   "image": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+   "image": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "plain": {
+    "what": "This is a new cybersecurity model designed to detect and defend against advanced cyberattacks.",
+    "why": "It helps protect critical systems and trusted partners with stronger security measures."
+   }
   },
   {
    "id": "83491f60c546",
@@ -2645,7 +2997,7 @@
    "date": "2026-12-16T12:56:18+00:00",
    "image": null,
    "owner": "TiElixir",
-   "stars": 2831,
+   "stars": 2849,
    "language": "Python",
    "detail": "Four views of the same moment: the phone video, the Blender scene rebuilt from it, its wireframe, and the model in Workbench. It is ordinary geometry that you can select, edit and light again. This room was made with Claude Opus 5.5 at xhigh effort."
   },
@@ -2657,7 +3009,11 @@
    "summary": "A Blog post by Hugging Face on Hugging Face",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "date": "2026-12-16T12:20:44+00:00",
-   "image": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+   "image": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "plain": {
+    "what": "This is a memo series explaining open vs closed AI models in security",
+    "why": "It helps policy makers and researchers understand security risks of open and closed models"
+   }
   },
   {
    "id": "6a024ac08c3e",
@@ -2681,9 +3037,13 @@
    "date": "2026-12-16T06:51:36+00:00",
    "image": null,
    "owner": "voyager-so",
-   "stars": 953,
+   "stars": 965,
    "language": "C++",
-   "detail": "Cloth, soft bodies, hair, particles, destruction and rigid bodies. Keep your Blender setup and press bake, or write the scene in Python."
+   "detail": "Cloth, soft bodies, hair, particles, destruction and rigid bodies. Keep your Blender setup and press bake, or write the scene in Python.",
+   "plain": {
+    "what": "This tool helps AI agents simulate physics in Blender, supporting cloth, soft bodies, and more.",
+    "why": "It allows users to create realistic physics simulations without complex coding."
+   }
   },
   {
    "id": "f258e33b5eb5",
@@ -2693,7 +3053,11 @@
    "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "url": "https://huggingface.co/blog/tokenizers-v1-release",
    "date": "2026-12-16T00:00:00+00:00",
-   "image": "https://huggingface.co/blog/tokenizers-v1-release"
+   "image": "https://huggingface.co/blog/tokenizers-v1-release",
+   "plain": {
+    "what": "This is a new version of a tool that helps computers understand text by breaking it into smaller parts called tokens.",
+    "why": "It's faster and more accurate, making text processing quicker and more reliable for AI models."
+   }
   },
   {
    "id": "f76e134898ac",
@@ -2703,7 +3067,11 @@
    "summary": "Download the free Build XR with Unity: XREAL AURA e-book. Learn eye and hand tracking, foveated rendering, and AI-assisted workflows for Android XR glasses.",
    "url": "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-android-xr-xreal-aura",
    "date": "2026-12-16T00:00:00+00:00",
-   "image": "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-android-xr-xreal-aura"
+   "image": "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-android-xr-xreal-aura",
+   "plain": {
+    "what": "This is a guide for Unity developers to create or port apps to Android XR devices like XREAL AURA.",
+    "why": "It helps developers understand and optimize for new XR hardware features and workflows."
+   }
   },
   {
    "id": "c89a305ded37",
@@ -2713,7 +3081,11 @@
    "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "date": "2026-12-15T18:01:30+00:00",
-   "image": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+   "image": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "plain": {
+    "what": "Lyria 4 is a music model that helps musicians collaborate by building songs around their own recordings and allowing edits without starting from scratch.",
+    "why": "It helps musicians refine their tracks by enabling changes to specific sections or instruments while maintaining existing parts."
+   }
   },
   {
    "id": "58587c71e361",
@@ -2723,7 +3095,11 @@
    "summary": "The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available.",
    "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
    "date": "2026-12-15T18:00:13+00:00",
-   "image": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4"
+   "image": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+   "plain": {
+    "what": "New beta versions of iOS, iPadOS, macOS, tvOS, visionOS, and watchOS are available.",
+    "why": "Developers can test apps for compatibility with these updates."
+   }
   },
   {
    "id": "c082269cff0e",
@@ -2733,7 +3109,11 @@
    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "date": "2026-12-15T17:53:30+00:00",
-   "image": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+   "image": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "plain": {
+    "what": "Gemini 4 helps scientists do research faster by using AI to handle complex tasks.",
+    "why": "It allows researchers to complete simulations and analyze data quicker, speeding up discoveries in fields like physics and biology."
+   }
   },
   {
    "id": "a03c2ecac302",
@@ -2745,9 +3125,13 @@
    "date": "2026-12-15T16:09:30+00:00",
    "image": null,
    "owner": "azakhary",
-   "stars": 8958,
+   "stars": 9039,
    "language": "JavaScript",
-   "detail": "If it helps you, you can buy me a coffee to help cover server and token costs. It would mean a lot to me!"
+   "detail": "If it helps you, you can buy me a coffee to help cover server and token costs. It would mean a lot to me!",
+   "plain": {
+    "what": "This is a tool for creating and editing 3D characters, focusing on body and face details, hair, and clothing.",
+    "why": "It helps creators design realistic 3D characters for games or movies."
+   }
   },
   {
    "id": "1f0500997857",
@@ -2757,7 +3141,11 @@
    "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
    "date": "2026-12-15T16:00:00+00:00",
-   "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png"
+   "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png",
+   "plain": {
+    "what": "GitHub Copilot Fusion uses multiple models to complete coding tasks more efficiently",
+    "why": "It reduces energy use while maintaining high performance in coding tasks"
+   }
   },
   {
    "id": "ba2aeecae33d",
@@ -2767,7 +3155,11 @@
    "summary": "A Blog post by Multiverse Computing on Hugging Face",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "date": "2026-12-15T15:47:52+00:00",
-   "image": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+   "image": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "plain": {
+    "what": "A robot arm controlled by a model trained in simulation, running on a Jetson device.",
+    "why": "It shows how a model can control a real robot without cloud or external help."
+   }
   },
   {
    "id": "7b1a45eb0a6a",
@@ -2777,7 +3169,11 @@
    "summary": "A Blog post by IBM Research on Hugging Face",
    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
    "date": "2026-12-15T15:13:08+00:00",
-   "image": "https://huggingface.co/blog/ibm-research/rad-tfm"
+   "image": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "plain": {
+    "what": "This is a method to improve tabular foundation models by adapting synthetic data to specific industries.",
+    "why": "It helps models perform better in real-world tasks by focusing on their weaknesses."
+   }
   },
   {
    "id": "8dd14d042df5",
@@ -2799,7 +3195,11 @@
    "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
    "date": "2026-12-15T12:00:05+00:00",
-   "image": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+   "image": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "plain": {
+    "what": "Apple is assembling Mac mini computers in Houston for the first time.",
+    "why": "This helps Apple expand manufacturing in Houston and create jobs."
+   }
   },
   {
    "id": "1333b6a54af6",
@@ -2811,9 +3211,13 @@
    "date": "2026-12-15T11:55:25+00:00",
    "image": null,
    "owner": "HarukiExplorer",
-   "stars": 522,
+   "stars": 527,
    "language": "JavaScript",
-   "detail": "Combine 256 parts or start from 88 combinations. Edit offline without an API key, Blender or a game engine."
+   "detail": "Combine 256 parts or start from 88 combinations. Edit offline without an API key, Blender or a game engine.",
+   "plain": {
+    "what": "TsubuNova is a 3D VFX editor that works offline in your browser.",
+    "why": "It allows users to create and export visual effects without needing Blender or a game engine."
+   }
   },
   {
    "id": "ff2380d1c077",
@@ -2823,7 +3227,11 @@
    "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
    "date": "2026-12-15T09:55:26+00:00",
-   "image": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+   "image": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "plain": {
+    "what": "Gemini Decision 2 is a decision model that scores inputs like text, images, audio, video, and PDFs quickly.",
+    "why": "It helps users answer complex questions faster with probability scores without output token fees."
+   }
   },
   {
    "id": "b372b02a685c",
@@ -2833,7 +3241,11 @@
    "summary": "A new cutting edge Open weights image model — text to image and image editing — new Magic Prompt and Snapback nodes for precise edits — Ideogram 4.6 runs natively in ComfyUI.",
    "url": "https://blog.comfy.org/p/ideogram-46-open-weights-are-now",
    "date": "2026-12-15T00:26:18+00:00",
-   "image": "https://substack-post-media.s3.amazonaws.com/public/images/12abef96-ee57-4e45-bf63-57d358836c84_1920x1080.png"
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/12abef96-ee57-4e45-bf63-57d358836c84_1920x1080.png",
+   "plain": {
+    "what": "Ideogram 4.6 is an image generation and editing model now available in ComfyUI for self-hosted use.",
+    "why": "It allows users to generate and edit images on their own hardware without relying on external services."
+   }
   },
   {
    "id": "b3e2e463e3f2",
@@ -2845,9 +3257,13 @@
    "date": "2026-12-15T00:03:35+00:00",
    "image": null,
    "owner": "walidboulanouar",
-   "stars": 47379,
+   "stars": 47640,
    "language": "Python",
-   "detail": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine."
+   "detail": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine.",
+   "plain": {
+    "what": "Freefall is a tool that helps with voice and screen tasks on Mac, Windows, and Linux.",
+    "why": "It allows users to interact with AI models using voice and screen commands."
+   }
   },
   {
    "id": "1c1029e3ac6a",
@@ -2857,7 +3273,11 @@
    "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
    "url": "https://huggingface.co/blog/diffusersjs",
    "date": "2026-12-15T00:00:00+00:00",
-   "image": "https://huggingface.co/blog/diffusersjs"
+   "image": "https://huggingface.co/blog/diffusersjs",
+   "plain": {
+    "what": "A tool that runs advanced image, video, and music generation models directly in the browser using WebGPU.",
+    "why": "It allows users to create and edit media without needing a server or API key."
+   }
   },
   {
    "id": "a355cf02472f",
@@ -2867,7 +3287,11 @@
    "summary": "Five Unity employees won an internal game jam with Unity Spark, Unity's AI game creation tool. See the five games they built and what drove each idea.",
    "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
    "date": "2026-12-15T00:00:00+00:00",
-   "image": "https://unity.com/blog/unity-spark-internal-game-jam-2026"
+   "image": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
+   "plain": {
+    "what": "Unity Spark is an AI tool that helps create games by generating 3D models and game logic from text descriptions.",
+    "why": "It allows non-experts to make games quickly, closing the gap between ideas and finished products."
+   }
   },
   {
    "id": "b9db032c483c",
@@ -2877,7 +3301,11 @@
    "summary": "See how BMW, Mercedes-Benz, Lockheed Martin, and TIER IV are shaping automotive, physical AI, defense, and data in our best of 2026 customer stories.",
    "url": "https://unity.com/blog/best-of-2026-industry-customer-stories",
    "date": "2026-12-15T00:00:00+00:00",
-   "image": "https://unity.com/blog/best-of-2026-industry-customer-stories"
+   "image": "https://unity.com/blog/best-of-2026-industry-customer-stories",
+   "plain": {
+    "what": "This is a collection of customer success stories from 2026 highlighting how industries use Unity's real-time 3D tech.",
+    "why": "It shows how companies in automotive, defense, and energy improved their processes using 3D data and AI."
+   }
   },
   {
    "id": "07fc61cf5d9f",
@@ -2889,9 +3317,13 @@
    "date": "2026-12-14T22:23:08+00:00",
    "image": null,
    "owner": "saadkamal",
-   "stars": 9846,
+   "stars": 9927,
    "language": "JavaScript",
-   "detail": "Opensky keeps itself up to date. Once a day, it gets new versions from GitHub in the background, about 190 MB each and about 320 MB on a Mac, and installs them when you quit. If you’d rather not wait, press Restart when the bar says an update is ready. It never restarts by itself."
+   "detail": "Opensky keeps itself up to date. Once a day, it gets new versions from GitHub in the background, about 190 MB each and about 320 MB on a Mac, and installs them when you quit. If you’d rather not wait, press Restart when the bar says an update is ready. It never restarts by itself.",
+   "plain": {
+    "what": "This tool helps control a desktop using voice or text with AI models like ChatGPT or Gemini Live, and runs offline with Ollama and Whisper.",
+    "why": "It updates automatically to keep up with new versions from GitHub."
+   }
   },
   {
    "id": "212be580b0d9",
@@ -2911,7 +3343,11 @@
    "summary": "Bring your app’s subscription to more people with groups. Starting today, subscribers can buy multiple seats of your auto-renewable subscription in a single Apple In-App Purchase, then invite others to join.",
    "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
    "date": "2026-12-14T17:00:52+00:00",
-   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png"
+   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png",
+   "plain": {
+    "what": "Apple lets users buy multiple subscription seats at once",
+    "why": "Teams can share costs and invite others to use the app together"
+   }
   },
   {
    "id": "31cf78071e7b",
@@ -2921,7 +3357,11 @@
    "summary": "Starting with iOS 27.2 and iPadOS 27.2, App Replacement lets you move your existing users to a new replacement app with the same purpose and functionality.",
    "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
    "date": "2026-12-14T17:00:24+00:00",
-   "image": "https://developer.apple.com/news/migrate-users-with-app-replacement"
+   "image": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+   "plain": {
+    "what": "App Replacement lets users switch to a new app that replaces an old one, keeping their data and settings.",
+    "why": "It helps users transition smoothly between apps without losing their data or settings."
+   }
   },
   {
    "id": "fd14e5b0bd5f",
@@ -2933,19 +3373,13 @@
    "date": "2026-12-14T16:35:31+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 2910,
+   "stars": 2924,
    "language": "TypeScript",
-   "detail": "🎬 Open-Source Alternative to Higgsfield & LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits & $100K Dramas"
-  },
-  {
-   "id": "fefab2520849",
-   "topic": "unity",
-   "source": "Unity Blog",
-   "title": "Stefanie put her Italian-American family in a video game with Unity Spark",
-   "summary": "Stefanie used Unity Spark to turn her loud Italian-American family, Sunday sauce and all, into a game her cousins can play and add to.",
-   "url": "https://unity.com/blog/stefanie-family-game-unity-spark",
-   "date": "2026-12-14T00:00:00+00:00",
-   "image": "https://unity.com/blog/stefanie-family-game-unity-spark"
+   "detail": "🎬 Open-Source Alternative to Higgsfield & LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits & $100K Dramas",
+   "plain": {
+    "what": "This is an open-source alternative to Higgsfield and LibTV, offering templates for short dramas and motion comics.",
+    "why": "It helps creators reduce AI video costs and reach viral content on platforms like ReelShort and TikTok."
+   }
   },
   {
    "id": "ae819e39d3f5",
@@ -2955,7 +3389,11 @@
    "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results.",
    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
    "date": "2026-12-13T22:16:51+00:00",
-   "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+   "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+   "plain": {
+    "what": "Astra is a tool that creates 2D and 3D animations and models using code and image generation.",
+    "why": "It helps users create detailed, animated videos and 3D models for creative projects."
+   }
   },
   {
    "id": "c9a82088e327",
@@ -2979,9 +3417,13 @@
    "date": "2026-12-12T02:31:50+00:00",
    "image": null,
    "owner": "flowith-ai",
-   "stars": 1176,
+   "stars": 1178,
    "language": "JavaScript",
-   "detail": "Want to make one? Flowith runs Codex with GPT‑6.3 Astra, Blender on a cloud Mac, and the top image, video and music models, on one canvas. ▶ Start on Flowith"
+   "detail": "Want to make one? Flowith runs Codex with GPT‑6.3 Astra, Blender on a cloud Mac, and the top image, video and music models, on one canvas. ▶ Start on Flowith",
+   "plain": {
+    "what": "A tool that lets people create content like videos, images, and music using AI",
+    "why": "It helps users make creative projects by combining different AI models in one place."
+   }
   },
   {
    "id": "c38f326ed670",
@@ -2993,7 +3435,7 @@
    "date": "2026-12-12T01:26:58+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 25838,
+   "stars": 27942,
    "language": "C",
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
   },
@@ -3005,7 +3447,11 @@
    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "date": "2026-12-11T14:59:34+00:00",
-   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
+   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+   "plain": {
+    "what": "Two new models help grids quickly find ways to move electricity around bottlenecks",
+    "why": "They reduce costs and improve reliability by solving congestion faster than traditional methods"
+   }
   },
   {
    "id": "d3da034bcad8",
@@ -3015,7 +3461,11 @@
    "summary": "EEVEE introduces a new feature for total artistic control over shading in NPR workflows.",
    "url": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
    "date": "2026-12-11T11:24:41+00:00",
-   "image": "https://code.blender.org/wp-content/uploads/2026/12/01_mat_light_nodes-1024x650.png?x95207"
+   "image": "https://code.blender.org/wp-content/uploads/2026/12/01_mat_light_nodes-1024x650.png?x95207",
+   "plain": {
+    "what": "A tool for controlling light in EEVEE that lets artists adjust how lights interact with materials.",
+    "why": "It helps 3D artists create non-photorealistic renders by giving them more control over shading and lighting."
+   }
   },
   {
    "id": "682e7faecb2c",
@@ -3027,31 +3477,13 @@
    "date": "2026-12-11T04:21:45+00:00",
    "image": null,
    "owner": "ACE-Music",
-   "stars": 8382,
+   "stars": 8452,
    "language": "JavaScript",
-   "detail": "The desktop app supports audio models for songs, speech and sound effects in one workspace."
-  },
-  {
-   "id": "b5c4145df038",
-   "topic": "film",
-   "source": "ComfyUI",
-   "title": "High Quality Action Shots Made in ComfyUI",
-   "summary": "",
-   "url": "https://www.youtube.com/watch?v=ZlD7VLB8KzY",
-   "date": "2026-12-11T01:33:34+00:00",
-   "image": "https://i.ytimg.com/vi/ZlD7VLB8KzY/hqdefault.jpg",
-   "video": "ZlD7VLB8KzY",
-   "short": true
-  },
-  {
-   "id": "55d125d93b23",
-   "topic": "dev",
-   "source": "GitHub Blog",
-   "title": "Update on the May 2026 GitHub security incident",
-   "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.",
-   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-   "date": "2026-12-10T22:01:44+00:00",
-   "image": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+   "detail": "The desktop app supports audio models for songs, speech and sound effects in one workspace.",
+   "plain": {
+    "what": "This tool creates full songs from text on your computer, playing them faster than real time.",
+    "why": "It helps users generate music and audio effects directly without needing a web browser."
+   }
   },
   {
    "id": "1bfd07aab824",
@@ -3061,7 +3493,11 @@
    "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "date": "2026-12-10T17:06:40+00:00",
-   "image": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+   "image": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "plain": {
+    "what": "New speech-to-text models for better audio transcription",
+    "why": "They improve accuracy for real-world calls and long recordings"
+   }
   },
   {
    "id": "8ba66e4a916b",
@@ -3071,7 +3507,11 @@
    "summary": "Spectrance is a creative sensory experience on Quest that has you manipulate thousands of colorful particles using hand tracking.",
    "url": "https://www.uploadvr.com/spectrance-is-a-colorful-showcase-for-hand-tracking-on-quest/",
    "date": "2026-12-10T15:54:53+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Spectrance---Key-Art-16x9.png"
+   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Spectrance---Key-Art-16x9.png",
+   "plain": {
+    "what": "Spectrance is a VR app that lets users manipulate colorful particles with their hands.",
+    "why": "It helps users explore creative interactions in a virtual space without goals or scores."
+   }
   },
   {
    "id": "59e896b56ef6",
@@ -3081,7 +3521,11 @@
    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
    "date": "2026-12-10T13:59:25+00:00",
-   "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
+   "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
+   "plain": {
+    "what": "AlphaFold Kinome is a model that predicts how kinases control protein activity to help understand cellular processes and diseases.",
+    "why": "It helps scientists identify which kinases modify proteins, revealing how cells make decisions and respond to changes."
+   }
   },
   {
    "id": "d85eb631e8d0",
@@ -3093,7 +3537,7 @@
    "date": "2026-12-09T16:31:18+00:00",
    "image": null,
    "owner": "maobao-ai",
-   "stars": 1442,
+   "stars": 1444,
    "language": "Python",
    "detail": ""
   },
@@ -3107,9 +3551,13 @@
    "date": "2026-12-09T12:52:57+00:00",
    "image": null,
    "owner": "tiann",
-   "stars": 23756,
+   "stars": 24049,
    "language": "C++",
-   "detail": ""
+   "detail": "",
+   "plain": {
+    "what": "A tool that runs unmodified iOS apps on Android, using a virtual machine.",
+    "why": "It allows users to run iOS apps on Android without needing root access or CPU emulation."
+   }
   },
   {
    "id": "5af4c6f83df1",
@@ -3119,37 +3567,11 @@
    "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network.",
    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "date": "2026-12-09T04:01:29+00:00",
-   "image": "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp"
-  },
-  {
-   "id": "28ef97eb43ae",
-   "topic": "dev",
-   "source": "Apple Developer",
-   "title": "Hello Developer: December 2026",
-   "summary": "In this edition: Watch a new agentic coding video series, meet this year's App Store Award winners, catch up on Touch on Mac Group Labs, and more.",
-   "url": "https://developer.apple.com/news/?id=z7a901rb",
-   "date": "2026-12-08T17:00:55+00:00",
-   "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7B544D74-64D5-4486-9ED6-5FA68B45CB7F/1024.png"
-  },
-  {
-   "id": "d0e0c3863b68",
-   "topic": "ai",
-   "source": "Google DeepMind",
-   "title": "Introducing Gemini Helium",
-   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-   "date": "2026-12-08T14:20:38+00:00",
-   "image": "https://deepmind.google/blog/introducing-gemini-helium/"
-  },
-  {
-   "id": "00e8920eed20",
-   "topic": "ai",
-   "source": "Google DeepMind",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "date": "2026-12-08T14:20:38+00:00",
-   "image": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+   "image": "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp",
+   "plain": {
+    "what": "dbshare.town lets users share SQLite databases on Bluesky's AT Protocol network.",
+    "why": "It allows people to store and access databases directly on a decentralized social network."
+   }
   },
   {
    "id": "c9bd469b4057",
@@ -3159,7 +3581,11 @@
    "summary": "Addons Fix typos in comments - by JayPokale (#19339) Core NodeMaterial: convert a vec4 to linear space in WGSL - by enriqxxx (#19347) Fix WebGPU GPU picking render-target coordinates - [Bug Fix] by Popov72 (#19341) Fix black screenshots when switching away from a camera with SSAO2 - by…",
    "url": "https://github.com/BabylonJS/Babylon.js/releases/tag/9.39.0",
    "date": "2026-12-08T14:09:44+00:00",
-   "image": "https://avatars.githubusercontent.com/u/4855800?s=60&v=4"
+   "image": "https://avatars.githubusercontent.com/u/4855800?s=60&v=4",
+   "plain": {
+    "what": "Babylon.js 9.39.0 is a new version of a JavaScript library for 3D graphics.",
+    "why": "It includes bug fixes and improvements for better performance and functionality in web-based 3D applications."
+   }
   },
   {
    "id": "a8957376c9b4",
@@ -3171,7 +3597,7 @@
    "date": "2026-12-06T05:12:35+00:00",
    "image": null,
    "owner": "HKUDS",
-   "stars": 10056,
+   "stars": 10090,
    "language": "JavaScript",
    "detail": "Algorithms → Big-O Warehouse Choose sorting methods and experience best-case, worst-case, and n log n complexity through real comparisons."
   },
@@ -3187,7 +3613,11 @@
    "owner": "Garume",
    "stars": 155,
    "language": "C#",
-   "detail": "MeatMotion is a tween library for Unity 6.3 and later. Combine a menu slide and fade into one sequence, then set the parent handle’s Time to preview any point in the animation. The runtime is implemented independently of LitMotion."
+   "detail": "MeatMotion is a tween library for Unity 6.3 and later. Combine a menu slide and fade into one sequence, then set the parent handle’s Time to preview any point in the animation. The runtime is implemented independently of LitMotion.",
+   "plain": {
+    "what": "MeatMotion is a tween library for Unity 6.3 and later.",
+    "why": "It allows combining animations like slides and fades into sequences."
+   }
   },
   {
    "id": "68eaf2d5c550",
@@ -3199,9 +3629,13 @@
    "date": "2026-12-03T19:33:16+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 1840,
+   "stars": 1846,
    "language": "Rust",
-   "detail": "Measured against mcp-for-blender 2.4.1 with both servers on the same Blender 5.3 (Windows 11). Reproduce it with docs/bench.mjs; the chart is drawn by docs/speedchart.py."
+   "detail": "Measured against mcp-for-blender 2.4.1 with both servers on the same Blender 5.3 (Windows 11). Reproduce it with docs/bench.mjs; the chart is drawn by docs/speedchart.py.",
+   "plain": {
+    "what": "A Rust-based version of Blender MCP, 20x faster tool calls.",
+    "why": "Improves performance for Blender's MCP tool."
+   }
   },
   {
    "id": "e327d0bf7b2b",
@@ -3213,9 +3647,13 @@
    "date": "2026-12-02T18:09:07+00:00",
    "image": null,
    "owner": "wrong-nebula",
-   "stars": 42218,
+   "stars": 42431,
    "language": "Rust",
-   "detail": "In tests of an earlier version with 12 AI models, Sculta scripts passed 95.5% of tasks within three tries, against 79.1% for Blender's Python API, and took 3.5× fewer tokens to write. See all benchmarks."
+   "detail": "In tests of an earlier version with 12 AI models, Sculta scripts passed 95.5% of tasks within three tries, against 79.1% for Blender's Python API, and took 3.5× fewer tokens to write. See all benchmarks.",
+   "plain": {
+    "what": "Sculta is a 3D modeling tool for AI agents, made in Rust, that works with text, pictures, and sound.",
+    "why": "It helps AI agents create 3D models more efficiently than Blender's Python API."
+   }
   },
   {
    "id": "bade10cbbb36",
@@ -3227,9 +3665,13 @@
    "date": "2026-12-02T11:33:28+00:00",
    "image": null,
    "owner": "LewisOrton",
-   "stars": 20301,
+   "stars": 20455,
    "language": "C",
-   "detail": "Measured on Apple M3 Pro (macOS 27.2, swift test -c release, commit 55cca6c) on a high-entropy modern desktop workload (1440p120 HEVC, 4K60 HEVC, and impaired 1440p60), driving both Google libwebrtc and TailRTC into the same black-box libwebrtc receiver through a seeded UDP network-impairment proxy…"
+   "detail": "Measured on Apple M3 Pro (macOS 27.2, swift test -c release, commit 55cca6c) on a high-entropy modern desktop workload (1440p120 HEVC, 4K60 HEVC, and impaired 1440p60), driving both Google libwebrtc and TailRTC into the same black-box libwebrtc receiver through a seeded UDP network-impairment proxy…",
+   "plain": {
+    "what": "This is a fast remote desktop tool that works on macOS, Windows, and Linux. It has low latency and smooth performance, outperforming Tailscale and LAN.",
+    "why": "It helps users stream high-resolution video and audio with minimal delay on modern computers."
+   }
   },
   {
    "id": "28e8d3602abb",
@@ -3241,9 +3683,13 @@
    "date": "2026-12-02T08:36:55+00:00",
    "image": null,
    "owner": "mxhm11cr",
-   "stars": 8943,
+   "stars": 8963,
    "language": "C++",
-   "detail": "WSM brings Mac applications directly to your Windows desktop. Inspired by the app-focused workflow of WSL, it handles macOS setup, startup and background services for you."
+   "detail": "WSM brings Mac applications directly to your Windows desktop. Inspired by the app-focused workflow of WSL, it handles macOS setup, startup and background services for you.",
+   "plain": {
+    "what": "WSM runs Mac apps on Windows in separate windows or full desktop mode.",
+    "why": "It helps users run macOS apps on Windows without manual setup."
+   }
   },
   {
    "id": "740758605b27",
@@ -3253,7 +3699,11 @@
    "summary": "Core Honor projectionLayerInit.scaleFactor on WebGPU XR sessions - by matthargett (#19214) Preserve the camera output layer when finalizing post-processes - by matthargett (#19227) Set the SSAO2 camera when the SSAO pass is applied - by waywardmonkeys (#19237) Expose native command scopes for…",
    "url": "https://github.com/BabylonJS/Babylon.js/releases/tag/9.38.1",
    "date": "2026-12-01T23:08:57+00:00",
-   "image": "https://avatars.githubusercontent.com/u/4855800?s=60&v=4"
+   "image": "https://avatars.githubusercontent.com/u/4855800?s=60&v=4",
+   "plain": {
+    "what": "A new version of Babylon.js, a JavaScript library for 3D graphics, is released with updates and fixes for WebGPU.",
+    "why": "It improves performance and fixes issues in 3D rendering for web-based applications."
+   }
   },
   {
    "id": "b48cd381397e",
@@ -3263,7 +3713,11 @@
    "summary": "Apex GP is a free 3D open-wheel racing game built with three.js. Here is how I built it, what went wrong, and how I fixed it.",
    "url": "https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c",
    "date": "2026-11-29T05:57:31+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fanq2at7zfndzxg59dixv.png"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fanq2at7zfndzxg59dixv.png",
+   "plain": {
+    "what": "A browser-based 3D racing game with online multiplayer",
+    "why": "Players can race friends globally without installing apps"
+   }
   },
   {
    "id": "9a2d977585a6",
@@ -3275,9 +3729,13 @@
    "date": "2026-11-25T10:35:45+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 8132,
+   "stars": 8162,
    "language": "TypeScript",
-   "detail": "OpenGame is the first open-source Super Game Agent — turning DeepSeek (DSH), Claude Code, Codex, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio."
+   "detail": "OpenGame is the first open-source Super Game Agent — turning DeepSeek (DSH), Claude Code, Codex, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio.",
+   "plain": {
+    "what": "This is a tool that uses AI to help create games quickly.",
+    "why": "It allows users to build games using AI-powered coding agents and publish them on multiple platforms."
+   }
   },
   {
    "id": "2791eb493d3e",
@@ -3289,9 +3747,13 @@
    "date": "2026-11-22T14:42:46+00:00",
    "image": null,
    "owner": "JaySpiffy",
-   "stars": 610,
+   "stars": 612,
    "language": "Python",
-   "detail": "We started with “a moon fox with a tail of blue fire.” Follow Moonfire from the first image to the courtyard, then see how the dragon, lightning and boulder came together. Select a cover to download the MP4."
+   "detail": "We started with “a moon fox with a tail of blue fire.” Follow Moonfire from the first image to the courtyard, then see how the dragon, lightning and boulder came together. Select a cover to download the MP4.",
+   "plain": {
+    "what": "This is a tool for creating 2D game art using AI.",
+    "why": "It helps game developers create assets like sprites and animations without needing advanced skills."
+   }
   },
   {
    "id": "e07c2497bd97",
@@ -3301,7 +3763,11 @@
    "summary": "Sixteen statues sculpted from photographs, finer animals, ships and traffic, about thirty new architectural parts, a rebuilt Mysore Palace and an 800k triangle budget for 101 Indian monuments built in three.js.",
    "url": "https://dev.to/amananandrai/monuments-of-india-part-3-sixteen-statues-sculpted-from-photographs-a-rebuilt-mysore-palace-and-3bm",
    "date": "2026-11-21T17:48:26+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flo577hvj9052pxwtfx3t.jpg"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flo577hvj9052pxwtfx3t.jpg",
+   "plain": {
+    "what": "This is a method to create detailed statues using a special mathematical tool called a signed distance field.",
+    "why": "It helps statues look more realistic by sculpting details like faces and hands directly into the body."
+   }
   },
   {
    "id": "2391b04bbccc",
@@ -3313,9 +3779,13 @@
    "date": "2026-11-20T14:32:43+00:00",
    "image": null,
    "owner": "danielwh2",
-   "stars": 3300,
+   "stars": 3307,
    "language": "TypeScript",
-   "detail": "Bring a .glb, .obj, .vox, .aseprite, or PNG slice strip and render shaded, outlined fake-3D sprites on a plain 2D canvas. No WebGL context, no shaders, and zero runtime dependencies. Includes drop-in adapters for React, Godot 4, Phaser 3, and Unity, plus the original coding-agent skill."
+   "detail": "Bring a .glb, .obj, .vox, .aseprite, or PNG slice strip and render shaded, outlined fake-3D sprites on a plain 2D canvas. No WebGL context, no shaders, and zero runtime dependencies. Includes drop-in adapters for React, Godot 4, Phaser 3, and Unity, plus the original coding-agent skill.",
+   "plain": {
+    "what": "A tool that renders 2D sprites from 3D models and images.",
+    "why": "It helps developers add fake-3D effects to 2D projects without using WebGL."
+   }
   },
   {
    "id": "d95a4d2572cb",
@@ -3329,7 +3799,11 @@
    "owner": "EslamEldeknawy",
    "stars": 106,
    "language": "Python",
-   "detail": "Six movements across modes: three translations and three rotations, with the LED ring showing the current mode."
+   "detail": "Six movements across modes: three translations and three rotations, with the LED ring showing the current mode.",
+   "plain": {
+    "what": "This is a DIY 3D navigation controller without a PCB, costing around $20, similar to a SpaceMouse.",
+    "why": "It helps users control 3D software with six degrees of freedom across multiple platforms."
+   }
   },
   {
    "id": "caeaeb45ee9a",
@@ -3341,9 +3815,13 @@
    "date": "2026-11-19T07:20:33+00:00",
    "image": null,
    "owner": "PopostAI",
-   "stars": 13493,
+   "stars": 13624,
    "language": "TypeScript",
-   "detail": "The world’s first project that remakes both videos and image posts, built to recreate viral social content."
+   "detail": "The world’s first project that remakes both videos and image posts, built to recreate viral social content.",
+   "plain": {
+    "what": "An AI tool that turns social media links into editable video and image projects.",
+    "why": "It helps users remake viral content from platforms like TikTok and Instagram."
+   }
   },
   {
    "id": "bfafaa1e3945",
@@ -3353,7 +3831,11 @@
    "summary": "In October 2026, Blender HQ hosted a week-long workshop to define the steps needed to get the tablet project out the door.",
    "url": "https://code.blender.org/2026/11/tablet-path-to-release/",
    "date": "2026-11-18T12:45:12+00:00",
-   "image": "https://code.blender.org/wp-content/uploads/2026/11/f428f77b-5977-42e7-8ece-072c017d31fc-1024x576.jpeg?x95207"
+   "image": "https://code.blender.org/wp-content/uploads/2026/11/f428f77b-5977-42e7-8ece-072c017d31fc-1024x576.jpeg?x95207",
+   "plain": {
+    "what": "A project to make Blender work on tablets, focusing on initial support and testing.",
+    "why": "It helps developers test and improve Blender for tablets, making it more accessible."
+   }
   },
   {
    "id": "3a773908682a",
@@ -3363,7 +3845,11 @@
    "summary": "Last week Google shipped Gemini 4 Hydrogen, and within hours my X timeline was nothing but 3D scenes,...",
    "url": "https://dev.to/amananandrai/i-built-5-interactive-3d-palaces-with-googles-new-gemini-4-hydrogen-in-ai-studio-5g8h",
    "date": "2026-11-17T05:41:54+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgd1nbe96vq66xm41mz8t.jpg"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgd1nbe96vq66xm41mz8t.jpg",
+   "plain": {
+    "what": "This is a 3D interactive world built using Google's Hydrogen model, featuring five palaces, dynamic lighting, and a custom soundtrack.",
+    "why": "It shows how Hydrogen can create complex 3D scenes quickly and efficiently for creative projects."
+   }
   },
   {
    "id": "2f0367eed02a",
@@ -3375,9 +3861,13 @@
    "date": "2026-11-17T04:47:59+00:00",
    "image": null,
    "owner": "ThiagoTelho",
-   "stars": 44,
+   "stars": 45,
    "language": "Swift",
-   "detail": "A free, open VR platform for the Mac. The PlayStation VR2 on Apple Silicon: your Mac around you, the web in VR, and VR games."
+   "detail": "A free, open VR platform for the Mac. The PlayStation VR2 on Apple Silicon: your Mac around you, the web in VR, and VR games.",
+   "plain": {
+    "what": "A free VR platform for Mac that works with PS VR2, web, and games.",
+    "why": "It allows Mac users to use VR with their hardware and web content."
+   }
   },
   {
    "id": "5636ec6504e7",
@@ -3387,7 +3877,11 @@
    "summary": "Blender 5.3 introduces Project Setup, a shared environment for .blend files that belong to the same project.",
    "url": "https://code.blender.org/2026/11/project-setup-whats-in-and-whats-next/",
    "date": "2026-11-13T14:07:13+00:00",
-   "image": "https://code.blender.org/wp-content/uploads/2026/11/projects_menu_file-1135x1280-1-908x1024.webp?x95207"
+   "image": "https://code.blender.org/wp-content/uploads/2026/11/projects_menu_file-1135x1280-1-908x1024.webp?x95207",
+   "plain": {
+    "what": "Blender 5.3 allows users to set up separate projects with unique settings and shared resources.",
+    "why": "It helps teams manage different projects with individual settings and asset libraries."
+   }
   },
   {
    "id": "190c7c85cd69",
@@ -3409,7 +3903,11 @@
    "summary": "View mini Catbot Live: mew!      Sunday Funday... Updated my server hub which had been snoozing for a...",
    "url": "https://dev.to/annavi11arrea1/microserver-updated-with-mini-catbot-mew-3aa0",
    "date": "2026-11-09T01:55:38+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0wvzs9i8j2t0n4a8x4rl.png"
+   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0wvzs9i8j2t0n4a8x4rl.png",
+   "plain": {
+    "what": "A website with AI-generated blacklights and a mini catbot that interacts with users.",
+    "why": "It adds a playful, interactive element to a digital space."
+   }
   },
   {
    "id": "94e71a77453c",
@@ -3421,9 +3919,13 @@
    "date": "2026-11-05T22:37:07+00:00",
    "image": null,
    "owner": "voyager-so",
-   "stars": 2916,
+   "stars": 2928,
    "language": "Rust",
-   "detail": "Against each competitor’s fastest measured settings, vork exported fastest on 9 of 12 clips on NVIDIA L4 and 11 of 12 on Apple M4. 2D benchmark."
+   "detail": "Against each competitor’s fastest measured settings, vork exported fastest on 9 of 12 clips on NVIDIA L4 and 11 of 12 on Apple M4. 2D benchmark.",
+   "plain": {
+    "what": "This is a 3D engine for AI agents that uses Rust and GPU tech to render fast.",
+    "why": "It helps AI agents render 3D and motion graphics faster on GPUs."
+   }
   },
   {
    "id": "0621fdeff99a",
@@ -3433,7 +3935,11 @@
    "summary": "I folded it, unfolded it, and watched it flip to the other side. A three.js experiment, the math...",
    "url": "https://dev.to/highflyer910/the-fibonacci-spiral-is-secretly-a-straight-line-4b4p",
    "date": "2026-11-05T10:00:00+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5h6e2zjw2h4amsmub53k.gif"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5h6e2zjw2h4amsmub53k.gif",
+   "plain": {
+    "what": "This is an animation showing a Fibonacci spiral unfolding into a straight line.",
+    "why": "It explains how a spiral made of curved arcs can become a straight line through rotation and deformation."
+   }
   },
   {
    "id": "4344a5dbbf87",
@@ -3445,9 +3951,13 @@
    "date": "2026-11-04T02:59:56+00:00",
    "image": null,
    "owner": "apimodels",
-   "stars": 1382,
+   "stars": 1387,
    "language": "HTML",
-   "detail": "Muse Video Prompts is a collection of 205 prompts that 68 creators posted on X between 2026-09-17 and 2026-11-04 after running them in Meta's Muse, each quoted in full, word for word, credited to its creator and linked to the original post."
+   "detail": "Muse Video Prompts is a collection of 205 prompts that 68 creators posted on X between 2026-09-17 and 2026-11-04 after running them in Meta's Muse, each quoted in full, word for word, credited to its creator and linked to the original post.",
+   "plain": {
+    "what": "This is a collection of video prompts from X creators, each linked to their original post.",
+    "why": "It helps users find and credit creators of video prompts."
+   }
   },
   {
    "id": "fc00d578eafd",
@@ -3457,7 +3967,11 @@
    "summary": "Read about the outcomes of the workshop organised by Animation & Rigging module this September.",
    "url": "https://code.blender.org/2026/11/layered-actions-workshop-september-2026/",
    "date": "2026-11-03T10:37:30+00:00",
-   "image": "https://code.blender.org/wp-content/uploads/2026/11/animation_workshop_2025-edited-1024x633.webp?x95207"
+   "image": "https://code.blender.org/wp-content/uploads/2026/11/animation_workshop_2025-edited-1024x633.webp?x95207",
+   "plain": {
+    "what": "A workshop discussed how Layered Actions work in Blender, focusing on improving animation management.",
+    "why": "It helps users manage complex animations by refining how layers and channels are handled in Blender's editors."
+   }
   },
   {
    "id": "836c722655cf",
@@ -3469,9 +3983,13 @@
    "date": "2026-11-03T08:23:03+00:00",
    "image": null,
    "owner": "Sandflow-ai",
-   "stars": 3214,
+   "stars": 3219,
    "language": "HTML",
-   "detail": "sand3d is a Python library for writing 3D objects as short programs: profiles, solids, edits, frames, joints and assemblies, and the forms of nature (grass, moss, trees, water, rock), over Blender's bpy."
+   "detail": "sand3d is a Python library for writing 3D objects as short programs: profiles, solids, edits, frames, joints and assemblies, and the forms of nature (grass, moss, trees, water, rock), over Blender's bpy.",
+   "plain": {
+    "what": "sand3d is a Python library that lets users create 3D models using simple code, similar to how you might write programs.",
+    "why": "It helps designers and developers create complex 3D objects more efficiently by combining Python with Blender's tools."
+   }
   },
   {
    "id": "1204563978e2",
@@ -3497,7 +4015,11 @@
    "owner": "Apolotary",
    "stars": 71,
    "language": "TypeScript",
-   "detail": "Pinch a device in your Quest 3 passthrough and ask what you want to do with it. A Muse agent on your laptop writes, tests and deploys the code that connects them, then hands you controls in AR: knobs, keys, pads or your bare hands."
+   "detail": "Pinch a device in your Quest 3 passthrough and ask what you want to do with it. A Muse agent on your laptop writes, tests and deploys the code that connects them, then hands you controls in AR: knobs, keys, pads or your bare hands.",
+   "plain": {
+    "what": "A tool that lets you control devices in AR with hand gestures or physical objects.",
+    "why": "It helps users interact with virtual objects in real-world environments."
+   }
   },
   {
    "id": "cd77a0f8dbdf",
@@ -3507,7 +4029,11 @@
    "summary": "Learn about the initial implementation of Gaussian splatting support in Blender and future development plans for this project.",
    "url": "https://code.blender.org/2026/10/splatting-the-gaussians-into-blender/",
    "date": "2026-10-30T13:18:52+00:00",
-   "image": "https://code.blender.org/wp-content/uploads/2026/10/dogwalk_splat_in_blender-1024x642.webp?x95207"
+   "image": "https://code.blender.org/wp-content/uploads/2026/10/dogwalk_splat_in_blender-1024x642.webp?x95207",
+   "plain": {
+    "what": "Blender 5.3 now supports 3D Gaussian splats for importing and rendering 3D scenes.",
+    "why": "It allows users to create detailed 3D models from photos without building meshes."
+   }
   },
   {
    "id": "a7556efc3b56",
@@ -3517,7 +4043,11 @@
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187 https://github.com/mrdoob/three.js/milestone/100?closed=1 Global Remove code deprecated in r177. #34517 (@linbingquan, @Mugen87) AnimationUtils Fix cubic spline additive reference sampling.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
    "date": "2026-10-30T08:03:18+00:00",
-   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4"
+   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4",
+   "plain": {
+    "what": "This is a new version of three.js, a JavaScript library for 3D graphics.",
+    "why": "Developers can use it to create interactive 3D content in web browsers."
+   }
   },
   {
    "id": "f53c4ba6d50a",
@@ -3527,7 +4057,11 @@
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#185--186 https://github.com/mrdoob/three.js/milestone/99?closed=1 Global Remove deprecated code. #33886 (@linbingquan) Improve retroreflection nomenclature.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r186",
    "date": "2026-10-30T07:59:19+00:00",
-   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4"
+   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4",
+   "plain": {
+    "what": "This is a new version of three.js, a JavaScript library for 3D graphics.",
+    "why": "Developers can use it to create interactive 3D content in web browsers."
+   }
   },
   {
    "id": "674e92a67103",
@@ -3541,7 +4075,11 @@
    "owner": "wquguru",
    "stars": 663,
    "language": "Python",
-   "detail": "Shisei is a self-made pose reference library. Every pose is a faceless mannequin drawn from five angles — front, three-quarter, side, above and below — so you can feed the same pose to an image model from whichever camera you need. Names and categories come in Japanese, Chinese, English and Korean."
+   "detail": "Shisei is a self-made pose reference library. Every pose is a faceless mannequin drawn from five angles — front, three-quarter, side, above and below — so you can feed the same pose to an image model from whichever camera you need. Names and categories come in Japanese, Chinese, English and Korean.",
+   "plain": {
+    "what": "Shisei is a library of 250+ mannequin poses in line art, available in Japanese, Chinese, English, and Korean.",
+    "why": "It helps AI image tools like Nano Banana and Midjourney by providing consistent pose references across different angles and languages."
+   }
   },
   {
    "id": "99f7a3fcc102",
@@ -3565,9 +4103,13 @@
    "date": "2026-10-27T12:24:37+00:00",
    "image": null,
    "owner": "anhao",
-   "stars": 13243,
+   "stars": 13336,
    "language": "TypeScript",
-   "detail": ""
+   "detail": "",
+   "plain": {
+    "what": "This tool is an open-source AI platform for creating character references with 1,000 original sheets.",
+    "why": "It helps artists by providing detailed character data for design and visualization."
+   }
   },
   {
    "id": "9b06379cfa9a",
@@ -3581,7 +4123,11 @@
    "owner": "patch-gg",
    "stars": 834,
    "language": "Python",
-   "detail": "anymove turns one AI video into an animation for any rigged creature, wings, tails and eight legs included. A video model films the creature from two cameras in one frame, front on the left and side on the right. A joint reader trained on that one creature finds every joint in both views."
+   "detail": "anymove turns one AI video into an animation for any rigged creature, wings, tails and eight legs included. A video model films the creature from two cameras in one frame, front on the left and side on the right. A joint reader trained on that one creature finds every joint in both views.",
+   "plain": {
+    "what": "This tool takes one AI video and makes an animation for any creature.",
+    "why": "It helps create animations for creatures with different body parts like wings and legs."
+   }
   },
   {
    "id": "4790c322148c",
@@ -3595,7 +4141,11 @@
    "owner": "vr4all-standalone",
    "stars": 207,
    "language": "JavaScript",
-   "detail": "Star Wars Episode I: Racer (RacerQuest) needs the installed GOG PC game folder or an archive of it. VR4ALL verifies and transfers the files. Open RacerQuest and choose Set up game from Downloads to finish the import."
+   "detail": "Star Wars Episode I: Racer (RacerQuest) needs the installed GOG PC game folder or an archive of it. VR4ALL verifies and transfers the files. Open RacerQuest and choose Set up game from Downloads to finish the import.",
+   "plain": {
+    "what": "This tool helps set up VR games on standalone Quest headsets by transferring game files.",
+    "why": "It allows users to play PC games on VR headsets without needing a PC."
+   }
   },
   {
    "id": "e21b7566a050",
@@ -3643,9 +4193,13 @@
    "date": "2026-10-21T03:18:08+00:00",
    "image": null,
    "owner": "islandmed",
-   "stars": 946,
+   "stars": 951,
    "language": "C++",
-   "detail": "New in 0.16.27: fixes a crash with the Cloth brush on models of two million points or more (how it works)"
+   "detail": "New in 0.16.27: fixes a crash with the Cloth brush on models of two million points or more (how it works)",
+   "plain": {
+    "what": "This is a free 3D sculpting tool for Windows, macOS, and Linux. It works with text, pictures, and sound.",
+    "why": "It helps users create detailed 3D models without needing a subscription or account."
+   }
   },
   {
    "id": "7a3df7bc1ad8",
@@ -3657,9 +4211,13 @@
    "date": "2026-10-20T07:35:16+00:00",
    "image": null,
    "owner": "5hyuns",
-   "stars": 758,
+   "stars": 760,
    "language": "Python",
-   "detail": "Maya Workflow Kit is a free, open-source Blender extension for people who learned 3D in Maya. It brings the Maya workflow to Blender — hotbox and marking menus, Channel Box and Attribute Editor, menu sets, shelves and option windows, Maya-style navigation and selection, and Maya scene concepts such…"
+   "detail": "Maya Workflow Kit is a free, open-source Blender extension for people who learned 3D in Maya. It brings the Maya workflow to Blender — hotbox and marking menus, Channel Box and Attribute Editor, menu sets, shelves and option windows, Maya-style navigation and selection, and Maya scene concepts such…",
+   "plain": {
+    "what": "This is a Blender extension that brings Maya workflows into Blender.",
+    "why": "It helps Maya users transition to Blender by replicating Maya's interface and tools."
+   }
   },
   {
    "id": "16743c6353aa",
@@ -3671,9 +4229,13 @@
    "date": "2026-10-20T05:32:55+00:00",
    "image": null,
    "owner": "neuregex",
-   "stars": 2567,
+   "stars": 2580,
    "language": "Python",
-   "detail": "Open-source Higgsfield on ComfyUI: every app is one folder, every model is open weights."
+   "detail": "Open-source Higgsfield on ComfyUI: every app is one folder, every model is open weights.",
+   "plain": {
+    "what": "This is an open-source tool for creating images, videos, VFX, and audio using Higgsfield on ComfyUI.",
+    "why": "It allows users to run apps and models without needing a GPU."
+   }
   },
   {
    "id": "8b9c66e00bd0",
@@ -3685,9 +4247,13 @@
    "date": "2026-10-18T18:08:48+00:00",
    "image": null,
    "owner": "shinyobjectz",
-   "stars": 8618,
+   "stars": 8733,
    "language": "TypeScript",
-   "detail": "The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code."
+   "detail": "The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code.",
+   "plain": {
+    "what": "This tool lets you create videos, motion graphics, 3D models, and games using code.",
+    "why": "It allows developers to generate complex visuals quickly with their own hardware."
+   }
   },
   {
    "id": "382b2a578b58",
@@ -3713,7 +4279,11 @@
    "owner": "FauxxYT",
    "stars": 41,
    "language": "JavaScript",
-   "detail": "Two ways to run it: - 🖥️ On a PC: a Windows PC with Google Chrome and SteamVR, and any headset that works with SteamVR. - 🥽 Right on the Steam Frame: in the Frame's own Chromium browser, no PC needed."
+   "detail": "Two ways to run it: - 🖥️ On a PC: a Windows PC with Google Chrome and SteamVR, and any headset that works with SteamVR. - 🥽 Right on the Steam Frame: in the Frame's own Chromium browser, no PC needed.",
+   "plain": {
+    "what": "This is a tool that lets you watch YouTube in VR using SteamVR headsets.",
+    "why": "It allows users to watch videos in a virtual environment without needing a traditional TV."
+   }
   },
   {
    "id": "1a44d03684b9",
@@ -3725,9 +4295,13 @@
    "date": "2026-10-14T19:08:14+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 8431,
+   "stars": 8480,
    "language": "Python",
-   "detail": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3."
+   "detail": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3.",
+   "plain": {
+    "what": "This is a set of Blender 5.3 workflows used as skills for AI coding tools.",
+    "why": "It helps AI tools build and verify Blender projects more efficiently."
+   }
   },
   {
    "id": "4aa2cc1e7c8c",
@@ -3737,19 +4311,11 @@
    "summary": "Now that the main Blender event the year is over, it's time to catch up on presentations by Blender developers.",
    "url": "https://code.blender.org/2026/10/bcon26-talks-by-blender-developers/",
    "date": "2026-10-14T12:26:59+00:00",
-   "image": "https://code.blender.org/2026/10/bcon26-talks-by-blender-developers/"
-  },
-  {
-   "id": "9bb32672c6b8",
-   "topic": "blender",
-   "source": "Blender",
-   "title": "Blender Conference 2026 Recap",
-   "summary": "Get a glimpse of Blender Conference 2026! Explore the atmosphere, innovative projects, and the collaborative spirit that bring this annual gathering to life. Read the blog post:",
-   "url": "https://www.youtube.com/watch?v=sO_lhW8av3U",
-   "date": "2026-10-13T14:35:48+00:00",
-   "image": "https://i.ytimg.com/vi/sO_lhW8av3U/hqdefault.jpg",
-   "video": "sO_lhW8av3U",
-   "short": false
+   "image": "https://code.blender.org/2026/10/bcon26-talks-by-blender-developers/",
+   "plain": {
+    "what": "Blender developers shared talks on new features and improvements at a conference.",
+    "why": "Attendees learned about updates and tools for creating with Blender."
+   }
   },
   {
    "id": "b517897060c0",
@@ -3763,7 +4329,11 @@
    "owner": "obraia",
    "stars": 48,
    "language": "TypeScript",
-   "detail": "Turn orbit videos, including AI-generated ones, into Gaussian Splats. Runs 100% locally, entirely in the browser, on WebGPU."
+   "detail": "Turn orbit videos, including AI-generated ones, into Gaussian Splats. Runs 100% locally, entirely in the browser, on WebGPU.",
+   "plain": {
+    "what": "This tool turns orbit videos into Gaussian Splats using WebGPU in the browser.",
+    "why": "It helps users process videos locally without needing a server."
+   }
   },
   {
    "id": "04449b591b5a",
@@ -3775,9 +4345,13 @@
    "date": "2026-10-12T10:09:13+00:00",
    "image": null,
    "owner": "playopenz",
-   "stars": 447,
+   "stars": 449,
    "language": "C#",
-   "detail": "The faithful open-source 3D fan remake of Z (The Bitmap Brothers, 1996), made for its 30th anniversary. Free forever. Never sold. 100% original assets."
+   "detail": "The faithful open-source 3D fan remake of Z (The Bitmap Brothers, 1996), made for its 30th anniversary. Free forever. Never sold. 100% original assets.",
+   "plain": {
+    "what": "OpenZ is a free 3D remake of the 1996 game Z, made for its 30th anniversary.",
+    "why": "It provides a free, original version of the classic game for anniversary celebration."
+   }
   },
   {
    "id": "e78abc619bac",
@@ -3787,7 +4361,11 @@
    "summary": "Recap of the extensive Geometry Nodes workshop that was conducted in Blender HQ this September.",
    "url": "https://code.blender.org/2026/10/geometry-nodes-workshop-september-2026/",
    "date": "2026-10-05T14:29:39+00:00",
-   "image": "https://notes.blender.org/uploads/73041c28-6bb9-4255-90fd-0cfd32eec22e.jpg"
+   "image": "https://notes.blender.org/uploads/73041c28-6bb9-4255-90fd-0cfd32eec22e.jpg",
+   "plain": {
+    "what": "A workshop discussing new features in Blender's Geometry Nodes system.",
+    "why": "Blender developers and users learn about updates and improvements to the Geometry Nodes tool."
+   }
   },
   {
    "id": "69fe724e4e7f",
@@ -3799,9 +4377,13 @@
    "date": "2026-10-02T17:17:59+00:00",
    "image": null,
    "owner": "genex-games",
-   "stars": 1031,
+   "stars": 1034,
    "language": "TypeScript",
-   "detail": "Genex is a free desktop app that turns your idea into a game. AI agents build and play-test it in Unreal Engine, Unity, Godot, Roblox or Three.js. You publish it in one click."
+   "detail": "Genex is a free desktop app that turns your idea into a game. AI agents build and play-test it in Unreal Engine, Unity, Godot, Roblox or Three.js. You publish it in one click.",
+   "plain": {
+    "what": "Genex is a free app that lets users create and test games using AI.",
+    "why": "It helps game developers by automating game building and testing with AI."
+   }
   },
   {
    "id": "cd78a15cfac5",
@@ -3815,7 +4397,11 @@
    "owner": "spoopyghosty0",
    "stars": 336,
    "language": "Python",
-   "detail": "Install Quest games, Android apps, Linux apps and PC VR games on the Valve Steam Frame. FramePort sets up the Frame, patches each game to run there, uploads the game and adds the game to your Steam library with artwork."
+   "detail": "Install Quest games, Android apps, Linux apps and PC VR games on the Valve Steam Frame. FramePort sets up the Frame, patches each game to run there, uploads the game and adds the game to your Steam library with artwork.",
+   "plain": {
+    "what": "FramePort helps run games on Steam Frame by setting it up, adapting games, and adding them to Steam library.",
+    "why": "It allows users to play Steam, Android, Linux, and VR games on Steam Frame."
+   }
   },
   {
    "id": "edf3c03fb5e2",
@@ -3829,7 +4415,11 @@
    "owner": "saphid",
    "stars": 44,
    "language": "Shell",
-   "detail": "A build recipe and installer for Chromium with immersive WebXR on Valve's Steam Frame headset. Press the Enter VR button on a WebXR site and it opens in the headset, through SteamVR, as a full VR experience."
+   "detail": "A build recipe and installer for Chromium with immersive WebXR on Valve's Steam Frame headset. Press the Enter VR button on a WebXR site and it opens in the headset, through SteamVR, as a full VR experience.",
+   "plain": {
+    "what": "This is a way to run WebXR in VR using Steam Frame.",
+    "why": "It allows users to experience WebXR sites in full VR through SteamVR."
+   }
   },
   {
    "id": "f5abd59996e8",
@@ -3855,7 +4445,11 @@
    "owner": "anteloc",
    "stars": 630,
    "language": "Python",
-   "detail": "Also, a converter script prepare-glb.sh is provided to convert .mpd produced models into .glb format, to be edited in Blender and other 3D and CAD editors."
+   "detail": "Also, a converter script prepare-glb.sh is provided to convert .mpd produced models into .glb format, to be edited in Blender and other 3D and CAD editors.",
+   "plain": {
+    "what": "A tool for building generative LEGO models using Astra and Opus 5.5, powered by Jev.",
+    "why": "It helps create and edit 3D models for LEGO designs using available software."
+   }
   },
   {
    "id": "ca91accdefda",
@@ -3869,7 +4463,11 @@
    "owner": "Squalive",
    "stars": 76,
    "language": "C#",
-   "detail": "This repo is for those who are curious about the Behind the scenes, and is also for people to make derivative work if wanted."
+   "detail": "This repo is for those who are curious about the Behind the scenes, and is also for people to make derivative work if wanted.",
+   "plain": {
+    "what": "This is a game repo for Banana Shooter, a free-to-play FPS game on Steam.",
+    "why": "It helps people learn about the game and create their own versions."
+   }
   },
   {
    "id": "dc438326c2ae",
@@ -3895,7 +4493,11 @@
    "owner": "TheGreatSimon",
    "stars": 92,
    "language": null,
-   "detail": "Anvil CSG is a brush-based level editor inside Unity, inspired by Hammer and TrenchBroom. Draw your layout, shape the brushes, put some materials on, and build a map without leaving the editor."
+   "detail": "Anvil CSG is a brush-based level editor inside Unity, inspired by Hammer and TrenchBroom. Draw your layout, shape the brushes, put some materials on, and build a map without leaving the editor.",
+   "plain": {
+    "what": "Anvil CSG is a free tool for creating level designs in Unity using brushes.",
+    "why": "It helps game developers design maps without leaving Unity, using a workflow similar to Hammer."
+   }
   },
   {
    "id": "fb8d5c460aa6",
@@ -3921,7 +4523,11 @@
    "owner": "cesartevisual",
    "stars": 40,
    "language": null,
-   "detail": "Community-maintained AI skills for Three.js. Help coding agents build scenes and games, load models, write shaders and TSL, integrate React Three Fiber, and handle upgrades, performance, accessibility, and delivery."
+   "detail": "Community-maintained AI skills for Three.js. Help coding agents build scenes and games, load models, write shaders and TSL, integrate React Three Fiber, and handle upgrades, performance, accessibility, and delivery.",
+   "plain": {
+    "what": "This is a set of skills for AI tools to build 3D websites using Three.js.",
+    "why": "It helps coding agents create 3D scenes, games, and manage web3D projects."
+   }
   },
   {
    "id": "409398bfbaa3",
@@ -3931,7 +4537,11 @@
    "summary": "A first-look overview of Blender development's strategic targets for the next two years.",
    "url": "https://code.blender.org/2026/09/small-teams-ambitious-projects/",
    "date": "2026-09-10T15:56:53+00:00",
-   "image": "https://code.blender.org/2026/09/small-teams-ambitious-projects/"
+   "image": "https://code.blender.org/2026/09/small-teams-ambitious-projects/",
+   "plain": {
+    "what": "Blender focuses on improving tools for small teams to create large animation projects.",
+    "why": "It helps studios make efficient, high-quality films with open-source software."
+   }
   },
   {
    "id": "a60ef58a0a6d",
@@ -3941,7 +4551,11 @@
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#182--183 https://github.com/mrdoob/three.js/milestone/96?closed=1 Global Remove deprecated code. #32569 (@Mugen87) Replace eslint-plugin-import with eslint-plugin-import-x. #32651 (@mrdoob) Removed eslint-plugin-import-x.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r183",
    "date": "2026-09-04T10:28:47+00:00",
-   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4"
+   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4",
+   "plain": {
+    "what": "This is a new version of three.js, a JavaScript library for 3D graphics.",
+    "why": "It includes updates and fixes for better 3D rendering in web projects."
+   }
   },
   {
    "id": "4fa55f95abd0",
@@ -3951,7 +4565,11 @@
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#183--184 https://github.com/mrdoob/three.js/milestone/97?closed=1 Global Update @rollup/plugin-terser to 1.0.0. 456f169 (@mrdoob, @claude) Update ESLint to ECMA 2022. #33128 (@PoseidonEnergy) Added HTMLTexture.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r184",
    "date": "2026-09-04T10:25:46+00:00",
-   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4"
+   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4",
+   "plain": {
+    "what": "A new version of three.js, a JavaScript library for 3D graphics, was released with updates and fixes.",
+    "why": "It helps developers improve their 3D web applications with new features and bug fixes."
+   }
   },
   {
    "id": "1a45eb54573d",
@@ -3961,7 +4579,11 @@
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#184--185 https://github.com/mrdoob/three.js/milestone/98?closed=1 Global Remove deprecated code. #33407 (@Mugen87) Harmonize errors. #33588 (@Mugen87) Update Three.WebGPU.js. ebd2a76 (@Mugen87) AnimationAction Fix time warping bug.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r185",
    "date": "2026-09-04T10:23:56+00:00",
-   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4"
+   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4",
+   "plain": {
+    "what": "This is a new version of three.js, a JavaScript library for 3D graphics.",
+    "why": "It includes updates and fixes for better performance and compatibility with modern web technologies."
+   }
   },
   {
    "id": "6d49c064afc7",
@@ -4021,9 +4643,13 @@
    "date": "2026-07-31T05:37:56+00:00",
    "image": null,
    "owner": "starseed12345",
-   "stars": 261,
+   "stars": 262,
    "language": "C#",
-   "detail": "Using the GhostLock privilege escalation chain and the CVE-2021-1931 ABL/fastboot vulnerability, QuestStack provides a way to gain root access on the latest Quest 1 firmware, temporarily boot using a vulnerable ABL, and unlock the device bootloader."
+   "detail": "Using the GhostLock privilege escalation chain and the CVE-2021-1931 ABL/fastboot vulnerability, QuestStack provides a way to gain root access on the latest Quest 1 firmware, temporarily boot using a vulnerable ABL, and unlock the device bootloader.",
+   "plain": {
+    "what": "A tool to unlock the Meta Quest 1 bootloader using a vulnerability and a privilege escalation chain.",
+    "why": "It allows users to gain root access on the latest Quest 1 firmware."
+   }
   },
   {
    "id": "5b2289b402f7",
@@ -4037,7 +4663,11 @@
    "owner": "Dream-Machines-Robotics",
    "stars": 74,
    "language": "Python",
-   "detail": "A kit for teleoperating robot manipulators with a WebXR headset (Meta Quest). A web page served from your workstation runs in the Quest browser, streams 6-DoF controller poses over a WebSocket, and a Python teleoperator turns them into joint commands via differential inverse kinematics (forward…"
+   "detail": "A kit for teleoperating robot manipulators with a WebXR headset (Meta Quest). A web page served from your workstation runs in the Quest browser, streams 6-DoF controller poses over a WebSocket, and a Python teleoperator turns them into joint commands via differential inverse kinematics (forward…",
+   "plain": {
+    "what": "This is a VR tool for controlling robot arms using a Meta Quest headset.",
+    "why": "It allows users to operate robot manipulators with a VR headset for tasks requiring precise movement."
+   }
   },
   {
    "id": "5117decc3614",
@@ -4047,7 +4677,11 @@
    "summary": "MDN's MCP server brings MDN's documentation and browser compatibility data directly into your editor or IDE, giving your LLM or coding agent access to accurate, up-to-date web platform information.",
    "url": "https://developer.mozilla.org/en-US/blog/introducing-mdn-mcp-server/",
    "date": "2026-06-15T00:00:00+00:00",
-   "image": "https://developer.mozilla.org/en-US/blog/introducing-mdn-mcp-server/featured.png"
+   "image": "https://developer.mozilla.org/en-US/blog/introducing-mdn-mcp-server/featured.png",
+   "plain": {
+    "what": "This tool helps AI tools access up-to-date web platform data through an open standard.",
+    "why": "It ensures AI agents get accurate browser compatibility info without leaving their tools."
+   }
   },
   {
    "id": "70b6929e10c8",
@@ -4057,7 +4691,11 @@
    "summary": "You may have spotted that MDN has a new frontend. There's plenty happening under the surface, so let's unpack the technologies we chose, the architectural decisions we made, and why we did a rebuild at all.",
    "url": "https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/",
    "date": "2026-04-08T00:00:00+00:00",
-   "image": "https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/featured.png"
+   "image": "https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/featured.png",
+   "plain": {
+    "what": "MDN's new frontend uses modern tech to improve site performance and maintainability.",
+    "why": "It helps developers manage and update the site more efficiently."
+   }
   }
  ]
 }
