@@ -24,7 +24,6 @@
     {"name": "three.js releases", "topic": "xr", "url": "https://github.com/mrdoob/three.js/releases.atom", "max_age_days": 120},
     {"name": "Babylon.js releases", "topic": "xr", "url": "https://github.com/BabylonJS/Babylon.js/releases.atom", "max_age_days": 30},
     {"name": "Unity Blog", "topic": "unity", "url": "https://unity.com/blog/rss", "max_age_days": 60, "block": "monetiz|offerwall|levelplay|user acquisition|earnings"},
-    {"name": "Blender", "topic": "blender", "url": "https://www.blender.org/category/news/feed/", "max_age_days": 120},
     {"name": "Blender Developers", "topic": "blender", "url": "https://code.blender.org/feed/", "max_age_days": 120},
     {"name": "BlenderNation", "topic": "blender", "url": "https://www.blendernation.com/feed/"}
   ],
