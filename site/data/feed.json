@@ -590,20 +590,6 @@
    }
   },
   {
-   "id": "71a0aed9da63",
-   "topic": "xr",
-   "source": "Road to VR",
-   "title": "30 VR Games We’re Looking Forward to in 2027",
-   "summary": "2027 is shaping up to be a pretty promising year for VR gaming, with loads of games to look forward to all throughout the year and beyond.",
-   "url": "https://roadtovr.com/vr-games-releasing-2027-quest-steamvr-psvr-2/",
-   "date": "2026-12-28T16:30:59+00:00",
-   "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/quest-3s-lifestyle-20-edited-1.jpg?resize=1620%2C1080&quality=89&ssl=1",
-   "plain": {
-    "what": "List of VR games expected in 2027",
-    "why": "Players can try new VR games in 2027"
-   }
-  },
-  {
    "id": "86a47cab944a",
    "topic": "unity",
    "source": "Code Monkey",
@@ -1046,34 +1032,6 @@
    "short": true
   },
   {
-   "id": "86a75f427df5",
-   "topic": "xr",
-   "source": "Road to VR",
-   "title": "25 Free Games & Apps Quest 3S Owners Should Download First",
-   "summary": "Not ready to plonk down your first $100 on Quest games? Thankfully there’s an impressive number of free games, experiences, apps, and social VR platforms to keep you playing before you’re paying. Looking to make your Quest 3S gaming experience even better?",
-   "url": "https://roadtovr.com/games-quest-2-download-first/",
-   "date": "2026-12-26T09:30:00+00:00",
-   "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-2.jpg?resize=1920%2C1080&quality=89&ssl=1",
-   "plain": {
-    "what": "This is a list of free VR games and apps for Quest 3S users.",
-    "why": "It helps users explore VR before buying a headset."
-   }
-  },
-  {
-   "id": "4a56cc8d7bcd",
-   "topic": "xr",
-   "source": "Road to VR",
-   "title": "The First $100 You Should Spend on Meta Quest Games",
-   "summary": "Sneaking suspicion there’s a Quest 3 or Quest 3S in your near, possibly Holiday-flavored future? Whether you’re into active games, puzzles, or just want to slice or shoot the ever-living crap out of something, we’re here to help you settle into your new headset with a few games that should keep you…",
-   "url": "https://roadtovr.com/top-oculus-quest-games-100/",
-   "date": "2026-12-26T09:20:00+00:00",
-   "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-3.jpg?resize=1920%2C1080&quality=89&ssl=1",
-   "plain": {
-    "what": "This is a list of VR games for Meta Quest headsets, focusing on different genres like shooters, puzzles, and fitness.",
-    "why": "It helps users choose games that fit their interests and budget, starting around $100."
-   }
-  },
-  {
    "id": "8671902e032a",
    "topic": "ai",
    "source": "Two Minute Papers",
@@ -1228,20 +1186,6 @@
    "image": "https://i.ytimg.com/vi/iTiE4oYFZdc/hqdefault.jpg",
    "video": "iTiE4oYFZdc",
    "short": true
-  },
-  {
-   "id": "99f2c3fa8a9e",
-   "topic": "xr",
-   "source": "UploadVR",
-   "title": "Experience The Home Alone House In VR For Free This Christmas",
-   "summary": "Lonely House XR is a free, fan-made WebXR re-creation of the McCallister family home from Home Alone, complete with multiplayer and mini-games.",
-   "url": "https://www.uploadvr.com/experience-the-home-alone-house-in-vr-for-free-this-christmas/",
-   "date": "2026-12-25T09:51:36+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Screenshot-2026-12-23-110457.png",
-   "plain": {
-    "what": "A VR experience recreating the home from the movie Home Alone.",
-    "why": "It allows users to explore the house interactively in VR, with mini-games and a scavenger hunt."
-   }
   },
   {
    "id": "ee684948a10d",
@@ -2236,16 +2180,6 @@
    "image": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
   },
   {
-   "id": "4c4833b59e48",
-   "topic": "xr",
-   "source": "Road to VR",
-   "title": "New 3D Movies Land on Quest via Peacock as Meta Prepares for VR Glasses",
-   "summary": "Meta has partnered with NBCUniversal to bring a selection of 3D movies to the Peacock app for Quest 3 and Quest 3S starting this week. In all, more than 20 titles from NBCUniversal will be available in 3D at launch on the Peacock app, with more to come in 2027, the companies say. Films include […]",
-   "url": "https://roadtovr.com/quest-3d-movies-peacock-app-vr-glasses/",
-   "date": "2026-12-18T14:46:32+00:00",
-   "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/shrek-movie-quest.png?resize=1536%2C1024&quality=80&ssl=1"
-  },
-  {
    "id": "3b3d8a7e4ce7",
    "topic": "mac",
    "source": "9to5Mac",
@@ -2890,16 +2824,6 @@
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
   },
   {
-   "id": "cdcc0f8c6a84",
-   "topic": "xr",
-   "source": "UploadVR",
-   "title": "Mixed Reality Search & Rescue Game Charlie Bravo SOS Gets New Trailer & Quest 3 Release Date",
-   "summary": "Mixed reality search and rescue game Charlie Bravo SOS is coming to Meta Quest 3 in January.",
-   "url": "https://www.uploadvr.com/mixed-reality-search-rescue-game-charlie-bravo-sos-gets-new-trailer-quest-3-release-date/",
-   "date": "2026-12-11T18:16:02+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/5f12327b-8bd0-4ef9-84e5-050680424556.jpg"
-  },
-  {
    "id": "34019ad79910",
    "topic": "ai",
    "source": "Google DeepMind",
@@ -2946,26 +2870,6 @@
    "short": true
   },
   {
-   "id": "4f9a2b978fa6",
-   "topic": "xr",
-   "source": "UploadVR",
-   "title": "Cozy Farming Adventure Havenfall Isles Comes To Quest 3 In January - Free Demo Out Now",
-   "summary": "Havenfall Isles is a cozy farming adventure launching in Early Access for Quest 3 on January 14.",
-   "url": "https://www.uploadvr.com/cozy-farming-adventure-havenfall-isles-comes-to-quest-3-in-january-free-demo-out-now/",
-   "date": "2026-12-10T22:16:47+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/havenfallIsles.png"
-  },
-  {
-   "id": "7b8c1d356ec5",
-   "topic": "xr",
-   "source": "UploadVR",
-   "title": "Fruitland Is A Third-Person VR Platformer Coming To Quest 3 In January",
-   "summary": "Fruitland is a third-person 3D platformer coming to Quest 3/3S on January 28.",
-   "url": "https://www.uploadvr.com/fruitland-is-a-third-person-vr-platformer-coming-to-quest-3-in-january/",
-   "date": "2026-12-10T22:16:42+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/fruitland-key-art-1.png"
-  },
-  {
    "id": "55d125d93b23",
    "topic": "dev",
    "source": "GitHub Blog",
@@ -2984,16 +2888,6 @@
    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "date": "2026-12-10T17:06:40+00:00",
    "image": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
-  },
-  {
-   "id": "8ba66e4a916b",
-   "topic": "xr",
-   "source": "UploadVR",
-   "title": "Spectrance Is A Colorful Showcase For Hand Tracking On Quest",
-   "summary": "Spectrance is a creative sensory experience on Quest that has you manipulate thousands of colorful particles using hand tracking.",
-   "url": "https://www.uploadvr.com/spectrance-is-a-colorful-showcase-for-hand-tracking-on-quest/",
-   "date": "2026-12-10T15:54:53+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Spectrance---Key-Art-16x9.png"
   },
   {
    "id": "59e896b56ef6",
@@ -3042,36 +2936,6 @@
    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "date": "2026-12-09T04:01:29+00:00",
    "image": "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp"
-  },
-  {
-   "id": "9ff8d7ee7228",
-   "topic": "xr",
-   "source": "UploadVR",
-   "title": "VR MMO Eldramoor: Haven In The Mist Is Coming To Quest 3 & PC VR In March 2027",
-   "summary": "VR MMORPG Eldramoor: Haven in the Mist is coming to Quest & PC VR in Early Access in March 2027.",
-   "url": "https://www.uploadvr.com/vr-mmo-eldramoor-haven-in-the-mist-is-coming-to-quest-3-pc-vr-in-march-2027/",
-   "date": "2026-12-08T19:50:00+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/_Eldramoor_Capsule_fullsize_2.png"
-  },
-  {
-   "id": "9ac566ff4761",
-   "topic": "xr",
-   "source": "UploadVR",
-   "title": "On-Rails Turret Shooter Astral Echelons Is Available Now On Quest 3 & PC VR",
-   "summary": "A new turret shooter called Astral Echelons has shadow dropped onto Meta Quest 3 and PC VR via Steam today.",
-   "url": "https://www.uploadvr.com/on-rails-turret-shooter-astral-echelons-is-available-now-on-quest-3-pc-vr/",
-   "date": "2026-12-08T19:50:00+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/AE_CAPSULE_WithLogo_3840x2160.png"
-  },
-  {
-   "id": "8bf8d2f5f51e",
-   "topic": "xr",
-   "source": "UploadVR",
-   "title": "Lumines Arise Is Being Ported To Quest 3 By Newly Independent Studio Camouflaj",
-   "summary": "Lumines Arise is coming to Quest 3, developed by Camouflaj, now independent after Meta conducted massive layoffs at the studio in January.",
-   "url": "https://www.uploadvr.com/lumines-arise-is-being-ported-to-quest-3-by-newly-independent-studio-camouflaj/",
-   "date": "2026-12-08T19:50:00+00:00",
-   "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/LA-QUEST-Key-Art.png"
   },
   {
    "id": "28ef97eb43ae",

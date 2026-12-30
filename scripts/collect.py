@@ -134,6 +134,8 @@ def parse_feed(raw, src):
         if src.get("block") and re.search(src["block"], title, re.I):
             continue
         topic = "mini" if re.search(r"mac mini", title, re.I) else src["topic"]
+        if re.fullmatch(r"[rv]?[\d.]+", title):  # release feeds use bare version numbers
+            title = src["name"].replace(" releases", "") + " " + title + " released"
         full = max(text, parse_html(f.get("encoded") or f.get("content") or "")[0], key=len)
         items.append(item(topic, src["name"], title, shorten(text), url, date, web_url(image or img, url), _text=full[:3000]))
         if len(items) >= CFG["per_source"]:
