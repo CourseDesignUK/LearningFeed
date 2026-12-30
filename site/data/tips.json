@@ -1,0 +1,578 @@
+[
+ {
+  "id": "tip-front-video",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Your screen won't work from the front ports",
+  "summary": "The two USB-C ports on the front of the Mac mini carry data and power accessories, but not video. Plug monitors into the three Thunderbolt ports or HDMI on the back.",
+  "url": "https://support.apple.com/guide/mac-mini/apd4e7055d3cmm/mac",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-fast-back",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Put your fastest drive round the back",
+  "summary": "The front USB-C ports run at up to 10Gb/s. The rear Thunderbolt 4 ports go up to 40Gb/s, so a Thunderbolt or USB4 SSD on the front is held back.",
+  "url": "https://support.apple.com/en-in/121555",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-tb-only",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Thunderbolt-only kit needs a rear port",
+  "summary": "Docks and drives that speak only Thunderbolt won't work at all in the front USB-C ports. If a dock seems dead, move it to the back before blaming the cable.",
+  "url": "https://support.apple.com/guide/mac-mini/apd4e7055d3cmm/mac",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-three-screens",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "An M4 mini can run three displays",
+  "summary": "Two at up to 6K 60Hz over Thunderbolt, plus a third at up to 5K 60Hz over Thunderbolt or 4K 60Hz over HDMI.",
+  "url": "https://support.apple.com/en-in/121555",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-high-refresh",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Want 4K at 240Hz? Stick to two screens",
+  "summary": "The M4 mini supports one display at up to 4K 240Hz or 8K 60Hz, alongside a second at up to 5K 60Hz over Thunderbolt.",
+  "url": "https://support.apple.com/en-in/121555",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-auto-power",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Never reach for the power button again",
+  "summary": "On a 2024 or later Mac mini with macOS 26.5 or later, open System Settings, then Energy, and set \"Start up when power is connected\" to Always. It then turns on whenever it gets power, including after a power cut.",
+  "url": "https://support.apple.com/en-gb/125517",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-impedance",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Good headphones go straight in the front",
+  "summary": "The 3.5mm jack has advanced support for high-impedance headphones, so try yours there before you buy a separate amp.",
+  "url": "https://support.apple.com/en-in/121555",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-low-power",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Make the mini quieter for long jobs",
+  "summary": "Low Power Mode, in System Settings under Energy, cuts energy use and fan noise. Apple suggests it for Macs that are always on, such as servers.",
+  "url": "https://support.apple.com/guide/mac-help/mchlp1168/mac",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-no-sleep",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Keep it working with the screen off",
+  "summary": "In System Settings, under Energy, turn on \"Prevent automatic sleeping when the display is off\". Downloads, builds and file sharing then carry on while the monitor sleeps.",
+  "url": "https://support.apple.com/guide/mac-help/mchlp1168/mac",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-cores",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "What the M4's ten cores are for",
+  "summary": "The M4 has 4 performance cores for demanding work and 6 efficiency cores for lighter tasks. In Activity Monitor, choose Window, then CPU History, to watch how work spreads across them.",
+  "url": "https://support.apple.com/en-in/121555",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-unified",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Memory decides which AI models you can run",
+  "summary": "The M4's CPU and GPU share one pool of memory: 16, 24 or 32GB. A local AI model has to fit in that pool with macOS and your apps, so check a model's size before you download it.",
+  "url": "https://support.apple.com/en-in/121555",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-pressure",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Check memory pressure, not memory used",
+  "summary": "In Activity Monitor's Memory tab, green means your Mac is using its memory well. Yellow means it might eventually need more, and red means it needs more now.",
+  "url": "https://support.apple.com/guide/activity-monitor/view-memory-usage-actmntr1004/mac",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-startup-options",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Get to recovery on an Apple silicon Mac",
+  "summary": "Shut down, then press and hold the power button until the startup options appear. From there you can pick another disk or open Options for macOS Recovery.",
+  "url": "https://support.apple.com/en-au/102603",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-safe-mode",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Start in safe mode to track down a fault",
+  "summary": "Shut down, hold the power button until startup options load, and select your disk. Then hold Shift and click Continue in Safe Mode. If the fault disappears, software that loads at startup is a likely cause.",
+  "url": "https://support.apple.com/en-euro/guide/mac-help/mh21245/mac",
+  "keys": null,
+  "command": null
+ },
+ {
+  "id": "tip-network-quality",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Test your connection under load",
+  "summary": "This built-in test measures how well your network copes when several apps use it at once. A low score helps explain calls that break up during a big download.",
+  "url": "https://support.apple.com/en-gb/101942",
+  "keys": null,
+  "command": "networkQuality"
+ },
+ {
+  "id": "tip-tile-half",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Snap a window to half the screen",
+  "summary": "Use the left or right arrow for each side, or up and down for top and bottom. Works in macOS Sequoia or later.",
+  "url": "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac",
+  "keys": [
+   "fn",
+   "control",
+   "←"
+  ],
+  "command": null
+ },
+ {
+  "id": "tip-tile-fill",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Fill the desktop with one window",
+  "summary": "Swap F for C to centre the window, or R to return it to its previous size. Works in macOS Sequoia or later.",
+  "url": "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac",
+  "keys": [
+   "fn",
+   "control",
+   "F"
+  ],
+  "command": null
+ },
+ {
+  "id": "tip-move-files",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Cut and paste files in Finder",
+  "summary": "Copy the files with Command-C as usual. Then paste with Option held down, and they move instead of duplicating.",
+  "url": "https://support.apple.com/en-gb/102650",
+  "keys": [
+   "option",
+   "command",
+   "V"
+  ],
+  "command": null
+ },
+ {
+  "id": "tip-quick-look",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Preview a file without opening it",
+  "summary": "Select anything in Finder and press the space bar for Quick Look. Press it again to close.",
+  "url": "https://support.apple.com/en-gb/102650",
+  "keys": [
+   "space"
+  ],
+  "command": null
+ },
+ {
+  "id": "tip-screenshot",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "One shortcut for screenshots and recording",
+  "summary": "This opens the controls for capturing a window, a selection or the whole screen, and for recording video.",
+  "url": "https://support.apple.com/en-gb/102650",
+  "keys": [
+   "shift",
+   "command",
+   "5"
+  ],
+  "command": null
+ },
+ {
+  "id": "tip-lock",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Lock your Mac as you stand up",
+  "summary": "A desktop Mac has no lid to close, so this is the quickest way to lock the screen.",
+  "url": "https://support.apple.com/en-gb/102650",
+  "keys": [
+   "control",
+   "command",
+   "Q"
+  ],
+  "command": null
+ },
+ {
+  "id": "tip-goto",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Jump straight to any folder",
+  "summary": "In Finder, this opens Go to Folder. Type or paste a path such as ~/Library to go directly there.",
+  "url": "https://support.apple.com/en-gb/102650",
+  "keys": [
+   "shift",
+   "command",
+   "G"
+  ],
+  "command": null
+ },
+ {
+  "id": "tip-emoji",
+  "topic": "mini",
+  "source": "Apple Support",
+  "title": "Find any symbol, not just emoji",
+  "summary": "This opens the Character Viewer, where you can search for arrows, currency signs and maths symbols as well as emoji.",
+  "url": "https://support.apple.com/en-gb/102650",
+  "keys": [
+   "control",
+   "command",
+   "space"
+  ],
+  "command": null
+ },
+ {
+  "id": "tip-caffeinate",
+  "topic": "mini",
+  "source": "SS64",
+  "title": "Stop your Mac sleeping during a long job",
+  "summary": "Put caffeinate in front of a command and your Mac won't idle to sleep until it finishes. Replace the script name with your own.",
+  "url": "https://ss64.com/mac/caffeinate.html",
+  "keys": null,
+  "command": "caffeinate -i ./build.sh"
+ },
+ {
+  "id": "tip-pbcopy",
+  "topic": "mini",
+  "source": "SS64",
+  "title": "Send Terminal output to the clipboard",
+  "summary": "Pipe any command into pbcopy, then paste the result wherever you like. pbpaste does the reverse.",
+  "url": "https://ss64.com/mac/pbcopy.html",
+  "keys": null,
+  "command": "ls -la | pbcopy"
+ },
+ {
+  "id": "tip-mdfind",
+  "topic": "mini",
+  "source": "SS64",
+  "title": "Use Spotlight from the Terminal",
+  "summary": "mdfind searches the Spotlight index, so it's far quicker than crawling the disk. Limit it to one folder with -onlyin.",
+  "url": "https://ss64.com/mac/mdfind.html",
+  "keys": null,
+  "command": "mdfind -onlyin ~/Documents invoice"
+ },
+ {
+  "id": "tip-homebrew",
+  "topic": "mini",
+  "source": "Homebrew",
+  "title": "Homebrew lives in a different place on M4",
+  "summary": "On Apple silicon, Homebrew installs to /opt/homebrew rather than /usr/local. Older guides and scripts that assume the Intel path may need changing.",
+  "url": "https://docs.brew.sh/Installation",
+  "keys": null,
+  "command": "brew --prefix"
+ },
+ {
+  "id": "tip-film-step-1",
+  "topic": "film",
+  "source": "invideo",
+  "title": "Write the story before you open a tool",
+  "summary": "AI films go through the same stages as any film: story, visual plan, shots, edit, sound and review. Settle who wants what, and what changes by the end. Your first film is easier to finish if it's under a minute.",
+  "url": "https://invideo.io/blog/ai-filmmaking/",
+  "step": 1,
+  "steps": 8
+ },
+ {
+  "id": "tip-film-step-2",
+  "topic": "film",
+  "source": "Media.io",
+  "title": "Fix how your characters look",
+  "summary": "Make a reference sheet for each character, location and key prop, and approve it before you generate a scene. A character designed late means redoing footage or living with continuity errors.",
+  "url": "https://www.media.io/creative-tips/ai-filmmaking-workflow.html",
+  "step": 2,
+  "steps": 8,
+  "prompt": "Character sheet, front, side and back views, neutral pose, plain grey background, even light. Woman in her 40s, short grey hair, yellow raincoat, red boots."
+ },
+ {
+  "id": "tip-film-step-3",
+  "topic": "film",
+  "source": "WaveSpeed",
+  "title": "Turn the script into a shot list",
+  "summary": "Give every shot one line: size, action, camera move and length. Set the film's shape and frame rate now too, so that every clip matches in the edit.",
+  "url": "https://wavespeed.ai/blog/ai-workflows/ai-filmmaking/",
+  "step": 3,
+  "steps": 8,
+  "prompt": "Shot 4. Medium close-up. She reads the letter and looks up. Slow push in. 4 seconds. 16:9, 24 fps."
+ },
+ {
+  "id": "tip-film-step-4",
+  "topic": "film",
+  "source": "invideo",
+  "title": "Get the still frames right first",
+  "summary": "Build and approve each shot as a still image before you animate anything. Consistency problems are cheap to fix in a picture and expensive to fix in video.",
+  "url": "https://invideo.io/blog/ai-storyboarding/",
+  "step": 4,
+  "steps": 8
+ },
+ {
+  "id": "tip-film-step-5",
+  "topic": "film",
+  "source": "Media.io",
+  "title": "Leave room for the movement",
+  "summary": "Compose your first frame as a moment in a film, not a finished poster. Leave space where the subject will go, and avoid edges that touch and could distort once things move.",
+  "url": "https://www.media.io/creative-tips/ai-filmmaking-workflow.html",
+  "step": 5,
+  "steps": 8
+ },
+ {
+  "id": "tip-film-step-6",
+  "topic": "film",
+  "source": "WaveSpeed",
+  "title": "Animate with one camera move per shot",
+  "summary": "On your first pass, ask for a single move and describe only what changes. Pile on moves and it's hard to tell which part of the prompt went wrong.",
+  "url": "https://wavespeed.ai/blog/ai-workflows/ai-filmmaking/",
+  "step": 6,
+  "steps": 8,
+  "prompt": "Slow push in. She lowers the letter and breathes out. Rain runs down the window behind her. Nothing else moves."
+ },
+ {
+  "id": "tip-film-step-7",
+  "topic": "film",
+  "source": "WaveSpeed",
+  "title": "Check the cut, not just the clip",
+  "summary": "Place each new shot beside the one before it. Look for props that changed, weather that stopped, and people leaving the frame on the wrong side.",
+  "url": "https://wavespeed.ai/blog/ai-workflows/ai-filmmaking/",
+  "step": 7,
+  "steps": 8
+ },
+ {
+  "id": "tip-film-step-8",
+  "topic": "film",
+  "source": "invideo",
+  "title": "Finish with sound and a review",
+  "summary": "Add dialogue, background sound, effects and music, then watch the whole film through before you export. Check the licence and disclosure rules for each AI tool and platform you use.",
+  "url": "https://invideo.io/blog/ai-filmmaking/",
+  "step": 8,
+  "steps": 8
+ },
+ {
+  "id": "tip-film-180",
+  "topic": "film",
+  "source": "Open Book Publishers",
+  "title": "Keep the camera on one side of the line",
+  "summary": "Picture a line between two people talking and film from one side of it. Cross it, and they seem to face the same way instead of each other. In AI shots, say who is on the left and who is on the right.",
+  "url": "https://books.openbookpublishers.com/10.11647/obp.0255/ch10.xhtml",
+  "prompt": "Over-the-shoulder shot. Anna on the left of frame facing right, Tom on the right of frame facing left."
+ },
+ {
+  "id": "tip-film-30",
+  "topic": "film",
+  "source": "Open Book Publishers",
+  "title": "Move at least 30 degrees between shots",
+  "summary": "If two angles of the same subject are closer than that, the cut looks like a mistake. Change the angle clearly, and change the shot size too.",
+  "url": "https://books.openbookpublishers.com/10.11647/obp.0255/ch10.xhtml"
+ },
+ {
+  "id": "tip-film-looking",
+  "topic": "film",
+  "source": "Open Book Publishers",
+  "title": "Give a face room to look",
+  "summary": "Leave space on the side a person is looking towards. Headroom matters too: too little feels cramped, and too much makes them look lost.",
+  "url": "https://books.openbookpublishers.com/10.11647/obp.0255/ch10.xhtml"
+ },
+ {
+  "id": "tip-film-coverage",
+  "topic": "film",
+  "source": "Open Book Publishers",
+  "title": "Cover each scene from several angles",
+  "summary": "Generate the same moment as a wide, a medium and a close-up. In the edit you can then cut away from a glitch instead of throwing out the scene.",
+  "url": "https://books.openbookpublishers.com/10.11647/obp.0255/ch10.xhtml"
+ },
+ {
+  "id": "tip-film-sizes",
+  "topic": "film",
+  "source": "Sacramento State",
+  "title": "Step through shot sizes",
+  "summary": "Going straight from a wide shot to a close-up can jar. Putting a medium shot in between eases the audience in.",
+  "url": "https://csus.edu/indiv/s/starkj/faculty/coms27/cinematography.htm"
+ },
+ {
+  "id": "tip-film-pov",
+  "topic": "film",
+  "source": "Sacramento State",
+  "title": "Put us behind a character's eyes",
+  "summary": "A point-of-view shot places the camera where a character's eyes would be. Show the character looking first, so that the audience knows whose view it is.",
+  "url": "https://csus.edu/indiv/s/starkj/faculty/coms27/cinematography.htm",
+  "prompt": "Point-of-view shot at eye level, looking down at a hand opening an old wooden box."
+ },
+ {
+  "id": "tip-film-three-point",
+  "topic": "film",
+  "source": "Williams College",
+  "title": "Name your lights in the prompt",
+  "summary": "In three-point lighting, a key light shapes the subject, a softer fill lifts the shadows, and a back light separates them from the background.",
+  "url": "https://www.cs.williams.edu/~morgan/cs371-f14/reading/cinematography.pdf",
+  "prompt": "Warm key light from the left, soft fill from the right, cool back light on the hair, dark background."
+ },
+ {
+  "id": "tip-film-copy-shots",
+  "topic": "film",
+  "source": "Williams College",
+  "title": "Borrow shots from films you admire",
+  "summary": "Pause on a frame you love and write down its size, angle, light and movement. That description is a better starting prompt than the word \"cinematic\".",
+  "url": "https://www.cs.williams.edu/~morgan/cs371-f14/reading/cinematography.pdf"
+ },
+ {
+  "id": "tip-film-motivated",
+  "topic": "film",
+  "source": "StudioBinder",
+  "title": "Give every light a reason",
+  "summary": "Motivated lighting looks as if it comes from something in the scene, such as a window, a lamp or a phone. Name that source and the direction it comes from.",
+  "url": "https://www.studiobinder.com/blog/cinematography-techniques",
+  "prompt": "Lit only by a phone screen held below her face, the rest of the bedroom in darkness."
+ },
+ {
+  "id": "tip-film-templates",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Start ComfyUI from a template",
+  "summary": "Open Workflow, then Browse Workflow Templates. Each one is a complete example you can run, and it prompts you to download any models it needs.",
+  "url": "https://docs.comfy.org/interface/features/template"
+ },
+ {
+  "id": "tip-film-drag",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Get a workflow back from its picture",
+  "summary": "ComfyUI can store the whole workflow inside the files it saves. Drag one back onto the canvas to recover the nodes and settings. Remember that anyone you send the file to may be able to do the same.",
+  "url": "https://docs.comfy.org/basic-concepts/workflow"
+ },
+ {
+  "id": "tip-film-queue",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Run a ComfyUI workflow from the keyboard",
+  "summary": "Add Shift to put the job at the front of the queue.",
+  "url": "https://docs.comfy.org/interface/shortcuts",
+  "keys": [
+   "command",
+   "enter"
+  ]
+ },
+ {
+  "id": "tip-film-bypass",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Switch a node off without deleting it",
+  "summary": "Select a node and bypass it to compare results with and without that step. Use Command-M to mute it instead.",
+  "url": "https://docs.comfy.org/interface/shortcuts",
+  "keys": [
+   "command",
+   "B"
+  ]
+ },
+ {
+  "id": "tip-film-group",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Tidy a tangled workflow",
+  "summary": "Select some nodes and press this to put a frame around them. Name each group by its job, such as prompt, sampling or upscaling.",
+  "url": "https://docs.comfy.org/interface/shortcuts",
+  "keys": [
+   "command",
+   "G"
+  ]
+ },
+ {
+  "id": "tip-film-search",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Find any ComfyUI node quickly",
+  "summary": "Double-click an empty part of the canvas and type its name. It beats hunting through the menus.",
+  "url": "https://docs.comfy.org/interface/shortcuts"
+ },
+ {
+  "id": "tip-film-partial",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Test one branch, not the whole workflow",
+  "summary": "Select an output node and run only the path that leads to it. It saves waiting for the video step while you're still fixing the image.",
+  "url": "https://docs.comfy.org/interface/features/partial-execution"
+ },
+ {
+  "id": "tip-film-flf",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Control a shot by its first and last frames",
+  "summary": "Give the video model a start image and an end image, and it fills in the movement between them. ComfyUI has a ready-made Wan workflow for this.",
+  "url": "https://docs.comfy.org/tutorials/video/wan/wan-flf"
+ },
+ {
+  "id": "tip-film-controlnet",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Hold a pose or layout with ControlNet",
+  "summary": "ControlNet guides a new image with a control image, such as a pose, depth map or line drawing. Use it when a prompt alone won't put people where you want them.",
+  "url": "https://docs.comfy.org/tutorials/controlnet/controlnet"
+ },
+ {
+  "id": "tip-film-lora",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Lock in a style with a LoRA",
+  "summary": "A LoRA is a small add-on that steers a model towards a style or character. You can chain several together to blend them.",
+  "url": "https://docs.comfy.org/tutorials/basic/lora"
+ },
+ {
+  "id": "tip-film-inpaint",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Repair a frame instead of rerolling it",
+  "summary": "Mask the hand, prop or sign that went wrong and regenerate only that area. The rest of the shot you liked stays put.",
+  "url": "https://docs.comfy.org/tutorials/basic/inpaint"
+ },
+ {
+  "id": "tip-film-upscale",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Work small, then upscale",
+  "summary": "Try out ideas at a low resolution, where each run is quicker. Add an upscale model at the end, once you're happy with the shot.",
+  "url": "https://docs.comfy.org/tutorials/basic/upscale"
+ },
+ {
+  "id": "tip-film-music",
+  "topic": "film",
+  "source": "ComfyUI docs",
+  "title": "Make your own score in ComfyUI",
+  "summary": "ACE-Step turns a text description, and lyrics if you want them, into music on your own computer. Describe mood, tempo and instruments.",
+  "url": "https://docs.comfy.org/tutorials/audio/ace-step/ace-step-v1-5",
+  "prompt": "Slow solo cello, sparse piano, 60 bpm, lonely but hopeful, no drums, instrumental."
+ }
+]
