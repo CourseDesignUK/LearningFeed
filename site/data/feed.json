@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:24:43+00:00",
+ "updated": "2026-12-30T10:25:40+00:00",
  "sources": [
   {
    "name": "GitHub",
@@ -52,7 +52,7 @@
   {
    "name": "OS X Daily",
    "topic": "mini",
-   "count": 8,
+   "count": 6,
    "ok": true
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "MDN Blog",
    "topic": "dev",
-   "count": 0,
+   "count": 2,
    "ok": true
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "No Film School",
    "topic": "film",
-   "count": 12,
+   "count": 11,
    "ok": true
   }
  ],
@@ -146,16 +146,6 @@
    "url": "https://nofilmschool.com/action-beats-screenwriting",
    "date": "2026-12-29T19:00:05+00:00",
    "image": "https://nofilmschool.com/media-library/silhouetted-performers-face-off-with-swords-on-a-warmly-lit-stage.jpg?id=68944109&width=980"
-  },
-  {
-   "id": "e463e6b5288f",
-   "topic": "mac",
-   "source": "9to5Mac",
-   "title": "Got a new Apple device for Christmas? Don’t miss this Apple One offer",
-   "summary": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer. more…",
-   "url": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
-   "date": "2026-12-29T16:50:00+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/apple-one-premier.jpg?quality=82&strip=all&w=1600"
   },
   {
    "id": "a2a1b4eb5669",
@@ -210,6 +200,16 @@
    "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
    "date": "2026-12-29T05:40:00+00:00",
    "image": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"
+  },
+  {
+   "id": "098198d513f9",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+   "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+   "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+   "date": "2026-12-29T02:07:31+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
   },
   {
    "id": "0176784babdb",
@@ -270,16 +270,6 @@
    "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
    "date": "2026-12-28T17:30:10+00:00",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/macbook-air-hello-m2.jpg?quality=82&strip=all&w=1600"
-  },
-  {
-   "id": "29fab3113d56",
-   "topic": "film",
-   "source": "No Film School",
-   "title": "SmallRig RM 06B Macro Photography LED Light",
-   "summary": "Ideal for macro image capture in any environment, the SmallRig RM 06B Mini Macro Photography LED Light delivers powerful lighting in a flexible form factor.",
-   "url": "https://nofilmschool.com/smallrig-rm-06b-macro-photography-led-light",
-   "date": "2026-12-28T16:32:59+00:00",
-   "image": "https://nofilmschool.com/media-library/image.jpg?id=69029415&width=980"
   },
   {
    "id": "d048f08cf034",
@@ -355,7 +345,7 @@
    "date": "2026-12-28T04:20:34+00:00",
    "image": null,
    "owner": "zhinea",
-   "stars": 2987,
+   "stars": 2988,
    "language": "C",
    "detail": "Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app."
   },
@@ -420,16 +410,6 @@
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45348.png"
   },
   {
-   "id": "0de9d696b301",
-   "topic": "mac",
-   "source": "9to5Mac",
-   "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-   "summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
-   "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-   "date": "2026-12-27T15:30:32+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?w=1600"
-  },
-  {
    "id": "7ae5d5093d75",
    "topic": "ai",
    "source": "Google DeepMind",
@@ -438,6 +418,16 @@
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "date": "2026-12-27T14:50:31+00:00",
    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
+  },
+  {
+   "id": "3e19da2714e8",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+   "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
+   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+   "date": "2026-12-27T12:20:18+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7fbe2tco6i8lr8xrusl.jpg"
   },
   {
    "id": "1b0e0264f11b",
@@ -489,7 +479,7 @@
    "date": "2026-12-26T01:02:34+00:00",
    "image": null,
    "owner": "everettjf",
-   "stars": 2827,
+   "stars": 2828,
    "language": "C++",
    "detail": "PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine."
   },
@@ -503,7 +493,7 @@
    "date": "2026-12-25T22:36:33+00:00",
    "image": null,
    "owner": "context-dot-dev",
-   "stars": 5184,
+   "stars": 5185,
    "language": "JavaScript",
    "detail": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood. No Chromium inside."
   },
@@ -517,7 +507,7 @@
    "date": "2026-12-25T22:13:37+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 7240,
+   "stars": 7241,
    "language": "C",
    "detail": "Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase."
   },
@@ -599,7 +589,7 @@
    "date": "2026-12-24T22:29:12+00:00",
    "image": null,
    "owner": "fursonek",
-   "stars": 12636,
+   "stars": 12638,
    "language": "Rust",
    "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account."
   },
@@ -860,6 +850,16 @@
    "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
   },
   {
+   "id": "007f7a8ffccc",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "c-bytes - Fail Fast On Allocation Failure",
+   "summary": "In C, we use malloc() function from stdlib.h header file, for heap memory allocation.    #include...",
+   "url": "https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n",
+   "date": "2026-12-22T12:10:35+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fww1s0e8vcopib3gexbbf.png"
+  },
+  {
    "id": "c0efd3bb69fc",
    "topic": "ai",
    "source": "OpenAI",
@@ -878,16 +878,6 @@
    "url": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
    "date": "2026-12-22T05:40:00+00:00",
    "image": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/"
-  },
-  {
-   "id": "28d968d7b7b0",
-   "topic": "ai",
-   "source": "OpenAI",
-   "title": "Opening an OpenAI Office in Canada",
-   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "date": "2026-12-22T00:00:00+00:00",
-   "image": "https://openai.com/index/opening-an-openai-office-in-canada"
   },
   {
    "id": "8afd950883a7",
@@ -958,6 +948,26 @@
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "date": "2026-12-21T17:08:49+00:00",
    "image": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+  },
+  {
+   "id": "57cd19cd87c2",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "How to Run a Postgres Job Queue Alongside an Axum API",
+   "summary": "When an Axum handler needs to save a transcript and schedule indexing, insert the transcript and its...",
+   "url": "https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf",
+   "date": "2026-12-21T16:44:05+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F60fa2w533q1t9ojutp55.png"
+  },
+  {
+   "id": "9eb0aa78e026",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "How to Add a Background Worker to an Existing Go net/http API",
+   "summary": "Keep your Go router and move the PNG rendering into a second process. The HTTP handler validates the...",
+   "url": "https://dev.to/encore/how-to-add-a-background-worker-to-an-existing-go-nethttp-api-1b9b",
+   "date": "2026-12-21T16:41:52+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Farvstnb8ziqq6ffmvecq.png"
   },
   {
    "id": "078fe5887a55",
@@ -1050,6 +1060,16 @@
    "image": "https://osxdaily.com/2026/12/20/disbar-hides-the-system-app-protection-live-activity-menu-bar-icon-in-macos/"
   },
   {
+   "id": "6b36a6a3ca4d",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+   "summary": "Every developer has a graveyard.  Not a real one—a folder on your hard drive called projects or dev....",
+   "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+   "date": "2026-12-20T07:36:25+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fidboghy21j6pj4bhczyg.png"
+  },
+  {
    "id": "bacca22c92da",
    "topic": "mac",
    "source": "9to5Mac",
@@ -1058,6 +1078,16 @@
    "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
    "date": "2026-12-19T17:55:45+00:00",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600"
+  },
+  {
+   "id": "b9026e923197",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
+   "summary": "Hello 👋!   So there I was, staring at Python 3.15's brand new native frozendict, feeling that...",
+   "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
+   "date": "2026-12-19T15:34:55+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqps9702zkqw95qwouy6p.jpeg"
   },
   {
    "id": "d608a5b0482f",
@@ -1094,6 +1124,16 @@
    "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
   },
   {
+   "id": "a4c8e3cfdfa7",
+   "topic": "mac",
+   "source": "9to5Mac",
+   "title": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have",
+   "summary": "Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation. The makers of the popular Spotlight alternative have released a separate Mac app for longer tasks. Meanwhile, Raycast for iOS added Clipboard History in the latest update. more…",
+   "url": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
+   "date": "2026-12-18T19:24:24+00:00",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-agents.jpg?quality=82&strip=all&w=1200"
+  },
+  {
    "id": "d5a31a414001",
    "topic": "dev",
    "source": "GitHub Blog",
@@ -1102,6 +1142,16 @@
    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
    "date": "2026-12-18T16:00:00+00:00",
    "image": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+  },
+  {
+   "id": "3b3d8a7e4ce7",
+   "topic": "mac",
+   "source": "9to5Mac",
+   "title": "RapidWeaver for Mac lets you add features to built-in components without writing code",
+   "summary": "RapidWeaver Elements 4 is out this week with a clever use for AI. You can now ask Claude or Codex to add a feature to any of the Mac website builder’s built-in components. more…",
+   "url": "https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes/",
+   "date": "2026-12-18T14:10:41+00:00",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/elements.webp?w=1600"
   },
   {
    "id": "d260eca4635c",
@@ -1132,6 +1182,16 @@
    "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "date": "2026-12-18T08:00:00+00:00",
    "image": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+   "id": "3aeade938fba",
+   "topic": "ai",
+   "source": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "date": "2026-12-18T08:00:00+00:00",
+   "image": "https://openai.com/index/introducing-gpt-live-1-2"
   },
   {
    "id": "2bce7c1a0227",
@@ -1212,6 +1272,16 @@
    "detail": "A video-generation acceleration framework: 265× faster DiT inference, and SparkStreamer for streaming audio-visual generation"
   },
   {
+   "id": "8fd32d2c47db",
+   "topic": "dev",
+   "source": "DEV Community",
+   "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+   "summary": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
+   "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+   "date": "2026-12-17T04:37:23+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimv25dv14uqc413lmtrd.png"
+  },
+  {
    "id": "2521eacaea28",
    "topic": "ai",
    "source": "Hugging Face",
@@ -1280,16 +1350,6 @@
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "date": "2026-12-16T12:20:44+00:00",
    "image": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
-  },
-  {
-   "id": "83cd61ede07b",
-   "topic": "mini",
-   "source": "OS X Daily",
-   "title": "First Beta of iOS 27.4 & MacOS 27.4 Available for Testing",
-   "summary": "Apple has issued the first beta versions of iOS 27.4, iPadOS 27.4, and MacOS 27.4 Golden Gate. The beta is available for anyone enrolled in the beta testing programs for Apple system software, but is generally only appropriate for advanced users.",
-   "url": "https://osxdaily.com/2026/12/15/first-beta-of-ios-27-4-macos-27-4-available-for-testing/",
-   "date": "2026-12-16T03:12:56+00:00",
-   "image": "https://osxdaily.com/2026/12/15/first-beta-of-ios-27-4-macos-27-4-available-for-testing/"
   },
   {
    "id": "f258e33b5eb5",
@@ -1415,7 +1475,7 @@
    "date": "2026-12-15T00:03:35+00:00",
    "image": null,
    "owner": "walidboulanouar",
-   "stars": 47354,
+   "stars": 47353,
    "language": "Python",
    "detail": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine."
   },
@@ -1442,16 +1502,6 @@
    "stars": 9834,
    "language": "JavaScript",
    "detail": "Opensky keeps itself up to date. Once a day, it gets new versions from GitHub in the background, about 190 MB each and about 320 MB on a Mac, and installs them when you quit. If you’d rather not wait, press Restart when the bar says an update is ready. It never restarts by itself."
-  },
-  {
-   "id": "3aa19724d85a",
-   "topic": "mini",
-   "source": "OS X Daily",
-   "title": "MacOS Golden Gate 27.3 Update with New Features, Bug Fixes, Security Patches",
-   "summary": "Apple has released MacOS 27.3 Golden Gate as a software update for all Mac users. The update includes various new features, bug fixes, and security enhancements, and is recommended for all Golden Gate users.",
-   "url": "https://osxdaily.com/2026/12/14/macos-golden-gate-27-3-update-with-new-features-bug-fixes-security-patches/",
-   "date": "2026-12-14T20:56:52+00:00",
-   "image": "https://osxdaily.com/2026/12/14/macos-golden-gate-27-3-update-with-new-features-bug-fixes-security-patches/"
   },
   {
    "id": "a5a959135c7c",
@@ -1521,7 +1571,7 @@
    "date": "2026-12-12T01:26:58+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 25557,
+   "stars": 25559,
    "language": "C",
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
   },
@@ -1603,7 +1653,7 @@
    "date": "2026-12-09T12:52:57+00:00",
    "image": null,
    "owner": "tiann",
-   "stars": 23734,
+   "stars": 23736,
    "language": "C++",
    "detail": ""
   },
@@ -1800,6 +1850,26 @@
    "stars": 8588,
    "language": "TypeScript",
    "detail": "The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code."
+  },
+  {
+   "id": "5117decc3614",
+   "topic": "dev",
+   "source": "MDN Blog",
+   "title": "Introducing the MDN MCP server",
+   "summary": "MDN's MCP server brings MDN's documentation and browser compatibility data directly into your editor or IDE, giving your LLM or coding agent access to accurate, up-to-date web platform information.",
+   "url": "https://developer.mozilla.org/en-US/blog/introducing-mdn-mcp-server/",
+   "date": "2026-06-15T00:00:00+00:00",
+   "image": "https://developer.mozilla.org/en-US/blog/introducing-mdn-mcp-server/featured.png"
+  },
+  {
+   "id": "70b6929e10c8",
+   "topic": "dev",
+   "source": "MDN Blog",
+   "title": "Under the hood of MDN's new frontend",
+   "summary": "You may have spotted that MDN has a new frontend. There's plenty happening under the surface, so let's unpack the technologies we chose, the architectural decisions we made, and why we did a rebuild at all.",
+   "url": "https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/",
+   "date": "2026-04-08T00:00:00+00:00",
+   "image": "https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/featured.png"
   }
  ]
 }
