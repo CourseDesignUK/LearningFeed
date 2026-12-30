@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:08:58+00:00",
+ "updated": "2026-12-30T11:19:10+00:00",
  "sources": [
   {
    "name": "GitHub",
@@ -703,7 +703,7 @@
    "date": "2026-12-28T08:05:24+00:00",
    "image": null,
    "owner": "NarYuki",
-   "stars": 2167,
+   "stars": 2180,
    "language": "Kotlin",
    "detail": "Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.",
    "plain": {
@@ -735,7 +735,7 @@
    "date": "2026-12-28T04:20:34+00:00",
    "image": null,
    "owner": "zhinea",
-   "stars": 3037,
+   "stars": 3049,
    "language": "C",
    "detail": "Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.",
    "plain": {
@@ -1065,7 +1065,7 @@
    "date": "2026-12-26T01:02:34+00:00",
    "image": null,
    "owner": "everettjf",
-   "stars": 2852,
+   "stars": 2859,
    "language": "C++",
    "detail": "PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine.",
    "plain": {
@@ -1095,7 +1095,7 @@
    "date": "2026-12-25T22:36:33+00:00",
    "image": null,
    "owner": "context-dot-dev",
-   "stars": 5195,
+   "stars": 5198,
    "language": "JavaScript",
    "detail": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood. No Chromium inside.",
    "plain": {
@@ -1113,7 +1113,7 @@
    "date": "2026-12-25T22:13:37+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 7272,
+   "stars": 7278,
    "language": "C",
    "detail": "Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase.",
    "plain": {
@@ -1145,7 +1145,7 @@
    "date": "2026-12-25T16:00:50+00:00",
    "image": null,
    "owner": "rysana-os",
-   "stars": 2101,
+   "stars": 2102,
    "language": "C++",
    "detail": "This release has binaries for x86-64 (2013+) Linux and, experimental, arm64 Linux, macOS on Apple silicon and x86-64 Windows. On other machines, build from source."
   },
@@ -1265,7 +1265,7 @@
    "date": "2026-12-24T22:29:12+00:00",
    "image": null,
    "owner": "fursonek",
-   "stars": 12686,
+   "stars": 12695,
    "language": "Rust",
    "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.",
    "plain": {
@@ -1373,7 +1373,7 @@
    "date": "2026-12-24T12:09:19+00:00",
    "image": null,
    "owner": "yetone",
-   "stars": 8189,
+   "stars": 8190,
    "language": "Go",
    "detail": "Alma is an AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone.",
    "plain": {
@@ -1671,7 +1671,7 @@
    "date": "2026-12-22T23:36:36+00:00",
    "image": null,
    "owner": "LinhNet1992",
-   "stars": 540,
+   "stars": 543,
    "language": "Rust",
    "detail": "Runpod Cli, GPU cloud CLI, pod management, template deployment, volume operations",
    "plain": {
@@ -1981,7 +1981,11 @@
    "summary": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
    "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
    "date": "2026-12-21T17:17:53+00:00",
-   "image": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/"
+   "image": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+   "plain": {
+    "what": "This is about how AI-generated tests may not catch all errors in code.",
+    "why": "It shows that tests written by the same AI as the code can miss real issues, leading to problems in production."
+   }
   },
   {
    "id": "d7185ea5b9e1",
@@ -1991,7 +1995,11 @@
    "summary": "A Blog post by NVIDIA on Hugging Face",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "date": "2026-12-21T17:08:49+00:00",
-   "image": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+   "image": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "plain": {
+    "what": "This is a system that lets developers test robot applications in simulation using Microduck's APIs.",
+    "why": "It helps developers test and improve robot control systems in a safe, controlled environment."
+   }
   },
   {
    "id": "57cd19cd87c2",
@@ -2001,7 +2009,11 @@
    "summary": "When an Axum handler needs to save a transcript and schedule indexing, insert the transcript and its...",
    "url": "https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf",
    "date": "2026-12-21T16:44:05+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F60fa2w533q1t9ojutp55.png"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F60fa2w533q1t9ojutp55.png",
+   "plain": {
+    "what": "This is a method to run a Postgres job queue with an Axum API.",
+    "why": "It helps manage tasks that need to be processed after an API request completes."
+   }
   },
   {
    "id": "9eb0aa78e026",
@@ -2011,7 +2023,11 @@
    "summary": "Keep your Go router and move the PNG rendering into a second process. The HTTP handler validates the...",
    "url": "https://dev.to/encore/how-to-add-a-background-worker-to-an-existing-go-nethttp-api-1b9b",
    "date": "2026-12-21T16:41:52+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Farvstnb8ziqq6ffmvecq.png"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Farvstnb8ziqq6ffmvecq.png",
+   "plain": {
+    "what": "This is a method to run a background process for handling PNG rendering in a Go HTTP API.",
+    "why": "It helps separate long-running tasks from the main API to improve responsiveness and scalability."
+   }
   },
   {
    "id": "078fe5887a55",
@@ -2021,7 +2037,11 @@
    "summary": "Before the new results drop, let's see what previous years looked like.",
    "url": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
    "date": "2026-12-21T16:07:31+00:00",
-   "image": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/"
+   "image": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
+   "plain": {
+    "what": "This is a summary of past Developer Survey results focusing on AI tool usage growth and developer trends.",
+    "why": "It helps understand how developers are integrating AI into their work and what changes are happening in the tech community."
+   }
   },
   {
    "id": "ea65f29e8f91",
@@ -2031,7 +2051,11 @@
    "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
    "date": "2026-12-21T16:00:00+00:00",
-   "image": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+   "image": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "plain": {
+    "what": "This is a Copilot skill that helps sort documentation pages by classifying their paths.",
+    "why": "It helps technical writers review code by automating the classification of documentation files."
+   }
   },
   {
    "id": "5d233d0a4e75",
@@ -2041,7 +2065,11 @@
    "summary": "I recently needed to add a login item in System Settings on my Mac, and while I was there, decided to review the existing ones. Not only were some of them ones I no longer needed, but there were some whose names I didn’t even recognize.",
    "url": "https://9to5mac.com/2026/12/21/how-to-use-claude-to-check-for-redundant-mac-apps-and-login-items/",
    "date": "2026-12-21T14:22:52+00:00",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/How-to-use-Claude-to-check-for-redundant-Mac-apps-and-login-items.jpg?quality=82&strip=all&w=1600"
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/How-to-use-Claude-to-check-for-redundant-Mac-apps-and-login-items.jpg?quality=82&strip=all&w=1600",
+   "plain": {
+    "what": "Claude helps identify redundant Mac apps and login items by explaining their purpose and detecting duplicates.",
+    "why": "It assists users in managing their Mac's software by highlighting unused apps and login items."
+   }
   },
   {
    "id": "6c6bf9729b70",
@@ -2051,7 +2079,11 @@
    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "url": "https://openai.com/index/voyager",
    "date": "2026-12-21T14:00:00+00:00",
-   "image": "https://openai.com/index/voyager"
+   "image": "https://openai.com/index/voyager",
+   "plain": {
+    "what": "A new program for companies and researchers to access advanced AI tools for solving complex problems.",
+    "why": "It helps organizations achieve faster and more ambitious results in engineering and design."
+   }
   },
   {
    "id": "ccb52d1f0ef3",
@@ -2077,7 +2109,11 @@
    "owner": "neokrasav4ik",
    "stars": 46,
    "language": "TypeScript",
-   "detail": "24 of them have their own settings built in. The other 76 are marked with \\: tab2vr works out by itself how to show and control these. They were played through their first minutes with controllers only, with an emulated headset. Their buttons are in Games that are not on the list."
+   "detail": "24 of them have their own settings built in. The other 76 are marked with \\: tab2vr works out by itself how to show and control these. They were played through their first minutes with controllers only, with an emulated headset. Their buttons are in Games that are not on the list.",
+   "plain": {
+    "what": "A browser extension that adds VR to websites without it, allowing games to be played in VR.",
+    "why": "It helps users play VR games on sites that don't support VR natively."
+   }
   },
   {
    "id": "161319e6b534",
@@ -2087,7 +2123,11 @@
    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
    "url": "https://openai.com/index/gpt-ada-physics",
    "date": "2026-12-21T06:00:00+00:00",
-   "image": "https://openai.com/index/gpt-ada-physics"
+   "image": "https://openai.com/index/gpt-ada-physics",
+   "plain": {
+    "what": "GPT-Ada helps physicists solve complex problems in physics",
+    "why": "It aids in understanding cosmic expansion and particle interactions"
+   }
   },
   {
    "id": "f63c4d8b71c5",
@@ -2097,7 +2137,11 @@
    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
    "url": "https://openai.com/index/next-generation-game-development",
    "date": "2026-12-21T05:44:00+00:00",
-   "image": "https://openai.com/index/next-generation-game-development"
+   "image": "https://openai.com/index/next-generation-game-development",
+   "plain": {
+    "what": "AI helps create realistic 3D games faster",
+    "why": "Game developers can test ideas quicker and build more complex worlds"
+   }
   },
   {
    "id": "05fe9b4ef4d3",
@@ -2107,7 +2151,11 @@
    "summary": "https://github.com/mrdoob/three.js/wiki/Migration-Guide#187--188 https://github.com/mrdoob/three.js/milestone/101?closed=1 AnimationMixer Improve setTime(). #35937 (@Mugen87) Use Map for internal caches. #36032 (@mrdoob) AnimationUtils Fix additive cubic quaternion tangents.",
    "url": "https://github.com/mrdoob/three.js/releases/tag/r188",
    "date": "2026-12-21T04:44:54+00:00",
-   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4"
+   "image": "https://avatars.githubusercontent.com/u/97088?s=60&v=4",
+   "plain": {
+    "what": "A new version of three.js, a JavaScript library for 3D graphics, was released with updates and fixes.",
+    "why": "It improves 3D rendering and fixes issues in web development."
+   }
   },
   {
    "id": "1c9692f31592",
@@ -2117,7 +2165,11 @@
    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "date": "2026-12-21T00:00:00+00:00",
-   "image": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+   "image": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "plain": {
+    "what": "Hebbia uses AI agents to help investors analyze financial data faster",
+    "why": "Investors get quicker answers for complex financial questions"
+   }
   },
   {
    "id": "996a2b0ffaad",
@@ -2127,7 +2179,11 @@
    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "date": "2026-12-21T00:00:00+00:00",
-   "image": "https://openai.com/index/introducing-gpt-6-2-cyber"
+   "image": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "plain": {
+    "what": "A new cybersecurity model that finds and fixes software flaws without needing much human help.",
+    "why": "It helps security professionals find and patch vulnerabilities faster in software and firmware."
+   }
   },
   {
    "id": "8c008d294a7c",
@@ -2137,7 +2193,11 @@
    "summary": "Boyoung, Unity's head of APAC marketing, had never made a game. He used Unity Spark to turn his favorite childhood movie into one. Here's how.",
    "url": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
    "date": "2026-12-21T00:00:00+00:00",
-   "image": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark"
+   "image": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
+   "plain": {
+    "what": "Boyoung created a game using Unity Spark to honor a childhood memory of his grandmother taking him to a movie.",
+    "why": "It helps him share personal memories and shows how easy it is to make games without technical skills."
+   }
   },
   {
    "id": "9b7da2284d7b",
@@ -2147,7 +2207,11 @@
    "summary": "If you have recently updated your Mac to MacOS 27.3 Golden Gate or later, you might have discovered the new menu bar icon for the System & App Protection Override Live Activity feature.",
    "url": "https://osxdaily.com/2026/12/20/disbar-hides-the-system-app-protection-live-activity-menu-bar-icon-in-macos/",
    "date": "2026-12-20T21:36:40+00:00",
-   "image": "https://osxdaily.com/2026/12/20/disbar-hides-the-system-app-protection-live-activity-menu-bar-icon-in-macos/"
+   "image": "https://osxdaily.com/2026/12/20/disbar-hides-the-system-app-protection-live-activity-menu-bar-icon-in-macos/",
+   "plain": {
+    "what": "Disbar is a tool to hide the System & App Protection Live Activity menu bar icon on Mac.",
+    "why": "It helps users remove an intrusive menu bar item in newer macOS versions."
+   }
   },
   {
    "id": "6b36a6a3ca4d",
@@ -2157,7 +2221,11 @@
    "summary": "Every developer has a graveyard.  Not a real one—a folder on your hard drive called projects or dev....",
    "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
    "date": "2026-12-20T07:36:25+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fidboghy21j6pj4bhczyg.png"
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fidboghy21j6pj4bhczyg.png",
+   "plain": {
+    "what": "A method to stop side projects from failing by focusing on basic, functional versions first and sharing progress publicly.",
+    "why": "It helps developers avoid perfectionism and lose motivation by shipping early and often."
+   }
   },
   {
    "id": "bacca22c92da",
@@ -2189,7 +2257,7 @@
    "date": "2026-12-19T13:24:49+00:00",
    "image": null,
    "owner": "the-shop",
-   "stars": 26223,
+   "stars": 26225,
    "language": null,
    "detail": "MITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, research, prose, benchmarks, datasets, and weights — and reserves every right, including all text-and-data-mining rights (EU 2019/790 Art."
   },
@@ -2411,7 +2479,7 @@
    "date": "2026-12-17T08:51:46+00:00",
    "image": null,
    "owner": "jonathanmuller",
-   "stars": 12392,
+   "stars": 12393,
    "language": "C",
    "detail": "Any ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board; its extra parts only helped debugging."
   },
@@ -2761,7 +2829,7 @@
    "date": "2026-12-15T00:03:35+00:00",
    "image": null,
    "owner": "walidboulanouar",
-   "stars": 47373,
+   "stars": 47375,
    "language": "Python",
    "detail": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine."
   },
@@ -2805,7 +2873,7 @@
    "date": "2026-12-14T22:23:08+00:00",
    "image": null,
    "owner": "saadkamal",
-   "stars": 9843,
+   "stars": 9845,
    "language": "JavaScript",
    "detail": "Opensky keeps itself up to date. Once a day, it gets new versions from GitHub in the background, about 190 MB each and about 320 MB on a Mac, and installs them when you quit. If you’d rather not wait, press Restart when the bar says an update is ready. It never restarts by itself."
   },
@@ -2909,7 +2977,7 @@
    "date": "2026-12-12T01:26:58+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 25745,
+   "stars": 25795,
    "language": "C",
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
   },
@@ -2943,7 +3011,7 @@
    "date": "2026-12-11T04:21:45+00:00",
    "image": null,
    "owner": "ACE-Music",
-   "stars": 8379,
+   "stars": 8380,
    "language": "JavaScript",
    "detail": "The desktop app supports audio models for songs, speech and sound effects in one workspace."
   },
@@ -3009,7 +3077,7 @@
    "date": "2026-12-09T16:31:18+00:00",
    "image": null,
    "owner": "maobao-ai",
-   "stars": 1441,
+   "stars": 1442,
    "language": "Python",
    "detail": ""
   },
@@ -3087,7 +3155,7 @@
    "date": "2026-12-06T05:12:35+00:00",
    "image": null,
    "owner": "HKUDS",
-   "stars": 10054,
+   "stars": 10055,
    "language": "JavaScript",
    "detail": "Algorithms → Big-O Warehouse Choose sorting methods and experience best-case, worst-case, and n log n complexity through real comparisons."
   },
@@ -3115,7 +3183,7 @@
    "date": "2026-12-03T19:33:16+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 1839,
+   "stars": 1840,
    "language": "Rust",
    "detail": "Measured against mcp-for-blender 2.4.1 with both servers on the same Blender 5.3 (Windows 11). Reproduce it with docs/bench.mjs; the chart is drawn by docs/speedchart.py."
   },
@@ -3129,7 +3197,7 @@
    "date": "2026-12-02T18:09:07+00:00",
    "image": null,
    "owner": "wrong-nebula",
-   "stars": 42210,
+   "stars": 42215,
    "language": "Rust",
    "detail": "In tests of an earlier version with 12 AI models, Sculta scripts passed 95.5% of tasks within three tries, against 79.1% for Blender's Python API, and took 3.5× fewer tokens to write. See all benchmarks."
   },
@@ -3143,7 +3211,7 @@
    "date": "2026-12-02T11:33:28+00:00",
    "image": null,
    "owner": "LewisOrton",
-   "stars": 20290,
+   "stars": 20294,
    "language": "C",
    "detail": "Measured on Apple M3 Pro (macOS 27.2, swift test -c release, commit 55cca6c) on a high-entropy modern desktop workload (1440p120 HEVC, 4K60 HEVC, and impaired 1440p60), driving both Google libwebrtc and TailRTC into the same black-box libwebrtc receiver through a seeded UDP network-impairment proxy…"
   },
@@ -3191,7 +3259,7 @@
    "date": "2026-11-25T10:35:45+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 8130,
+   "stars": 8131,
    "language": "TypeScript",
    "detail": "OpenGame is the first open-source Super Game Agent — turning DeepSeek (DSH), Claude Code, Codex, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio."
   },
@@ -3205,7 +3273,7 @@
    "date": "2026-11-22T14:42:46+00:00",
    "image": null,
    "owner": "JaySpiffy",
-   "stars": 609,
+   "stars": 610,
    "language": "Python",
    "detail": "We started with “a moon fox with a tail of blue fire.” Follow Moonfire from the first image to the courtyard, then see how the dragon, lightning and boulder came together. Select a cover to download the MP4."
   },
@@ -3257,7 +3325,7 @@
    "date": "2026-11-19T07:20:33+00:00",
    "image": null,
    "owner": "PopostAI",
-   "stars": 13486,
+   "stars": 13490,
    "language": "TypeScript",
    "detail": "The world’s first project that remakes both videos and image posts, built to recreate viral social content."
   },
@@ -3481,7 +3549,7 @@
    "date": "2026-10-27T12:24:37+00:00",
    "image": null,
    "owner": "anhao",
-   "stars": 13231,
+   "stars": 13237,
    "language": "TypeScript",
    "detail": ""
   },
@@ -3601,7 +3669,7 @@
    "date": "2026-10-18T18:08:48+00:00",
    "image": null,
    "owner": "shinyobjectz",
-   "stars": 8613,
+   "stars": 8614,
    "language": "TypeScript",
    "detail": "The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code."
   },
@@ -3641,7 +3709,7 @@
    "date": "2026-10-14T19:08:14+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 8427,
+   "stars": 8430,
    "language": "Python",
    "detail": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3."
   },
@@ -3937,7 +4005,7 @@
    "date": "2026-07-31T05:37:56+00:00",
    "image": null,
    "owner": "starseed12345",
-   "stars": 260,
+   "stars": 261,
    "language": "C#",
    "detail": "Using the GhostLock privilege escalation chain and the CVE-2021-1931 ABL/fastboot vulnerability, QuestStack provides a way to gain root access on the latest Quest 1 firmware, temporarily boot using a vulnerable ABL, and unlock the device bootloader."
   },
