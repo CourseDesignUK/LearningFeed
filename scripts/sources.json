@@ -2,22 +2,22 @@
   "max_age_days": 21,
   "keep_days": 14,
   "per_source": 12,
-  "block_title": "\\b(deals?|sale|discount(ed|s)?|coupon|giveaway|sponsor(ed)?|promo|gift guide|black friday|prime day|lowest price|all-time low|podcast)\\b|\\d+% off|[$£€]\\d+ off|save (up to )?[$£€]",
+  "block_title": "\\b(deals?|sale|discount(ed|s)?|coupon|giveaway|sponsor(ed)?|promo|gift guide|black friday|prime day|lowest price|all-time low|podcast|badge|pets?|win this week|weekly|wallpapers?|get hired|opening an? .{0,20}office)\\b|\\boffer$|\\d+ stars|\\d+% off|[$£€]\\d+ off|save (up to )?[$£€]",
   "feeds": [
     {"name": "Apple Newsroom", "topic": "mac", "url": "https://www.apple.com/newsroom/rss-feed.rss", "require": "\\bmac\\b|macos|mac mini|macbook|imac|apple silicon|\\bM[1-9]\\b"},
     {"name": "MacRumors", "topic": "mac", "url": "https://feeds.macrumors.com/MacRumors-All", "require": "\\bmac\\b|macos|mac mini|macbook|imac|apple silicon|\\bM[1-9]\\b", "block": "rumou?r|leak(s|ed|er)|gurman|kuo"},
     {"name": "9to5Mac", "topic": "mac", "url": "https://9to5mac.com/guides/mac/feed/", "block": "rumou?r|leak(s|ed|er)|gurman|kuo"},
     {"name": "The Eclectic Light Company", "topic": "mac", "url": "https://eclecticlight.co/feed/", "require": "\\bmacs?\\b|macos|apple silicon|\\bM[1-9]\\b|xprotect|apfs|finder|spotlight", "block": "painting|riddle"},
-    {"name": "OS X Daily", "topic": "mini", "url": "https://osxdaily.com/feed/", "require": "\\bmacs?\\b|macos|terminal|finder|safari", "block": "beta \\d|released|ipsw"},
+    {"name": "OS X Daily", "topic": "mini", "url": "https://osxdaily.com/feed/", "require": "\\bmacs?\\b|macos|terminal|finder|safari", "block": "beta|released|ipsw|update with"},
     {"name": "Apple Developer", "topic": "dev", "url": "https://developer.apple.com/news/rss/news.rss"},
     {"name": "GitHub Blog", "topic": "dev", "url": "https://github.blog/feed/"},
-    {"name": "MDN Blog", "topic": "dev", "url": "https://developer.mozilla.org/en-US/blog/rss.xml"},
+    {"name": "MDN Blog", "topic": "dev", "url": "https://developer.mozilla.org/en-US/blog/rss.xml", "max_age_days": 400},
     {"name": "Stack Overflow Blog", "topic": "dev", "url": "https://stackoverflow.blog/feed/"},
     {"name": "Hugging Face", "topic": "ai", "url": "https://huggingface.co/blog/feed.xml"},
     {"name": "OpenAI", "topic": "ai", "url": "https://openai.com/news/rss.xml"},
     {"name": "Google DeepMind", "topic": "ai", "url": "https://deepmind.google/blog/rss.xml"},
     {"name": "Simon Willison", "topic": "ai", "url": "https://simonwillison.net/atom/entries/"},
     {"name": "ComfyUI Blog", "topic": "film", "url": "https://blog.comfy.org/feed"},
-    {"name": "No Film School", "topic": "film", "url": "https://nofilmschool.com/feeds/feed.rss", "require": "\\bhow\\b|\\bwhy\\b|guide|tips|glossary|technique|cinematograph|lighting|storyboard|editing|\\bAI\\b|generative", "block": "movie quotes|box office|kit\\b"}
+    {"name": "No Film School", "topic": "film", "url": "https://nofilmschool.com/feeds/feed.rss", "require": "\\bhow\\b|\\bwhy\\b|guide|tips|glossary|technique|cinematograph|lighting|storyboard|editing|\\bAI\\b|generative", "block": "movie quotes|box office|kit\\b|\\bRM \\d|on sale"}
   ]
 }

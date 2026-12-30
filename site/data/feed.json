@@ -212,26 +212,6 @@
    "image": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/"
   },
   {
-   "id": "d2e0b1989e46",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
-   "summary": "A thank you to the people in my comments, and to DEV for creating this space. Also, one bot.   TL;DR:...",
-   "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-   "date": "2026-12-29T04:30:25+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh1aiksvq1gri7rclfcpn.gif"
-  },
-  {
-   "id": "098198d513f9",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-   "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
-   "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
-   "date": "2026-12-29T02:07:31+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxjo1u8x5ed6sk86g3z6.png"
-  },
-  {
    "id": "0176784babdb",
    "topic": "film",
    "source": "No Film School",
@@ -352,16 +332,6 @@
    "image": "https://osxdaily.com/2026/12/28/run-macos-27-on-a-raspberry-pi-5-with-pectin/"
   },
   {
-   "id": "3185dc92e6af",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "Trying to Get Hired While AI Writes the Code?",
-   "summary": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
-   "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
-   "date": "2026-12-28T10:07:35+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdc5wwzjwm0xn3ow7b535.png"
-  },
-  {
    "id": "aeee27075c1d",
    "topic": "github",
    "source": "GitHub",
@@ -398,16 +368,6 @@
    "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
    "date": "2026-12-27T22:31:57+00:00",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&strip=all&w=1600"
-  },
-  {
-   "id": "81b3fde8e8e8",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "Over 400 comments fixed my AI audit record",
-   "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
-   "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
-   "date": "2026-12-27T22:23:34+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp6ssff2asllmku6xs7z.png"
   },
   {
    "id": "b8db6d47e4c3",
@@ -460,26 +420,6 @@
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45348.png"
   },
   {
-   "id": "46dcb9e5cf68",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
-   "summary": "TL;DR  DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
-   "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
-   "date": "2026-12-27T16:10:19+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7kr8g56205u9zn2pctwo.jpeg"
-  },
-  {
-   "id": "6980b4b62df1",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
-   "summary": "Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often).  I was...",
-   "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
-   "date": "2026-12-27T16:05:00+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fedqsh5d1zemxph5yfb3r.jpg"
-  },
-  {
    "id": "0de9d696b301",
    "topic": "mac",
    "source": "9to5Mac",
@@ -498,36 +438,6 @@
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "date": "2026-12-27T14:50:31+00:00",
    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
-  },
-  {
-   "id": "9031be69d1e4",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-   "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
-   "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-   "date": "2026-12-27T14:09:43+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46bj3ijtm9bsy1cnoq8g.png"
-  },
-  {
-   "id": "3e19da2714e8",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-   "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
-   "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-   "date": "2026-12-27T12:20:18+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7fbe2tco6i8lr8xrusl.jpg"
-  },
-  {
-   "id": "5fc3314bf439",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
-   "summary": "🗓️ Week of 21 to 27 December 2026 · Edition №3 · The holiday table  Hey friend, you made it. Take the...",
-   "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-3-the-holiday-table-31gp",
-   "date": "2026-12-27T11:18:27+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu0peaob1oexe9d16lkkk.png"
   },
   {
    "id": "1b0e0264f11b",
@@ -644,16 +554,6 @@
    "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
    "date": "2026-12-25T15:00:00+00:00",
    "image": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/"
-  },
-  {
-   "id": "6640d027e5dd",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "What was your win this week!?",
-   "summary": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a regular work week....",
-   "url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
-   "date": "2026-12-25T14:00:00+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqot63aoygyj5zmyi9y36.jpg"
   },
   {
    "id": "ee684948a10d",
@@ -816,26 +716,6 @@
    "image": "https://nofilmschool.com/media-library/editor-julia-grove-ace.jpg?id=68986864&width=980"
   },
   {
-   "id": "47ae43a485b6",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "I Built an Agentic Video Editor Without Reading the Code",
-   "summary": "This is a submission for the OpenClaw Challenge: Round 2.  I built a desktop video editor and used it...",
-   "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
-   "date": "2026-12-23T18:31:00+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff9z4xab6fncoye1z397u.png"
-  },
-  {
-   "id": "91f8667f82bf",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
-   "summary": "Hoi hoi! 👋  Merry Christmas in advance! 🎄🎅  YAY!!! 😸🎉🎉🎉  is-kit has reached 300 GitHub stars!!!...",
-   "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
-   "date": "2026-12-23T17:20:29+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faejdwk5v80648tlxttu0.gif"
-  },
-  {
    "id": "909c3fc57719",
    "topic": "dev",
    "source": "Apple Developer",
@@ -980,16 +860,6 @@
    "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
   },
   {
-   "id": "007f7a8ffccc",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "c-bytes - Fail Fast On Allocation Failure",
-   "summary": "In C, we use malloc() function from stdlib.h header file, for heap memory allocation.    #include...",
-   "url": "https://dev.to/necoz/c-bytes-fail-fast-on-allocation-failure-250n",
-   "date": "2026-12-22T12:10:35+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fww1s0e8vcopib3gexbbf.png"
-  },
-  {
    "id": "c0efd3bb69fc",
    "topic": "ai",
    "source": "OpenAI",
@@ -1090,26 +960,6 @@
    "image": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   },
   {
-   "id": "57cd19cd87c2",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "How to Run a Postgres Job Queue Alongside an Axum API",
-   "summary": "When an Axum handler needs to save a transcript and schedule indexing, insert the transcript and its...",
-   "url": "https://dev.to/encore/how-to-run-a-postgres-job-queue-alongside-an-axum-api-8pf",
-   "date": "2026-12-21T16:44:05+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F60fa2w533q1t9ojutp55.png"
-  },
-  {
-   "id": "9eb0aa78e026",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "How to Add a Background Worker to an Existing Go net/http API",
-   "summary": "Keep your Go router and move the PNG rendering into a second process. The HTTP handler validates the...",
-   "url": "https://dev.to/encore/how-to-add-a-background-worker-to-an-existing-go-nethttp-api-1b9b",
-   "date": "2026-12-21T16:41:52+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Farvstnb8ziqq6ffmvecq.png"
-  },
-  {
    "id": "078fe5887a55",
    "topic": "dev",
    "source": "Stack Overflow Blog",
@@ -1200,16 +1050,6 @@
    "image": "https://osxdaily.com/2026/12/20/disbar-hides-the-system-app-protection-live-activity-menu-bar-icon-in-macos/"
   },
   {
-   "id": "6b36a6a3ca4d",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
-   "summary": "Every developer has a graveyard.  Not a real one—a folder on your hard drive called projects or dev....",
-   "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
-   "date": "2026-12-20T07:36:25+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fidboghy21j6pj4bhczyg.png"
-  },
-  {
    "id": "bacca22c92da",
    "topic": "mac",
    "source": "9to5Mac",
@@ -1218,16 +1058,6 @@
    "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
    "date": "2026-12-19T17:55:45+00:00",
    "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600"
-  },
-  {
-   "id": "b9026e923197",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "I Built An Immutable Hashmap That Outperforms Python 3.15 Native Frozendict",
-   "summary": "Hello 👋!   So there I was, staring at Python 3.15's brand new native frozendict, feeling that...",
-   "url": "https://dev.to/wiseai/i-built-an-immutable-hashmap-that-outperforms-python-315-native-frozendict-355m",
-   "date": "2026-12-19T15:34:55+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqps9702zkqw95qwouy6p.jpeg"
   },
   {
    "id": "d608a5b0482f",
@@ -1380,16 +1210,6 @@
    "stars": 590,
    "language": "Python",
    "detail": "A video-generation acceleration framework: 265× faster DiT inference, and SparkStreamer for streaming audio-visual generation"
-  },
-  {
-   "id": "8fd32d2c47db",
-   "topic": "dev",
-   "source": "DEV Community",
-   "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
-   "summary": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
-   "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
-   "date": "2026-12-17T04:37:23+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fimv25dv14uqc413lmtrd.png"
   },
   {
    "id": "2521eacaea28",
