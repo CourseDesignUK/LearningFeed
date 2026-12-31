@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:32:28+00:00",
+ "updated": "2026-12-31T21:59:24+00:00",
  "sources": [
   {
    "name": "GitHub",
@@ -28,7 +28,7 @@
   {
    "name": "MacRumors",
    "topic": "mac",
-   "count": 4,
+   "count": 8,
    "ok": true
   },
   {
@@ -106,7 +106,7 @@
   {
    "name": "No Film School",
    "topic": "film",
-   "count": 11,
+   "count": 10,
    "ok": true
   },
   {
@@ -220,6 +220,168 @@
  ],
  "items": [
   {
+   "id": "e957d4f5ec2f",
+   "topic": "mac",
+   "source": "9to5Mac",
+   "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
+   "summary": "Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category. Here’s what that means. more…",
+   "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
+   "date": "2026-12-31T21:25:30+00:00",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Screenshot-2026-12-31-at-18.23.49.jpg?quality=82&strip=all&w=1600",
+   "plain": {
+    "what": "Apple has removed the 2019 15-inch MacBook Pro with a Touch Bar from its vintage list, marking it as obsolete.",
+    "why": "Users can no longer get hardware service or parts for this model."
+   }
+  },
+  {
+   "id": "86d1ba7a4691",
+   "topic": "film",
+   "source": "StudioBinder",
+   "title": "Spot Paid Hold Days with a Day-Out-of-Days",
+   "summary": "Learn what a Day-Out-of-Days (DOOD) report tells a 1st AD about each actor. Use it to catch gaps and hold days, and to line up the schedule with talent deal memos.",
+   "url": "https://www.youtube.com/watch?v=b8H5nwyrMdA",
+   "date": "2026-12-31T21:02:21+00:00",
+   "image": "https://i.ytimg.com/vi/b8H5nwyrMdA/hqdefault.jpg",
+   "video": "b8H5nwyrMdA",
+   "short": true
+  },
+  {
+   "id": "67aefd4e059e",
+   "topic": "blender",
+   "source": "BlenderNation",
+   "title": "Blender Annual Fundaiser: €270,000 Raised!",
+   "summary": "The Blender Foundation’s annual fundraiser has wrapped up, and it’s time to reflect on the results. In just 35 days, nearly 20,000 Blender users around the globe came together and raised €270,000 for Blender’s work in 2027. Francesco reflects on this year’s campaign in the recap.",
+   "url": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/",
+   "date": "2026-12-31T20:00:55+00:00",
+   "image": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/",
+   "plain": {
+    "what": "Blender's annual fundraiser raised €270,000 from 20,000 users in 35 days.",
+    "why": "Donations support free 3D tools for artists worldwide, helping new users, independent creators, and studios."
+   }
+  },
+  {
+   "id": "ff8be4af3096",
+   "topic": "mac",
+   "source": "MacRumors",
+   "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
+   "summary": "A new theme for the free Mac app RetroMac gives the original Mac OS X desktop the look of BeOS, a rival operating system Apple considered for the Mac 30 years ago. In 1996, Apple was looking for a replacement for the classic Mac OS.",
+   "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/",
+   "date": "2026-12-31T16:51:37+00:00",
+   "image": "https://images.macrumors.com/article-new/2026/12/retromac-mac-os-x-beos.png",
+   "plain": {
+    "what": "A macOS theme that mimics BeOS's design if Apple had bought Be instead of NeXT.",
+    "why": "It shows how macOS might look differently if Apple had chosen BeOS over NeXTSTEP."
+   }
+  },
+  {
+   "id": "1552aef54c43",
+   "topic": "mac",
+   "source": "MacRumors",
+   "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
+   "summary": "Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list, meaning it is generally no longer eligible for hardware service.",
+   "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
+   "date": "2026-12-31T16:29:59+00:00",
+   "image": "https://images.macrumors.com/article-new/2019/05/15-inch-macbook-pro-2019.jpg",
+   "plain": {
+    "what": "Apple has stopped supporting the 2019 15-inch MacBook Pro, making it no longer eligible for most hardware repairs.",
+    "why": "Older devices may still get battery repairs for up to 10 years if parts are available."
+   }
+  },
+  {
+   "id": "dd04e225e2ed",
+   "topic": "mini",
+   "source": "MacMost",
+   "title": "How To Create Outlines On Your Mac",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=TOIUTWyJpgY",
+   "date": "2026-12-31T16:00:15+00:00",
+   "image": "https://i.ytimg.com/vi/TOIUTWyJpgY/hqdefault.jpg",
+   "video": "TOIUTWyJpgY",
+   "short": false
+  },
+  {
+   "id": "1f25338e78f1",
+   "topic": "blender",
+   "source": "BlenderNation",
+   "title": "DELIRIUM: Adding animated characters to live footage in Blender",
+   "summary": "Ruslan Voloshchuk’s DELIRIUM is about feeling alone in a crowd at Christmas. It's creepy and I love it! Source",
+   "url": "https://www.blendernation.com/2026/12/31/delirium-adding-animated-characters-to-live-footage-in-blender/",
+   "date": "2026-12-31T16:00:00+00:00",
+   "image": "https://www.blendernation.com/2026/12/31/delirium-adding-animated-characters-to-live-footage-in-blender/",
+   "plain": {
+    "what": "A tool that adds animated characters to live footage using Blender.",
+    "why": "It helps create eerie scenes by blending real and animated elements in a film."
+   }
+  },
+  {
+   "id": "0f61609e4849",
+   "topic": "dev",
+   "source": "Stack Overflow Blog",
+   "title": "Why demand for code is infinite: How AI creates more developer jobs",
+   "summary": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+   "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+   "date": "2026-12-31T15:00:00+00:00",
+   "image": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+   "plain": {
+    "what": "AI is creating new developer jobs by changing how software is built.",
+    "why": "It shifts demand to specialized, innovative coding roles as AI handles routine tasks."
+   }
+  },
+  {
+   "id": "a9c06d4f6af6",
+   "topic": "mac",
+   "source": "MacRumors",
+   "title": "Mac App Lets You Pair Different AirPlay Speakers for Stereo Sound",
+   "summary": "An update to the menu bar app Tutti lets you use an original HomePod mini and a HomePod mini 2 as a stereo pair for your Mac. Apple Music on the Mac already lets you play the same song on multiple AirPlay speakers at once.",
+   "url": "https://www.macrumors.com/2026/12/31/app-to-pair-airplay-speakers-with-stereo/",
+   "date": "2026-12-31T14:04:04+00:00",
+   "image": "https://images.macrumors.com/article-new/2023/01/HomePod-2-and-Mini-feature-1.jpg",
+   "plain": {
+    "what": "A new Mac app called Tutti allows pairing different AirPlay speakers for stereo sound.",
+    "why": "It helps users create a stereo setup with different HomePod models or wired speakers."
+   }
+  },
+  {
+   "id": "a8f2ef13e183",
+   "topic": "mac",
+   "source": "MacRumors",
+   "title": "Apple Blocked an App as Malware Without Proof, Dutch Court Finds",
+   "summary": "A Dutch court has ruled that Apple acted unlawfully when it told Mac users in the Netherlands that co-viewing app Rave contained malware. Founded in 2016, Rave is a Canadian app that lets users watch videos together in real time while chatting.",
+   "url": "https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/",
+   "date": "2026-12-31T13:24:42+00:00",
+   "image": "https://images.macrumors.com/article-new/2026/05/rave-app.jpg",
+   "plain": {
+    "what": "A Dutch court ruled Apple wrongly blocked an app for malware without proof.",
+    "why": "The court said Apple's claim of malware was not supported by evidence."
+   }
+  },
+  {
+   "id": "d10bc177e86e",
+   "topic": "unity",
+   "source": "Code Monkey",
+   "title": "Five Steamworks concepts explained",
+   "summary": "❤️ FREE Complete Courses",
+   "url": "https://www.youtube.com/watch?v=CxQHdUEWZ6c",
+   "date": "2026-12-31T13:00:21+00:00",
+   "image": "https://i.ytimg.com/vi/CxQHdUEWZ6c/hqdefault.jpg",
+   "video": "CxQHdUEWZ6c",
+   "short": true
+  },
+  {
+   "id": "e0f6865dfbdd",
+   "topic": "mac",
+   "source": "MacRumors",
+   "title": "Your Office for Mac Updates Could Stop After January 31",
+   "summary": "Mac users of Microsoft's Office apps will need AutoUpdate 4.87 or later by January 31 to keep receiving app updates, including security fixes, according to Microsoft.",
+   "url": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/",
+   "date": "2026-12-31T12:35:25+00:00",
+   "image": "https://images.macrumors.com/article-new/2026/12/office-mac-icons-16x9-1.jpeg",
+   "plain": {
+    "what": "Microsoft is ending support for older Office for Mac updates after January 31.",
+    "why": "Users need to update to a newer version to get security fixes and future updates."
+   }
+  },
+  {
    "id": "c7aef2197449",
    "topic": "mac",
    "source": "MacRumors",
@@ -231,6 +393,34 @@
    "plain": {
     "what": "ChatGPT now lets users create and test iPhone apps using a web browser without needing a Mac.",
     "why": "Developers can try app features before fully building them, using Codex Cloud for coding tasks."
+   }
+  },
+  {
+   "id": "94abbe1ae797",
+   "topic": "blender",
+   "source": "BlenderNation",
+   "title": "PS1 Look turns Blender scenes into PlayStation-style renders",
+   "summary": "Noham677’s free PS1 Look Python script makes an existing Blender scene render like a game from the first PlayStation. It uses the scene’s own camera, lights and materials: paste it into the Scripting tab, run it and press F12. Source",
+   "url": "https://www.blendernation.com/2026/12/31/ps1-look-turns-blender-scenes-into-playstation-style-renders/",
+   "date": "2026-12-31T12:00:00+00:00",
+   "image": "https://www.blendernation.com/2026/12/31/ps1-look-turns-blender-scenes-into-playstation-style-renders/",
+   "plain": {
+    "what": "A Python script that turns Blender scenes into PlayStation-style renders",
+    "why": "It helps users create game-like visuals in Blender without needing special game engines."
+   }
+  },
+  {
+   "id": "372165c9265d",
+   "topic": "xr",
+   "source": "DEV Community",
+   "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+   "summary": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...",
+   "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+   "date": "2026-12-31T11:12:50+00:00",
+   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fepyfvp5t7483apsmqkcn.png",
+   "plain": {
+    "what": "A website showcasing Indian monuments with realistic 3D models and dynamic lighting.",
+    "why": "It uses three.js and Claude Opus 5.6 to create interactive, visually detailed 3D scenes."
    }
   },
   {
@@ -251,7 +441,7 @@
    "id": "1a58c86108cf",
    "topic": "ai",
    "source": "Two Minute Papers",
-   "title": "What Is Claude Doing On Your Computer?",
+   "title": "What Anthropic Just Slipped Onto Your Computer",
    "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud:",
    "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
    "date": "2026-12-31T10:15:08+00:00",
@@ -351,7 +541,7 @@
    "date": "2026-12-30T17:21:59+00:00",
    "image": null,
    "owner": "DeadInternetStudios",
-   "stars": 3273,
+   "stars": 3753,
    "language": "Python",
    "detail": "Real 2D pixel art on your canvas. The same pixels act as smart objects in your game engine. Make any kind of pixel art game in Godot or any other engine with the Wet Pixels AI skill. In Godot, control real-time 3D lighting, weather and time of day across the entire scene.",
    "plain": {
@@ -532,6 +722,20 @@
    }
   },
   {
+   "id": "5ad9c8e16bd3",
+   "topic": "ai",
+   "source": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "date": "2026-12-30T00:00:00+00:00",
+   "image": "https://huggingface.co/blog/agentic-resource-discovery",
+   "plain": {
+    "what": "Agentic Resource Discovery 1.0 helps agents find and use data from open sources.",
+    "why": "It allows agents to search for data without needing specific connectors or pre-configured API docs."
+   }
+  },
+  {
    "id": "20633774dd19",
    "topic": "unity",
    "source": "Unity Blog",
@@ -612,20 +816,6 @@
    }
   },
   {
-   "id": "6bde4231d722",
-   "topic": "ai",
-   "source": "Hugging Face Papers",
-   "title": "Omni Agents' Last Exam",
-   "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored.",
-   "url": "https://huggingface.co/papers/2612.48994",
-   "date": "2026-12-29T19:00:00+00:00",
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
-   "plain": {
-    "what": "This is a new benchmark testing AI agents' ability to complete complex audio-visual tasks in professional settings.",
-    "why": "It helps evaluate how well AI systems can handle real-world media production requirements."
-   }
-  },
-  {
    "id": "bc28f0d12d73",
    "topic": "ai",
    "source": "Hugging Face Papers",
@@ -693,6 +883,20 @@
    "plain": {
     "what": "VisionCoder uses a model to create 3D interactive objects from video as executable code, testing them in physics engines to improve understanding of physical laws.",
     "why": "It helps models learn physical interactions without needing human labels or specific robots."
+   }
+  },
+  {
+   "id": "6bde4231d722",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "Omni Agents' Last Exam",
+   "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored.",
+   "url": "https://huggingface.co/papers/2612.48994",
+   "date": "2026-12-29T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
+   "plain": {
+    "what": "This is a new benchmark testing AI agents' ability to complete complex audio-visual tasks in professional settings.",
+    "why": "It helps evaluate how well AI systems can handle real-world media production requirements."
    }
   },
   {
@@ -797,7 +1001,7 @@
    "date": "2026-12-29T09:47:29+00:00",
    "image": null,
    "owner": "andrew-babo",
-   "stars": 2143,
+   "stars": 2157,
    "language": "TypeScript",
    "detail": "GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.",
    "plain": {
@@ -915,6 +1119,34 @@
    "plain": {
     "what": "A robot control system that uses text to teach it to remember, reason, and act based on simulated examples.",
     "why": "It helps robots perform complex tasks more efficiently by learning from demonstrations rather than explicit programming."
+   }
+  },
+  {
+   "id": "9d07003106a8",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+   "summary": "StreamingR2V enables open-ended reference-to-video generation with dynamic reference addition/removal by using a reference reflective value gate and a virtual rollout error chain to improve long-term consistency and interaction compliance.",
+   "url": "https://huggingface.co/papers/2612.46912",
+   "date": "2026-12-28T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46912.png",
+   "plain": {
+    "what": "This is a method to create long videos based on user references, allowing references to be added or removed during video generation.",
+    "why": "It helps users control video content dynamically as the video unfolds over a long period."
+   }
+  },
+  {
+   "id": "8663cad2882e",
+   "topic": "ai",
+   "source": "Hugging Face Papers",
+   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+   "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored.",
+   "url": "https://huggingface.co/papers/2612.46057",
+   "date": "2026-12-28T19:00:00+00:00",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46057.png",
+   "plain": {
+    "what": "A new model that processes audio, text, and images together without separate systems.",
+    "why": "It improves understanding of how different types of data relate to each other."
    }
   },
   {
@@ -1146,6 +1378,24 @@
    }
   },
   {
+   "id": "37be5b7c2ac5",
+   "topic": "github",
+   "source": "GitHub",
+   "title": "WinDroid",
+   "summary": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+   "url": "https://github.com/WindySha/WinDroid",
+   "date": "2026-12-28T08:46:30+00:00",
+   "image": null,
+   "owner": "WindySha",
+   "stars": 1280,
+   "language": "C++",
+   "detail": "Run unmodified Windows 10 Mobile natively on Android, inside an ordinary app. No root. No virtual machine. ARM64 code runs natively.",
+   "plain": {
+    "what": "A tool that runs unmodified Windows 10 Mobile on Android apps without root or virtual machine.",
+    "why": "It allows users to run Windows 10 Mobile apps directly on Android devices."
+   }
+  },
+  {
    "id": "aeee27075c1d",
    "topic": "github",
    "source": "GitHub",
@@ -1155,9 +1405,9 @@
    "date": "2026-12-28T08:05:24+00:00",
    "image": null,
    "owner": "NarYuki",
-   "stars": 3063,
+   "stars": 3235,
    "language": "Kotlin",
-   "detail": "Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.",
+   "detail": "Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 80 Ultra, it also runs the desktop one of the MateBook Pro.",
    "plain": {
     "what": "Droidmony lets HarmonyOS run on Android phones without a VM or root.",
     "why": "It allows running Huawei's OS on non-Huawei devices."
@@ -1187,7 +1437,7 @@
    "date": "2026-12-28T04:20:34+00:00",
    "image": null,
    "owner": "zhinea",
-   "stars": 4107,
+   "stars": 4336,
    "language": "Rust",
    "detail": "Tinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.",
    "plain": {
@@ -1221,24 +1471,6 @@
    "plain": {
     "what": "The user explains customizing a new Mac by changing screenshot shortcuts and Hot Corners for better workflow.",
     "why": "It helps users personalize their Mac for efficiency and accessibility."
-   }
-  },
-  {
-   "id": "146fab376b0a",
-   "topic": "github",
-   "source": "GitHub",
-   "title": "nobody",
-   "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90.",
-   "url": "https://github.com/EddizEge/nobody",
-   "date": "2026-12-27T20:51:38+00:00",
-   "image": null,
-   "owner": "EddizEge",
-   "stars": 1207,
-   "language": "TypeScript",
-   "detail": "A man who does not exist, drawn live by your graphics card. Take hold of his cheek and pull. Throw a glass of water at him, turn on the hair dryer, make it snow. Or drag one slider and watch the same face go from 8 to 90.",
-   "plain": {
-    "what": "A man without a real body, created in a browser using graphics.",
-    "why": "It shows how computers can make realistic images in real time without using pre-made pictures."
    }
   },
   {
@@ -1549,7 +1781,7 @@
    "date": "2026-12-26T03:51:49+00:00",
    "image": null,
    "owner": "andrewtdiz",
-   "stars": 1319,
+   "stars": 1356,
    "language": "TypeScript",
    "detail": "An anime character built entirely from code in Clay Engine. No Blender, no mesh generator, and no model file in this repo: she bakes herself from TypeScript in under a minute.",
    "plain": {
@@ -1567,7 +1799,7 @@
    "date": "2026-12-26T01:02:34+00:00",
    "image": null,
    "owner": "everettjf",
-   "stars": 3871,
+   "stars": 4247,
    "language": "C++",
    "detail": "PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine; only a Mac needs a small one, for the Linux below.",
    "plain": {
@@ -1597,7 +1829,7 @@
    "date": "2026-12-25T22:36:33+00:00",
    "image": null,
    "owner": "context-dot-dev",
-   "stars": 5727,
+   "stars": 5883,
    "language": "JavaScript",
    "detail": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood. No Chromium inside.",
    "plain": {
@@ -1615,7 +1847,7 @@
    "date": "2026-12-25T22:13:37+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 8088,
+   "stars": 8444,
    "language": "C",
    "detail": "Write a film in code instead of clicking through five different apps. Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase.",
    "plain": {
@@ -1647,7 +1879,7 @@
    "date": "2026-12-25T16:00:50+00:00",
    "image": null,
    "owner": "rysana-os",
-   "stars": 2218,
+   "stars": 2259,
    "language": "C++",
    "detail": "This release has binaries for x86-64 (2013+) Linux and, experimental, arm64 Linux, macOS on Apple silicon and x86-64 Windows. On other machines, build from source."
   },
@@ -1673,7 +1905,7 @@
    "date": "2026-12-25T15:26:17+00:00",
    "image": null,
    "owner": "AliSharjeell",
-   "stars": 1374,
+   "stars": 1438,
    "language": "Rust",
    "detail": "Recorded with Gemini Pro Helium Low. The montage includes cuts, but all footage plays at real-time speed."
   },
@@ -1767,7 +1999,7 @@
    "date": "2026-12-25T02:53:11+00:00",
    "image": null,
    "owner": "brocketdesign",
-   "stars": 1796,
+   "stars": 1827,
    "language": "Swift",
    "detail": "Your mouse pointer, replaced by a little cat that runs after your mouse. Or a fox. Or a bunny."
   },
@@ -1781,7 +2013,7 @@
    "date": "2026-12-24T22:29:12+00:00",
    "image": null,
    "owner": "fursonek",
-   "stars": 13866,
+   "stars": 14197,
    "language": "Rust",
    "detail": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.",
    "plain": {
@@ -2741,7 +2973,7 @@
    "date": "2026-12-19T13:24:49+00:00",
    "image": null,
    "owner": "the-shop",
-   "stars": 26549,
+   "stars": 26655,
    "language": null,
    "detail": "MITNC-1.1 gives MIT-style rights to use, copy, modify, merge, publish, distribute, sublicense, and sell code, research, prose, benchmarks, datasets, and weights — and reserves every right, including all text-and-data-mining rights (EU 2019/790 Art.",
    "plain": {
@@ -3031,7 +3263,7 @@
    "date": "2026-12-17T08:51:46+00:00",
    "image": null,
    "owner": "jonathanmuller",
-   "stars": 12508,
+   "stars": 12531,
    "language": "C",
    "detail": "Any ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board; its extra parts only helped debugging.",
    "plain": {
@@ -3049,7 +3281,7 @@
    "date": "2026-12-17T04:48:23+00:00",
    "image": null,
    "owner": "AlibabaResearch",
-   "stars": 604,
+   "stars": 605,
    "language": "Python",
    "detail": "A video-generation acceleration framework: 265× faster DiT inference, and SparkStreamer for streaming audio-visual generation",
    "plain": {
@@ -3233,7 +3465,7 @@
    "date": "2026-12-16T12:56:18+00:00",
    "image": null,
    "owner": "TiElixir",
-   "stars": 2886,
+   "stars": 2898,
    "language": "Python",
    "detail": "Four views of the same moment: the phone video, the Blender scene rebuilt from it, its wireframe, and the model in Workbench. It is ordinary geometry that you can select, edit and light again. This room was made with Claude Opus 5.5 at xhigh effort."
   },
@@ -3273,7 +3505,7 @@
    "date": "2026-12-16T06:51:36+00:00",
    "image": null,
    "owner": "voyager-so",
-   "stars": 980,
+   "stars": 986,
    "language": "C++",
    "detail": "Cloth, soft bodies, hair, particles, destruction and rigid bodies. Keep your Blender setup and press bake, or write the scene in Python.",
    "plain": {
@@ -3361,7 +3593,7 @@
    "date": "2026-12-15T16:09:30+00:00",
    "image": null,
    "owner": "azakhary",
-   "stars": 9191,
+   "stars": 9271,
    "language": "JavaScript",
    "detail": "If it helps you, you can buy me a coffee to help cover server and token costs. It would mean a lot to me!",
    "plain": {
@@ -3435,7 +3667,7 @@
    "date": "2026-12-15T11:55:25+00:00",
    "image": null,
    "owner": "HarukiExplorer",
-   "stars": 531,
+   "stars": 536,
    "language": "JavaScript",
    "detail": "Combine 256 parts or start from 88 combinations. Edit offline without an API key, Blender or a game engine.",
    "plain": {
@@ -3481,26 +3713,12 @@
    "date": "2026-12-15T00:03:35+00:00",
    "image": null,
    "owner": "walidboulanouar",
-   "stars": 48066,
+   "stars": 48256,
    "language": "Python",
    "detail": "Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine.",
    "plain": {
     "what": "Freefall is a tool that helps with voice and screen tasks on Mac, Windows, and Linux.",
     "why": "It allows users to interact with AI models using voice and screen commands."
-   }
-  },
-  {
-   "id": "1c1029e3ac6a",
-   "topic": "ai",
-   "source": "Hugging Face",
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "date": "2026-12-15T00:00:00+00:00",
-   "image": "https://huggingface.co/blog/diffusersjs",
-   "plain": {
-    "what": "A tool that runs advanced image, video, and music generation models directly in the browser using WebGPU.",
-    "why": "It allows users to create and edit media without needing a server or API key."
    }
   },
   {
@@ -3541,7 +3759,7 @@
    "date": "2026-12-14T22:23:08+00:00",
    "image": null,
    "owner": "saadkamal",
-   "stars": 10070,
+   "stars": 10127,
    "language": "JavaScript",
    "detail": "Opensky keeps itself up to date. Once a day, it gets new versions from GitHub in the background, about 190 MB each and about 320 MB on a Mac, and installs them when you quit. If you’d rather not wait, press Restart when the bar says an update is ready. It never restarts by itself.",
    "plain": {
@@ -3597,7 +3815,7 @@
    "date": "2026-12-14T16:35:31+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 2963,
+   "stars": 2981,
    "language": "TypeScript",
    "detail": "🎬 Open-Source Alternative to Higgsfield & LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits & $100K Dramas",
    "plain": {
@@ -3641,7 +3859,7 @@
    "date": "2026-12-12T02:31:50+00:00",
    "image": null,
    "owner": "flowith-ai",
-   "stars": 1187,
+   "stars": 1204,
    "language": "JavaScript",
    "detail": "Want to make one? Flowith runs Codex with GPT‑6.3 Astra, Blender on a cloud Mac, and the top image, video and music models, on one canvas. ▶ Start on Flowith",
    "plain": {
@@ -3659,7 +3877,7 @@
    "date": "2026-12-12T01:26:58+00:00",
    "image": null,
    "owner": "anomalyco",
-   "stars": 30706,
+   "stars": 32258,
    "language": "C",
    "detail": "Blood is a general-purpose programming language. It compiles to native code and WebAssembly."
   },
@@ -3743,7 +3961,7 @@
    "date": "2026-12-09T16:31:18+00:00",
    "image": null,
    "owner": "maobao-ai",
-   "stars": 1447,
+   "stars": 1450,
    "language": "Python",
    "detail": ""
   },
@@ -3757,7 +3975,7 @@
    "date": "2026-12-09T12:52:57+00:00",
    "image": null,
    "owner": "tiann",
-   "stars": 24568,
+   "stars": 24811,
    "language": "C++",
    "detail": "",
    "plain": {
@@ -3789,7 +4007,7 @@
    "date": "2026-12-06T05:12:35+00:00",
    "image": null,
    "owner": "HKUDS",
-   "stars": 10160,
+   "stars": 10192,
    "language": "JavaScript",
    "detail": "Algorithms → Big-O Warehouse Choose sorting methods and experience best-case, worst-case, and n log n complexity through real comparisons."
   },
@@ -3821,7 +4039,7 @@
    "date": "2026-12-03T19:33:16+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 1855,
+   "stars": 1858,
    "language": "Rust",
    "detail": "Measured against mcp-for-blender 2.4.1 with both servers on the same Blender 5.3 (Windows 11). Reproduce it with docs/bench.mjs; the chart is drawn by docs/speedchart.py.",
    "plain": {
@@ -3839,7 +4057,7 @@
    "date": "2026-12-02T18:09:07+00:00",
    "image": null,
    "owner": "wrong-nebula",
-   "stars": 42894,
+   "stars": 43069,
    "language": "Rust",
    "detail": "In tests of an earlier version with 12 AI models, Sculta scripts passed 95.5% of tasks within three tries, against 79.1% for Blender's Python API, and took 3.5× fewer tokens to write. See all benchmarks.",
    "plain": {
@@ -3857,7 +4075,7 @@
    "date": "2026-12-02T11:33:28+00:00",
    "image": null,
    "owner": "LewisOrton",
-   "stars": 20744,
+   "stars": 20846,
    "language": "C",
    "detail": "Measured on Apple M3 Pro (macOS 27.2, swift test -c release, commit 55cca6c) on a high-entropy modern desktop workload (1440p120 HEVC, 4K60 HEVC, and impaired 1440p60), driving both Google libwebrtc and TailRTC into the same black-box libwebrtc receiver through a seeded UDP network-impairment proxy…",
    "plain": {
@@ -3875,7 +4093,7 @@
    "date": "2026-12-02T08:36:55+00:00",
    "image": null,
    "owner": "mxhm11cr",
-   "stars": 9003,
+   "stars": 9035,
    "language": "C++",
    "detail": "WSM brings Mac applications directly to your Windows desktop. Inspired by the app-focused workflow of WSL, it handles macOS setup, startup and background services for you.",
    "plain": {
@@ -3921,7 +4139,7 @@
    "date": "2026-11-25T10:35:45+00:00",
    "image": null,
    "owner": "nexu-io",
-   "stars": 8245,
+   "stars": 8274,
    "language": "TypeScript",
    "detail": "OpenGame is the first open-source Super Game Agent — turning DeepSeek (DSH), Claude Code, Codex, or any of your local coding agents into an AI Unreal Engine / Unity and full-stack game studio.",
    "plain": {
@@ -3966,20 +4184,6 @@
    }
   },
   {
-   "id": "e07c2497bd97",
-   "topic": "xr",
-   "source": "DEV Community",
-   "title": "Monuments of India, Part 3: Sixteen Statues Sculpted from Photographs, a Rebuilt Mysore Palace and More",
-   "summary": "Sixteen statues sculpted from photographs, finer animals, ships and traffic, about thirty new architectural parts, a rebuilt Mysore Palace and an 800k triangle budget for 101 Indian monuments built in three.js.",
-   "url": "https://dev.to/amananandrai/monuments-of-india-part-3-sixteen-statues-sculpted-from-photographs-a-rebuilt-mysore-palace-and-3bm",
-   "date": "2026-11-21T17:48:26+00:00",
-   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flo577hvj9052pxwtfx3t.jpg",
-   "plain": {
-    "what": "This is a method to create detailed statues using a special mathematical tool called a signed distance field.",
-    "why": "It helps statues look more realistic by sculpting details like faces and hands directly into the body."
-   }
-  },
-  {
    "id": "2391b04bbccc",
    "topic": "unity",
    "source": "GitHub",
@@ -3989,7 +4193,7 @@
    "date": "2026-11-20T14:32:43+00:00",
    "image": null,
    "owner": "danielwh2",
-   "stars": 3324,
+   "stars": 3342,
    "language": "TypeScript",
    "detail": "Bring a .glb, .obj, .vox, .aseprite, or PNG slice strip and render shaded, outlined fake-3D sprites on a plain 2D canvas. No WebGL context, no shaders, and zero runtime dependencies. Includes drop-in adapters for React, Godot 4, Phaser 3, and Unity, plus the original coding-agent skill.",
    "plain": {
@@ -4025,7 +4229,7 @@
    "date": "2026-11-19T07:20:33+00:00",
    "image": null,
    "owner": "PopostAI",
-   "stars": 13909,
+   "stars": 14039,
    "language": "TypeScript",
    "detail": "The world’s first project that remakes both videos and image posts, built to recreate viral social content.",
    "plain": {
@@ -4129,7 +4333,7 @@
    "date": "2026-11-05T22:37:07+00:00",
    "image": null,
    "owner": "voyager-so",
-   "stars": 2938,
+   "stars": 2943,
    "language": "Rust",
    "detail": "Against each competitor’s fastest measured settings, vork exported fastest on 9 of 12 clips on NVIDIA L4 and 11 of 12 on Apple M4. 2D benchmark.",
    "plain": {
@@ -4161,7 +4365,7 @@
    "date": "2026-11-04T02:59:56+00:00",
    "image": null,
    "owner": "apimodels",
-   "stars": 1405,
+   "stars": 1408,
    "language": "HTML",
    "detail": "Muse Video Prompts is a collection of 205 prompts that 68 creators posted on X between 2026-09-17 and 2026-11-04 after running them in Meta's Muse, each quoted in full, word for word, credited to its creator and linked to the original post.",
    "plain": {
@@ -4193,7 +4397,7 @@
    "date": "2026-11-03T08:23:03+00:00",
    "image": null,
    "owner": "Sandflow-ai",
-   "stars": 3234,
+   "stars": 3239,
    "language": "HTML",
    "detail": "sand3d is a Python library for writing 3D objects as short programs: profiles, solids, edits, frames, joints and assemblies, and the forms of nature (grass, moss, trees, water, rock), over Blender's bpy.",
    "plain": {
@@ -4283,7 +4487,7 @@
    "date": "2026-10-29T01:23:06+00:00",
    "image": null,
    "owner": "wquguru",
-   "stars": 665,
+   "stars": 666,
    "language": "Python",
    "detail": "Shisei is a self-made pose reference library. Every pose is a faceless mannequin drawn from five angles — front, three-quarter, side, above and below — so you can feed the same pose to an image model from whichever camera you need. Names and categories come in Japanese, Chinese, English and Korean.",
    "plain": {
@@ -4313,7 +4517,7 @@
    "date": "2026-10-27T12:24:37+00:00",
    "image": null,
    "owner": "anhao",
-   "stars": 13587,
+   "stars": 13706,
    "language": "TypeScript",
    "detail": "",
    "plain": {
@@ -4331,7 +4535,7 @@
    "date": "2026-10-27T08:00:42+00:00",
    "image": null,
    "owner": "patch-gg",
-   "stars": 836,
+   "stars": 837,
    "language": "Python",
    "detail": "anymove turns one AI video into an animation for any rigged creature, wings, tails and eight legs included. A video model films the creature from two cameras in one frame, front on the left and side on the right. A joint reader trained on that one creature finds every joint in both views.",
    "plain": {
@@ -4403,7 +4607,7 @@
    "date": "2026-10-21T03:18:08+00:00",
    "image": null,
    "owner": "islandmed",
-   "stars": 957,
+   "stars": 968,
    "language": "C++",
    "detail": "New in 0.16.27: fixes a crash with the Cloth brush on models of two million points or more (how it works)",
    "plain": {
@@ -4421,7 +4625,7 @@
    "date": "2026-10-20T07:35:16+00:00",
    "image": null,
    "owner": "5hyuns",
-   "stars": 761,
+   "stars": 763,
    "language": "Python",
    "detail": "Maya Workflow Kit is a free, open-source Blender extension for people who learned 3D in Maya. It brings the Maya workflow to Blender — hotbox and marking menus, Channel Box and Attribute Editor, menu sets, shelves and option windows, Maya-style navigation and selection, and Maya scene concepts such…",
    "plain": {
@@ -4439,7 +4643,7 @@
    "date": "2026-10-20T05:32:55+00:00",
    "image": null,
    "owner": "neuregex",
-   "stars": 2596,
+   "stars": 2601,
    "language": "Python",
    "detail": "Open-source Higgsfield on ComfyUI: every app is one folder, every model is open weights.",
    "plain": {
@@ -4457,7 +4661,7 @@
    "date": "2026-10-18T18:08:48+00:00",
    "image": null,
    "owner": "shinyobjectz",
-   "stars": 9001,
+   "stars": 9445,
    "language": "TypeScript",
    "detail": "The picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code.",
    "plain": {
@@ -4505,7 +4709,7 @@
    "date": "2026-10-14T19:08:14+00:00",
    "image": null,
    "owner": "EL4CTEO",
-   "stars": 8591,
+   "stars": 8672,
    "language": "Python",
    "detail": "Give your coding agent 28 Blender skills and 45 headless tools to build scenes, animate, render and verify exports in Blender 5.2 LTS and 5.3.",
    "plain": {
@@ -4587,7 +4791,7 @@
    "date": "2026-10-02T01:54:56+00:00",
    "image": null,
    "owner": "spoopyghosty0",
-   "stars": 337,
+   "stars": 338,
    "language": "Python",
    "detail": "Install Quest games, Android apps, Linux apps and PC VR games on the Valve Steam Frame. FramePort sets up the Frame, patches each game to run there, uploads the game and adds the game to your Steam library with artwork.",
    "plain": {
@@ -4695,7 +4899,7 @@
    "date": "2026-09-10T18:11:42+00:00",
    "image": null,
    "owner": "cesartevisual",
-   "stars": 41,
+   "stars": 42,
    "language": null,
    "detail": "Community-maintained AI skills for Three.js. Help coding agents build scenes and games, load models, write shaders and TSL, integrate React Three Fiber, and handle upgrades, performance, accessibility, and delivery.",
    "plain": {
